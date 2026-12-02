@@ -36,6 +36,18 @@ export function Quiz({
   const panel = useDialog(() =>
     dialog ? setDialog(null) : result ? onClose() : setDialog("leave"),
   );
+  const questionHeading = useRef<HTMLHeadingElement>(null),
+    resultHeading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    panel.current?.scrollTo({ top: 0, behavior: "instant" });
+    questionHeading.current?.focus({ preventScroll: true });
+  }, [index]);
+  useEffect(() => {
+    if (result) {
+      panel.current?.scrollTo({ top: 0, behavior: "instant" });
+      resultHeading.current?.focus({ preventScroll: true });
+    }
+  }, [result]);
   const q = questions[index];
   const submit = () => {
     if (saved.current) return;
@@ -97,7 +109,7 @@ export function Quiz({
       {result ? (
         <main className="quiz-body">
           <p className="journey-kicker">A RECORD OF THIS SESSION</p>
-          <h1>
+          <h1 ref={resultHeading} tabIndex={-1}>
             Keep the reason.
             <br />
             <em>Build from here.</em>
@@ -204,7 +216,9 @@ export function Quiz({
           <div className="quiz-layout">
             <section key={q.id}>
               <p className="sub-copy">{q.topic} · authored foundation</p>
-              <h1 className="quiz-stem">{q.stem}</h1>
+              <h1 ref={questionHeading} tabIndex={-1} className="quiz-stem">
+                {q.stem}
+              </h1>
               <div className="journey-answers">
                 {q.options.map((o, i) => (
                   <button
