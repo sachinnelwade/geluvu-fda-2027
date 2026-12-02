@@ -1,0 +1,9 @@
+:root { font-family: system-ui, sans-serif; color: #eaf0ed; background: #10251e; line-height: 1.6; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 54rem; margin: auto; padding: clamp(2rem, 8vw, 7rem) 1.5rem; }
+.eyebrow { color: #b6d77c; font-weight: 650; letter-spacing: .06em; }
+h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); line-height: 1.1; letter-spacing: -.04em; }
+p { font-size: 1.125rem; max-width: 42rem; }
+section { border-top: 1px solid #587165; margin-top: 3rem; padding-top: 1.5rem; }
+h2 { font-size: 1.5rem; }

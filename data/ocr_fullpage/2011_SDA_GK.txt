@@ -1,0 +1,2244 @@
+=== PAGE p-01
+SPECI MEN NN. 8 LE
+
+ಈ ಪುಸ್ತಕವನ್ನು ತೆರೆಯುವಂತೆ ನಿಮಗೆ ತಿಳಿಸುವವರೆಗೂ ಇದನ್ನು ತೆರೆಯಕೂಡದು
+GK-II 2011 ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆ ಶ್ರೇಣಿ
+ಪ್ರಶ್ನೆ VAs A
+Fis + eget
+ಸಾಮಾನ್ಯ won
+Sy
+ಗರಿಷ್ಠ ಸಮಯ : ಎರಡು ಘಂಟೆಗಳು ಗರಿಷ್ಠ ಅಂಕಗಳು : 150
+ಸೂಚನೆಗಳು
+
+1. OMR ಉತ್ತರ ಹಾಳೆಯಲ್ಲಿ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆ ಶ್ರೇಣಿಯನ್ನು ಎನ್‌ಕೋಡ್‌ ಮಾಡುವ ಮೊದಲು ಪರೀಕ್ಷೆ ಪ್ರಾರಂಭಗೊಂಡ
+ತಕ್ಷಣವೇ ಈ ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯಲ್ಲಿ ಮುದ್ರಿತವಾಗದ ಅಥವಾ ಹರಿದಿರುವ ಅಥವಾ ಯಾವುದೇ ಪುಟ ಇಲ್ಲದಿರುವ ಅಥವಾ
+ಮುದ್ರಿತವಾಗದ ಪ್ರಶ್ನೆಗಳು ಇತ್ಯಾದಿ ಒಳಗೊಂಡಿಲ್ಲವೆಂಬುದನ್ನು ನೀವು ಪರೀಕ್ಷಿಸತಕ್ಕದ್ದು. ಮೇಲಿನ ಯಾವುದೇ ದೋಷ
+
+ಕಂಡುಬಂದಲ್ಲಿ ಅದನ್ನು ಹಿಂತಿರುಗಿಸಿ ಲಭ್ಯವಿರುವ ಪರಿಪೂರ್ಣವಾದ ಬೇರೆ ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯನ್ನು ಪಡೆಯತಕ್ಕದ್ದು.
+
+2. ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯ ಶ್ರೇಣಿ A, 8, ೮, D ...... ಅಥವಾ ೫ ಅನ್ನು OMR ಉತ್ತರ ಪತ್ರಿಕೆಯಲ್ಲಿ ಅದಕ್ಕಾಗಿ ಒದಗಿಸಲಾಗಿರುವ
+
+ಸ್ಥಳದಲ್ಲಿ ಬರೆದು ಸಂಕೇತ (ಎನ್‌ಕೋಡ್‌) ಗೊಳಿಸಬೇಕು.
+ನೊಂದಣಿ ಸಂಖ್ಯೆ
+
+3. ಪಕ್ಕ ದಲ್ಲಿ ಒದಗಿಸಿರುವ ಚೌಕದಲ್ಲೇ ನಿಮ್ಮ ನೋಂದಣಿ ಸಂಖ್ಯೆಯನ್ನು ೪
+ನಮೂದಿಸಬೇಕು. ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯಲ್ಲಿ ಬೇರೆ ಏನನ್ನೂ ಬರೆಯಬಾರದು.
+
+4. ಈ ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆ 100 ಪ್ರಶ್ನೆಗಳನ್ನು ಒಳಗೊಂಡಿರುತ್ತದೆ. ಪ್ರತಿಯೊಂದು ಪ್ರಶ್ನೆಯು 4 ಪ್ರತಿಕ್ರಿಯೆಗಳನ್ನು (ಉತ್ತರಗಳನ್ನು)
+ಒಳಗೊಂಡಿರುತ್ತದೆ. ನೀವು "ಉತ್ತರ. ಪತ್ರಿ! ಕೆಯಲ್ಲಿ ಗುರುತು 'ಮಾಡಬೇಕೆನಿಸುವ. ಉತ್ತರ wok, ಮಾಡಿಕೊಳ್ಳಿ. ಒಂದು ವೇಳೆ
+ಅಲ್ಲಿ ಒಂದಕ್ಕಿ os ಹೆಚ್ಚು mpi ‘engertetobord ನೀವು ಭಾವಿಸಿದರೆ “Daan ಅತ್ಯು ತ್ತಮವೆನಿಸುವ ಉತ್ತರಕ್ಕೆ
+ಗುರುತು ಮಾಡಿ. ಏನೇ ಆದರೂ ಪ್ರ ಪ್ರಶ್ನೆಗೆ ನೀವು ಕೇವಲ ಒಂದು ಉತ್ತರವನ್ನು ಮಾತ್ರ ಆಯ್ಕೆ "ಮಾಡಬೇಕು
+
+5. ಎಲ್ಲಾ ಉತ್ತರಗಳನ್ನು ನಿಮಗೆ ಒದಗಣಲಾಗಿರುವ ಪ್ರತ್ಯೇಕ ಉತ್ತರ ಪತ್ರಿಕೆಯ. ಮೇಲೆ ಕೇವಲ ಕಪ್ಪು —_ ನೀಲಿ
+ಶಾಯಿಯ ಬಾಲ್‌ಪಾಯಿಂಟ್‌ ಪೆನ್ನಿನಲ್ಲಿ ಮಾತ್ರ ಗುರುತು ಮಾಡಬೇಕು. ಉತ್ತರ ಪತ್ರಿಕೆ ಹಾಳೆಯಲ್ಲಿನ ಸೂಚನೆಗಳನ್ನು
+ಗಮನಿಸುವುದು.
+
+6. ಎಲ್ಲಾ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸಮಾನ ಅಂಕಗಳು. ಎಲ್ಲಾ ಪ್ರಶ್ನೆಗಳಿಗೂ ಉತ್ತರಿಸಿರಿ. ನೀವು ಗಳಿಸುವ ಒಟ್ಟಾರೆ ಅಂಕಗಳು ನೀವು ಉತ್ತರ
+ಪತ್ರಿಕೆಯಲ್ಲಿ ಗುರುತು ಮಾಡುವ ಸರಿಯಾದ ಉತ್ತರಗಳ ಸಂಖ್ಯೆಯನ್ನು ಮಾತ್ರ ಆಧರಿಸಿರುತ್ತದೆ.
+
+7. ಉತ್ತರ ಪತ್ರಿಕೆಯಲ್ಲಿ ಉತ್ತರಗಳನ್ನು ಗುರುತಿಸಲು ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು ನೋಂದಣಿ ಸಂಖ್ಯೆ, ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯ ವರ್ಷನ್‌
+ಕೋಡ್‌ ಇತ್ಯಾದಿಗಳನ್ನು (ನಿಮ್ಮ ಸಹಿ ಹಾಗೂ ಸಂವೀಕ್ಬಕರ ಸಹಿಯೊಂದಿಗೆ) ನಿಗದಿಪಡಿಸಿರುವ ಸ್ಥಳದಲ್ಲಿ ಭರ್ತಿ/ಗುರುತು
+ಮಾಡಿರಿ.
+
+8. ಚಿತ್ತು ಕೆಲಸಕ್ಕಾಗಿ ಹಾಳೆಗಳನ್ನು ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯ ಕೊನೆಯಲ್ಲಿ ಸೇರಿಸಲಾಗಿದೆ. ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯ ಇನ್ನುಳಿದ ಯಾವ
+ಭಾಗದಲ್ಲಿಯೂ ನೀವು ಯಾವುದೇ ರೀತಿಯ ಗುರುತನ್ನೂ ಮಾಡತಕ್ಕ ಕೃದ್ದಲ್ಲ.
+
+9. ಪರೀಕ್ಷೆಯ ಮುಕ್ತಾಯವನ್ನು ಸೂಚಿಸುವ ಅಂತಿಮ ಗಂಟೆ ಬಾರಿಸಿದ ತಕ್ಷಣವೇ ಉತ್ತರ ಪತ್ರಿಕೆಯ ಹಾಳೆಯಲ್ಲಿ ಇನ್ನಾವುದೇ
+ಗುರುತು ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸಬೇಕು. HONE FOI ಬಂದು ನಿಮ್ಮಲ್ಲಿರುವ ಉತ್ತರ ಪತ್ರಿಕೆಯ ಹಾಳೆಯನ್ನು ತಮ್ಮ ವಶಕ್ಕೆ
+ತೆಗೆದುಕೊಂಡು ಲೆಕ್ಕಕ್ಕೆ ತೆಗೆದುಕೊಳ್ಳುವವರೆಗೂ ನಿಮ್ಮ ನಿಮ್ಮ ಆಸನದಲ್ಲಿಯೇ ಕುಳಿತಿರತಕ್ಕ ಕೃದ್ದು.
+
+10. ಪ್ರಶ್ನೆಗಳು ಕನ್ನಡ ಮತ್ತು ಆಂಗ್ಲ ಭಾಷೆಯಲ್ಲಿರುತ್ತವೆ. ಕನ್ನಡ ಪ್ರಶ್ನೆಗಳಲ್ಲಿ ಸಂದೇಹ ಉಂಟಾದರೆ, ದಯವಿಟ್ಟು ಆಂಗ್ಲ
+ಭಾಷೆಯ ಪ್ರಶ್ನೆಗಳನ್ನು ಗಮನಿಸುವುದು.
+
+11. ಯಾವುದೇ ರೀತಿಯ ಕ್ಯಾಲ್‌ಕ್ಯುಲೇಟರ್‌ಗಳನ್ನು ಬಳಸಲು ಅನುಮತಿಸುವುದಿಲ್ಲ.
+
+12. ಉತ್ತರ ಪತ್ರಿಕೆಯಲ್ಲಿ ಕಂಡು ಬರುವ ಬಾರ್‌ಕೋಡ್‌ಗಳ ಮೇಲೆ ಯಾವುದೇ ಗುರುತು ಮಾಡತಕ್ಕದ್ದಲ್ಲ.
+
+ಈ ಪುಸ್ತಕವನ್ನು ತೆರೆಯುವಂತೆ ನಿಮಗೆ ತಿಳಿಸುವವರೆಗೂ ಇದನ್ನು ತೆರೆಯಕೂಡದು
+
+Note : English version of the instructions is printed on the back cover of this booklet.
+
+=== PAGE p-02
+€8-11/2011
+
+ರಾಷ್ಟ್ರಪತಿಯವರ ಹುದ್ದೆಗೆ ನಿಗದಿಸಲಾದ
+ಅರ್ಹತೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಳಗಿನ
+ಯಾವುದು ಸರಿಯಲ್ಲ?
+
+(1) ಅವರು ಭಾರತಡ' ಪ್ರಜೆಯಾಗಿರತಕ್ಕದ್ದು
+
+(2) ಅವರು ಸಂಸತ್ತಿನ ಹಾಲಿ
+ಸದಸ್ಯರಾಗಿರತಕ್ಕದ್ದು
+ಎ
+(8) ಅವರ ವಯಸ್ಸು 85 ವರ್ಷ ಮತ್ತು
+ಅದಕ್ಕಿಂತ ಮೇಲ್ಪಟ್ಟಿರಬೇಕು
+
+(4) ಅವರು ಭಾರತ ಸರ್ಕಾರ ಅಥವಾ
+
+ಯಾವುದೇ ರಾಜ್ಯ ಸರ್ಕಾರದ ಅಡಿಯಲ್ಲಿ
+ಯಾವುದೇ ಲಾಭದಾಯಕ ಹುದ್ದೆಯನ್ನು
+ಹೊಂದಿರತಕ್ಕದ್ದಲ್ಲ
+
+ಈ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ತಪ್ಪಾಗಿದೆ ?
+ಎಲ್ಲ ಪ್ರಜೆಗಳಿಗೂ
+
+(1) ವಾಕ್‌ ಸ್ವಾತಂತ್ರ್ಯ ಮತ್ತು ಅಭಿವ್ಯಕ್ತಿ
+ಸ್ವಾತಂತ್ರ್ಯದ ಹಕ್ಕು ಇರುತ್ತದೆ
+
+(2) ತಮ್ಮ ವಾಕ್‌ ಮತ್ತು ಅಭಿವ್ಯಕ್ತಿಯಲ್ಲಿ
+
+ಭಿನ್ನಾಭಿಪ್ರಾಯವನ್ನು ವ್ಯಕ್ತಪಡಿಸುವ ಹಕ್ಕು
+
+ಇರುವುದಿಲ್ಲ
+
+(8) ಭಾರತದಾದ್ಯಂತ ಮುಕ್ತವಾಗಿ ಸಂಚರಿಸುವ
+
+ಹಕ್ಕು ಹೊಂದಿರುತ್ತಾರೆ
+
+(4) ಯಾವುದೇ ವೃತ್ತಿಯನ್ನು ಕೈಗೊಳ್ಳುವ
+
+ಅಥವಾ ಯಾವುದೇ ವ್ಯಾಪಾರವನ್ನು
+
+ನಡೆಸುವ ಹಕ್ಕು ಹೊಂದಿರುತ್ತವೆ
+
+3.
+
+(2-A)
+
+NY
+ಉಚ್ಚ ನ್ಯಾಯಾಲಯದ ನ್ಯಾಯಾಧೀಶರು ಈ
+ಕೆಳಗಿನವರಿಗೆ ಸಂಬೋಧಿಸಿ ಸ್ವ ಹಸ್ತಾಕ್ಟರದಲ್ಲಿ
+ತಮ್ಮ ರಾಜೀನಾಮೆಯನ್ನು ಸಲ್ಲಿಸಬಹುದು
+
+(1) ಸಂಬಂಧಪಟ್ಟ ಉಚ್ಚನ್ಯಾಯಾಲಯದ
+ಮುಖ್ಯ ನ್ಯಾಯಾಧೀಶರಿಗೆ
+
+(2) ಭಾರತದ ಮುಖ್ಯ ನ್ಯಾಯಾಧೀಶರಿಗೆ
+
+(8) ಸಂಬಂಧಪಟ್ಟ ರಾಜ್ಯದ ರಾಜ್ಯಪಾಲರಿಗೆ
+
+(4) ಭಾರತದ ರಾಷ್ಟ್ರಪತಿಯವರಿಗೆ
+
+ಈ ಕೆಳಕಂಡ ವಿಷಯಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ
+ಕೇಂದ್ರ ಲೋಕ ಸೇವಾ ಆಯೋಗದೊಂದಿಗೆ
+ಸಮಾಲೋಚಿಸತಕ್ಕದ್ದು
+
+(1) ಸೇವೆಗಳಲ್ಲಿ ಸಾಕಷ್ಟು
+ಪ್ರಾತಿನಿಧ್ಯವಿಲ್ಲದಂತಹ ಯಾವುದೇ
+ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಪ್ರಜೆಗಳ ಪರವಾಗಿ
+ನೇಮಕಾತಿ ಅಥವಾ ಹುದ್ದೆಗಳಲ್ಲಿ ಯಾವ
+ರೀತಿ ಮೀಸಲಾತಿಯ ಅವಕಾಶಗಳನ್ನು
+ಮಾಡಬಹುದು ಎಂಬ ಬಗ್ಗೆ
+
+(2) ಒಂದು ಸೇವೆಯಿಂದ ಇನ್ನೊಂದಕ್ಕೆ
+ಪದೋನ್ನತಿ ಮತ್ತು ವರ್ಗಾವಣೆಗಳನ್ನು
+ಮಾಡಲು ಯಾವ ತತ್ವಗಳನ್ನು
+
+ಅನುಸರಿಸಬೇಕು ಎಂಬ ಬಗ್ಗೆ
+
+(8) ಸಿವಿಲ್‌ ಸೇವೆಗಳು ಮತ್ತು ಹುದ್ದೆಗಳಿಗೆ
+ನೇಮಕಾತಿಗಳನ್ನು ಮಾಡುವಾಗ ಯಾವ
+ತತ್ವಗಳನ್ನು ಅನುಸರಿಸಬೇಕು ಎಂಬ ಬಗ್ಗೆ
+
+(4) ಸಿವಿಲ್‌ ಸೇವೆಗಳು ಮತ್ತು ಸಿವಿಲ್‌
+ಹುದ್ದೆಗಳಿಗೆ ನೇಮಕಾತಿಗಳನ್ನು ಮಾಡುವ
+ವಿಧಾನಗಳಿಗೆ. ಸಂಬಂಧಿಸಿದ ಎಲ್ಲಾ
+
+ವಿಷಯಗಳ ಬಗ್ಗೆ
+
+=== PAGE p-03
+1. Which of the following is noé correct
+in relation to the prescribed
+qualifications for the post of
+President ?
+
+(1) Must be a citizen of India
+
+(2) Must be a sitting member of
+Parliament
+
+(3) Must be of the age of 35 years and
+above
+
+(4) Must not be holding any office of
+profit under the Government of
+India or Government of any
+State
+
+2. Which one of the following is not
+
+correct ?
+
+All citizens have
+
+(1) right to freedom of speech and
+expression
+
+(2) no right to express their dissent in
+their speech and expression
+
+(3) right to move freely throughout
+India
+
+(4) right to practise any profession or
+carry on any trade
+
+GK-II/2011
+
+(3-A)
+
+A judge of a High Court may resign,
+by writing under his hand, addressed
+to
+
+(1) The Chief Justice of that High
+Court
+
+(2) The Chief Justice of India
+(3) The Governor of that State
+
+(4) The President of India
+
+Union Public Service Commission
+shall be consulted
+
+which
+reservations of
+
+(1) on the
+provisions for
+
+manner in
+
+appointments or posts in favour of
+any backward class of citizens,
+
+which is not adequately
+represented in the services, be
+made
+
+(2) on the principles to be followed in
+making promotions and transfers
+from one service to another
+
+(8) on the principles to be followed in
+making appointments to civil
+services and posts
+
+(4) on all matters relating to methods
+of recruitment to civil services and
+for civil posts
+
+=== PAGE p-04
+€॥-11/2011
+
+ಭಾರತೀಯ ಸಂವಿಧಾನದ ಪ್ರಕಾರ ಈ
+ಕೆಳಕಂಡ. ಯಾವ ಸಂದರ್ಭದಲ್ಲಿ ಒಬ್ಬ
+ವ್ಯಕ್ತಿಯನ್ನು. ಭಾರತದ ಪ್ರಜೆ ಎಂದು
+
+ಪರಿಗಣಿಸಲಾಗುವುದಿಲ್ಲ ?
+ಸಂವಿಧಾನವು ಆರಂಭಗೊಂಡ ಕಾಲದಲ್ಲಿ
+
+(1) ಭಾರದ ಪ್ರದೇಶ ದೊಳಗೆ
+ಅಧಿವಾಸಿತವಾದಂತಹ ಮತ್ತು ಭಾರತ
+ಪ್ರದೇಶದೊಳಗೆ ಜನಿಸಿದಂತಹ ವ್ಯಕ್ತಿ
+
+(2) ಭಾರತದ ಪ್ರದೇಶದೊಳಗೆ
+ಅಧಿವಾಸಿತವಾದಂತಹ ಮತ್ತು ಅ ವ್ಯಕ್ತಿಯ
+ತಂದೆತಾಯಿಗಳಲ್ಲಿ ಯಾರಾದರೊಬ್ಬರು
+ಭಾರತದ ಪ್ರದೇಶದೊಳಗೆ
+ಜನಿಸಿರುವಂತಹ ವ್ಯಕ್ತಿ
+
+(8) ಭಾರತದ ಪ್ರದೇಶದೊಳಗೆ
+ಅಧಿವಾಸಿತವಾದಂತಹ ಮತ್ತು 1947ರ
+ಆಗಸ್ಟ್‌ 15 ರಿಂದ ಭಾರತದ
+ಪ್ರದೇಶದೊಳಗೆ ಸಾಮಾನ್ಯವಾಗಿ
+ನಿವಾಸಿಯಾಗಿರುವತಂಹ ವ್ಯಕ್ತಿ
+
+(4) ಭಾರತದ ಪ್ರದೇಶದೊಳಗೆ
+ಅಧಿವಾಸಿತವಾದಂತಹ ಮತ್ತು
+ಸಂವಿಧಾನವು ಆರಂಭಗೊಂಡಂತಹ ನಿಕಟ
+ಪೂರ್ವದಲ್ಲಿ ಕನಿಷ್ಟ ಐದು ವರ್ಷಗಳಿಗೆ
+ಕಡಿಮೆಯಿಲ್ಲದಂತೆ ಭಾರತದ
+ಪ್ರದೇಶದೊಳಗೆ ಸಾಮಾನ್ಯ
+ನಿವಾಸಿಯಾಗಿರುವಂತಹ ವ್ಯಕ್ತಿ
+
+(4-A)
+
+LOE AT
+ಭಾರತೀಯ ಸಂವಿಧಾನದ ಪ್ರಸ್ತಾವನೆಯಲ್ಲಿ ಈ
+ಕೆಳಕಂಡ ಯಾವ ವಾಕ್ಯಾಂಗವು
+ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ ?
+(1) ಸಾರ್ವಭೌಮ ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಗಣರಾಜ್ಯ
+(8) ಸಾರ್ವಭೌಮ ಸಮಾಜವಾದೀ ಜಾತ್ಯಾತೀತ
+ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಗಣರಾಜ್ಯ
+(8) ಸಾರ್ವಭೌಮ ಸಮಾಜವಾದೀ ಗಣರಾಜ್ಯ
+(4) ಸಾರ್ವಭೌಮ ಸಮಾಜವಾದೀ
+ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಗಣರಾಜ್ಯ
+
+5
+ರಾಜ್ಯದ ನಿಧಿಗಳಿಂದ ಸಹಾಯಧನ
+ಪಡೆಯುತ್ತಿರುವ ಯಾವುದೇ ಶಿಕ್ಚಣ ಸಂಸ್ಥೆಗೆ, ಈ
+ಕೆಳಕಂಡ ಆಧಾರದ ಮೇಲೆ ಯಾವುದೇ ಪ್ರಜೆಗೂ
+
+ಪ್ರವೇಶವನ್ನು ನಿರಾಕರಿಸುವಂತಿಲ್ಲ
+(1) ಕೇವಲ ಧರ್ಮದ ಕಾರಣಕ್ಕೆ
+(2) ಕೇವಲ ಭಾಷೆಯ ಕಾರಣಕ್ಕೆ
+
+(8) ಕೇವಲ ಜಾತಿ ಅಥವಾ
+ಕಾರಣಕ್ಕೆ
+
+(4) ಕೇವಲ ಧರ್ಮ, ಭಾಷೆ, ಜನಾಂಗ ಅಥವಾ
+ಜಾತಿ ಅಥವಾ ಇವುಗಳಲ್ಲಿ ಹಾವುದೇ
+ಕಾರಣಕ್ಕೆ
+
+ಧರ್ಮ ಅಥವಾ ಭಾಷೆಯನ್ನು ಅಧರಿಸಿದ ಎಲ್ಲ
+
+ಅಲ್ಪಸಂಖ್ಯಾತರಿಗೂ ಈ ಕೆಳಕಂಡ ಹಕ್ಕು
+
+ಇರತಕ್ಕದ್ದು
+
+(1) ಶೈಕ್ಷಣಿಕ ಸಂಸ್ಥೆಗಳನ್ನು ಸ್ಥಾಪಿಸುವ ಹಕ್ಕು
+ಮಾತ್ರ
+
+(2) ಶೈಕ್ಟಣಿಕ ಸಂಸ್ಥೆಗಳನ್ನು ನಡೆಸುವ ಹಕ್ಕು
+ಮಾತ್ರ
+
+(8) ತಮಗೆ ಬೇಕಾದಂತಹ ಶೈಕ್ಷಣಿಕ
+ಸಂಸ್ಥೆಗಳನ್ನು ಸ್ಥಾಪಿಸುವ ಮತ್ತು ನಡೆಸುವ
+ಹಕ್ಕು
+
+(4) ಭಾರತ ಸರ್ಕಾರದ ನೀತಿಯ ಪ್ರಕಾರ
+ಶೈಕ್ಟಣಿಕ ಸಂಸ್ಥೆಗಳನ್ನು ಸ್ಥಾಪಿಸುವ ಮತ್ತು
+ನಡೆಸುವ ಹಕ್ಕು
+
+ಜನಾಂಗದ
+
+=== PAGE p-05
+5.
+
+GK-II/2011
+
+In which of the following, is a person
+not considered as a citizen of India
+
+under the Constitution of India ?
+
+At the time of commencement of the
+
+Constitution
+
+(1) a person domiciled in the territory
+of India and born in the territory
+of India
+
+(2) a person domiciled in the territory
+of India and either of whose
+parents was born in the territory
+
+of India
+
+(3) a person domiciled in the territory
+of India and who has been
+ordinarily resident in the
+
+territory of India 81706 15th
+
+August, 1947
+
+(4) a person domiciled in the territory
+of India and who has_ been
+ordinarily resident in the territory
+of India for not less than five
+years immediately preceding
+
+such commencement of the
+
+Constitution
+
+(5-A)
+
+Which one of the following phrases is
+appearing in the Preamble to the
+Constitution of India ?
+
+(1) Sovereign Democratic Republic
+
+(2) Sovereign Socialist Secular
+
+Democratic Republic
+(3) Sovereign Socialist Republic
+
+(4) Sovereign Socialist Democratic
+Republic
+
+No citizen shall be denied admission
+into any educational institution
+receiving aid out of State funds, on
+grounds
+
+_ (1) only of religion
+
+(2) only of language
+(3) only of caste or race
+
+(4) only of religion, language, race or
+caste or any of them
+
+All minorities, whether based on
+religion or language, shall have the
+right to
+
+(1) only establish educational
+institutions
+
+(2) only administer educational
+institutions
+
+(3) establish and administer
+
+educational institutions of their
+choice
+
+(4) establish and administer
+educational institutions as per
+the policy of the Government of
+India
+
+=== PAGE p-06
+23.
+
+ಮುದ್ದೇನಹಳ್ಳಿಯಲ್ಲಿ ಜನಿಸಿದ ಸರ್‌
+ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯನವರು ಈ ಕೆಳಕಂಡವರಿಗೆ
+ಮೈಸೂರಿನ ದಿವಾನರಾಗಿದ್ದರು
+
+(1) ಜಯಚಾಮರಾಜ ಒಡೆಯರ್‌
+(2) ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್‌
+(3) (ಶ್ರೀಕಂಠದತ್ತ ನರಸಿಂಹರಾಜ ಒಡೆಯರ್‌
+
+(4) ಕಂಠೀರವ ನರಸಿಂಹರಾಜ ಒಡೆಯರ್‌
+
+26.
+
+27.
+
+ANIMA AO
+ವೆಲ್ಲೆಸ್ಸಿಯ ಪೂರಕ ಮೈತ್ರಿ ವ್ಯವಸ್ಥೆಯನ್ನು
+ಒಪ್ಪಿಕೊಂಡ ಪ್ರಥಮ ಭಾರತೀಯ ದೊರೆ
+ಯಾರು ?
+
+(1) ಅವಧ್‌ನ ನವಾಬ
+
+(2) ಟಿಪ್ಪೂ ಸುಲ್ತಾನ್‌
+
+(8) ಕರ್ನಾಟಕದ ನವಾಬ
+(4) ಹೈದ್ರಾಬಾದಿನ ನಿಜಾಮ
+
+ಭಾರತದ ರಾಜಧಾನಿಯನ್ನು
+ದೆಹಲಿಗೆ ಸ್ಥಳಾಂತರಿಸಲಾದ ವರ್ಷ
+
+ಕಲ್ಕತ್ತೆಯಿಂದ
+
+24. ಗ್ರಹಗಳ ಚಲನೆಯನ್ನು ಕುರಿತಂತೆ ವ್ಯಾಪಕವಾಗಿ
+ಅಧಿಚಕ್ರೀಯ ಅಧಿಕೇಂದ್ರೀಯ ಸಿದ್ಧಾಂತಗಳನ್ನು (1) 1985
+ಪ್ರತಿಪಾದಿಸುವ ಭಾಸ್ಕರ Il ಇವರ ಕೃತಿಯ (2) 1919
+ಹೆಸರೇನು ? (3) 1911
+(1) ಖುಗ್‌ವಿನಿಶ್ಚಯ a) Tae
+(2) ಸಿದ್ಧಾಂತಶಿರೋಮಣಿ 28. ಮೈಸೂರು. ರಾಜ್ಯವು. ಯಾವಾಗ ಅಸ್ತಿತ್ವಕ್ಕೆ
+?
+(8) ಪಂಚಸಿದ್ಧಾಂತಿಕ ಬಂದಿತು.
+(1) ನವಂಬರ್‌ 1, 1956
+(4) ಲೀಲಾವತಿ
+(9) ಅಗಸ್ಟ್‌ 8, 1942
+25. ಶೃಂಗೇರಿಯ ಶಾರದಾ ಮಂದಿರವನ್ನು ಮರಾಠ (3) ಅಗಸ್ಟ್‌ 15, 1947
+ಹೋದ ಮೇಲೆ ಅಲ್ಲಿ ಶಾರದಾದೇವಿಯ
+ದೇವಸ್ಥಾನ ನಿರ್ಮಾಣಕ್ಕೆ ಹಣ ್ಹನೀಡಿದ |99. “ಸ್ವರಾಜ್ಯವು ನನ್ನ ಜನ್ಮ ಸಿದ್ಧ ಹಕ್ಕು ಅದನ್ನು
+ಕರ್ನಾಟಕದ ಅರಸ ಯಾರು ? ನಾನು ಪಡೆದೇ ಪಡೆಯುತ್ತೇನೆ” ಎಂದು
+ಘೋಷಿಸಿದವರು
+(1) ನಾಲ್ವಡಿ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್‌
+(1) ಲಾಲಾ ಲಜಪತ್‌ ರಾಯ್‌
+(2) ಚಿಕ್ಕ ಕೃಷ್ಣರಾಜ ಒಡೆಯರ್‌
+(2) ಮಹಾತ್ಮ ಗಾಂಧಿ
+=
+cS) 'ಕೃಷ್ಣ ದೇವಾಯ (8) ಬಾಲ ಗಂಗಾಧರ ತಿಲಕ್‌
+(4) ಟಿಪ್ಪೂ ಸುಲ್ತಾನ್‌ (4) ಸರ್ದಾರ್‌ ವಲ್ಲಭಾಯಿ ಪಟೇಲ್‌
+"೧8-11/2011 (10-A)
+
+=== PAGE p-07
+UNE ASU
+
+23. Sir M. Visveswaraiah, born
+Muddenahalli, was Dewan of Mysore
+
+in
+under
+
+(1) Jayachamaraja Wodeyar
+
+(2) Krishnaraja Wodeyar IV
+
+(3) Srikanta Datta Narasimharaja
+
+Wodeyar
+
+(4) Kanteerava Narasimharaja
+
+Wodeyar
+
+24, Mention the work of Bhaskara 11
+which with
+
+epicyclic-eecentric for
+
+deals _ extensively
+
+theories
+planetary motions.
+
+(1) Rugvinishchaya
+
+(2) Siddhantashiromani
+(3) Panchasiddhantika
+(4) Lilavati
+
+25. Name the ruler of Karnataka who
+
+gave money for the construction of
+Goddess Sharada temple at Sringeri
+after it was looted by the Maratha
+horsemen.
+
+(1) Krishnaraja Wodeyar IV
+(2) Chikka Krishnaraja Wodeyar
+(3) Krishna Devaraya
+
+(4) Tipu Sultan
+
+GK-II/2011
+
+26.
+
+27.
+
+28.
+
+29.
+
+(11-A)
+
+Who was the first Indian ruler to
+accept the Subsidiary Alliance
+system of Wellesley ?
+
+(1) Nawab of Avadh
+
+(2) Tipu Sultan
+
+(3) Nawab of Carnatic
+(4) Nizam of Hyderabad
+
+In which year was India’s capital
+shifted from Calcutta to Delhi ?
+
+1935
+1919
+1911
+1905
+
+(1)
+(2)
+(3)
+(4)
+
+The
+
+existence on
+
+State of Mysore came _ into
+(1) 18 November, 1956
+(2) 80 August, 1942
+
+(3) 15% August, 1947
+(4) 318 October, 1947
+
+Who claimed that “Swaraj is my
+birthright and I shall have it” ?
+
+(1) Lala Lajpat Rai
+
+(2) Mahatma Gandhi
+
+(3) Bala Gangadhar Tilak
+(4) Sardar Vallabhbhai Patel
+
+=== PAGE p-08
+॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+37. ಪೂರ್ವ ಘಟ್ಟಗಳು ಮತ್ತು ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು |41. ಶ್ರೀಗಂಧದ ಮರ ಹೆಚ್ಚಾಗಿ ಕಂಡು ಬರುವ ರಾಜ್ಯ
+
+ಸಂಧಿಸುವ ಸ್ಥಳ (1) ತಮಿಳುನಾಡು
+(1) ಕಾರ್ಡಮಮ್‌ ಬೆಟ್ಟಗಳು (2) ಕೇರಳ
+(3) ಕರ್ನಾಟಕ
+
+(2) ಅಣ್ಣಾಮಲೈ ಬೆಟ್ಟಗಳು ಸ ಫ್‌
+
+ಆಂದ್ರ ಪ್ರದೀ
+(3) ನೀಲಗಿರಿ ಬೆಟ್ಟಗಳು ಸ್ವಷ್ಟ
+42. ಭಾರತದಲ್ಲಿ ಮೊದಲ ಕೈಗಾರಿಕಾ ನೀತಿಯು
+
+(4) ಪಳನಿ ಬೆಟ್ಟಗಳು
+4 `` ಘೋಷಣೆಯಾದ ವರ್ಷ
+
+38. ಈ ಕೆಳಕಂಡ. ಯಾವ ಉಪನದಿಯು ಟು 1948
+ಕರ್ನಾಟಕದಲ್ಲಿ ಉಗಮಿಸುತ್ತದೆ ? (2) 1960
+(1) ಪಂಚಗಂಗಾ “2 ೫06
+4) 196%
+(2) ದೂಧಗಂಗಾ cS Ate
+(3) ತುಂಗಭದ್ರಾ 43. 8ನೇ ಅನುಸೂಚಿಯಲ್ಲಿ ಈ ಕೆಳಕಂಡ ಯಾವ
+ಷೆಯು ಸೇಪ! ಗಿಲ್ಲ?
+(4) ಕೊಯ್ದಾ ಭಾಷೆಯು ಸೇರ್ಪಡೆಯಾಗಿಲ್ಲ
+(1) ಹಿಂದಿ
+39. ಕರ್ನಾಟಕ ರಾಜ್ಯದಲ್ಲಿ ಗರಿಷ್ಟ ಪ್ರಮಾಣದಲ್ಲಿ (2) ಇಂಗ್ಲಿಷ್‌
+ಉತ್ಪಾದನೆಯಾಗುವ ಕಾಫಿ ಬೆಳೆ ಯಾವುದು ? (8) ಉರ್ದು
+(1) ಅರೇಬಿಕಾ (4) ಕೊಂಕಣಿ
+(2) ರೋಜಸ್ಟಾ 44, ಮಾಹಿತಿ ಹಕ್ಕು ಕಾಯಿದೆ ಜಾರಿಗೆ ಬಂದ ವರ್ಷ
+(8) ಲಿಬಿರಿಕಾ (1) 2005
+(4) ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ (2) 2004
+(3) 2006
+40. ಕರ್ನಾಟಕದಲ್ಲಿ ರೇಷ್ಮೆ ಪಟ್ಟಣ ಎಂದು ಹೆಸರಾದ (4) 2007
+ಊರು?
+45. ಭಾರತದ ಮೊದಲ ಚುನಾಯಿತ ಲೋಕಸಭೆಯು
+(1) ಚಾಮರಾಜನಗರ ರಚನೆಯಾದ ವರ್ಷ
+(2) ರಾಮನಗರ (1) 1950
+(2) 1952
+(3) ಚನ್ನಪಟ್ಟಣ
+- (3) 1949
+(4) ಪಿರಿಯಾಪಟ್ಟಣ (4) 1956
+
+K-I1/2011 (14-A)
+
+=== PAGE p-09
+॥॥॥॥1॥॥॥॥॥॥॥॥॥॥॥॥॥
+37. Eastern Ghats and Western Ghats |41, Sandalwood is largely found in
+
+೫೩ ೫ ಆ. (1) Tamil Nadu
+(1) Cardamom Hills (2) Kerala
+(2) Annamalai Hills (3) Karnataka
+
+(4) Andhra Pradesh
+(3) Nilgiri Hills
+೫83 42, In which year was the first
+(4) Palani Hills Industrial Policy declared in India ?
+
+(1) 1948
+38. Which of the following tributaries
+
+originates in Karnataka ? (2) 1960
+(1) Panch (3) 1956
+
+) Panchaganga
+ಆ (4) 1962
+
+(2) 10068887೯೩
+43. Which one of the following languages
+
+Sy ಕಚ ಕಂ is mot included in the VIII
+(4) Koyna Schedule ?
+(1) Hindi
+39. Which one of the following is the (2) English
+
+coffee produced in maximum (3) Urd
+quantity in Karnataka ? ಒಟ
+
+(4) Konkani
+(1) Arabica
+44. The Right to Information Act came
+
+2) Rowse into force in the year
+
+(3) Liberica (1) 2005
+(4) None of the above (2) 2004
+(3) 2006
+40. Silk town of Karnataka is (4) 2007
+(1) Chamarajanagara 45. The first elected Lok Sabha of India
+102106 ॥
+@) Ransnayers was constituted in the year
+(1) 1950
+(3) Channapattana (2) 1952
+(4) Periyapattana =
+(4) 1956
+
+GK-II/2011 (15-A)
+
+=== PAGE p-10
+GK-II/2011
+
+46. ಕೃಷ್ಣಾ ನದೀ ನೀರು. ವಿವಾದಗಳ ನ್ಯಾಯ
+
+ಮಂಡಳಿಯು  (101107-11) ಕರ್ನಾಟಕಕ್ಕೆ
+ನೀಡಿದ ತನ್ನ ಇತ್ತೀಚಿನ ತೀರ್ಪಿನಲ್ಲಿ ಆಲಮಟ್ಟಿ
+ಅಣೆಕಟ್ಟೆಯ ಪೂರ್ಣಜಲಾಶಯ ಮಟ್ಟದ (FRL)
+ಎಷ್ಟು ಮಟ್ಟದವರೆಗೆ. ನೀರಿನ ಸಂಗ್ರಹಣೆ
+ಮಾಡಲು ಅನುಮತಿ ನೀಡಿದೆ ?
+
+(1) 524-256 ಮೀಟರಗಳು
+(2) 519-60 ಮೀಟರಗಳು
+(3) 556-356 ಮೀಟರಗಳು
+
+(4) ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ
+
+47. ಸುಖಮರಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ, ಈ ಕೆಳಗಿನ
+
+ಯಾವ ವಿವರಣೆ ತಪ್ಪಾಗಿದೆ ?
+
+(1) ನೆದರ್‌ಲ್ಯಾಂಡ್ಸ್‌ ಮತ್ತು ಬೆಲ್ಜಿಯಂ
+ಗಳೆರಡೂ ಕೆಲವೊಂದು ಷರತ್ತುಗಳಿಗೆ
+ಒಳಪಟ್ಟು ಸುಖಮರಣಕ್ಕೆ ಅನುಮತಿ
+ನೀಡಿವೆ
+
+(2) ಸ್ವಿಟಜರ್‌ಲೆಂಡ್‌ ದೇಶವು. ನೆರವಿನ
+
+ಆತ್ಮಹತ್ಯೆಗೆ ಅನುಮತಿ ನೀಡಿದೆ. ಅದರೆ
+'ಸುಖಮರಣಕ್ಕಲ್ಲ
+
+(8) ಸುಖಮರಣ ಮತ್ತು ವೈದ್ಯ ನೆರವಿನ
+ಆತ್ಮಹತ್ಯೆಗಳೆರಡೂ ಯುನೈಟಡ್‌
+ಕಿಂಗ್‌ಡಮ್‌. ನಲ್ಲಿ ನ್ಯಾಯಸಮ್ಮತವಲ್ಲ
+
+ಎಂದು ಪರಿಗಣಿಸಲ್ಪಟ್ಟಿವೆ
+
+(4) ಸಂಯುಕ್ತ ಎಲ್ಲ
+ರಾಜ್ಯಗಳಲ್ಲಿಯೂ ಕ್ರಿಯಾಶೀಲ
+ಸುಖಮರಣವು (Active euthanasia)
+
+ನ್ಯಾಯಸಮ್ಮತ ವೆಂದು ಪರಿಗಣಿತವಾಗಿದೆ
+
+ಸಂಸ್ಥಾನದ
+
+48,
+
+49.
+
+50.
+
+51.
+
+(16-84)
+
+॥॥॥॥॥1॥॥॥॥॥॥॥॥॥॥1॥॥
+20110 ಜನಗಣತಿಯ ಪ್ರಕಾರ ಒಟ್ಟಾರೆ
+ರಾಷ್ಟ್ರವ್ಯಾಪಿ ಲೈಂಗಿಕ ಅನುಪಾತ ಎಷ್ಟಿದೆ ?
+
+(1) 1084
+(2) 933
+(3) 940
+(4) 954
+
+Great Soul : Mahatma Gandhi And
+His Struggle With India ಎಂಬ
+ವಿವಾದಾತ್ಮಕ ಕೃತಿಯ Fe, ಯಾರು ?
+
+(1) ಜೋಸೆಫ್‌ ಲೆಲಿವೆಲ್ಡ್‌
+
+(2) ಅಲೆಕ್ಸ್‌ ವಾನ್‌ ಟನ್ಹಲ್‌ಮನ್‌
+(8) ಜಾನ್‌ ಗ್ರಿಶಮ್‌
+
+(4) ನಸ್ಸೀಂ ನಿಕೊಲಾಸ್‌ ತಾಲಿಬ್‌
+
+CWG ಹಗರಣದಲ್ಲಿ ಬಂಧಿತರಾದ ವ್ಯಕ್ತಿ
+(1) ಆರ್‌.ಕೆ. ಚಂದೋಲಿಯಾ
+
+(2) ಸಿದ್ಧಾರ್ಥ್‌ ಬೆಹುರಾ
+
+(8) ಅಸಿಫ್‌ ಬಲ್ವಾ
+
+(4) ಲಲಿತ್‌ ಭಾನೋಟ್‌
+
+2011 ರಲ್ಲಿ ಪ್ರಪಂಚದಾದ್ಯಂತ ‘Earth Hour’
+ಎಂದು ಆಚರಿಸಲಾದ ದಿನ ಯಾವುದು ?
+
+(1) ಜನವರಿ 1
+(2) ಮಾರ್ಚ್‌ 26
+(8) ಫೆಬ್ರವರಿ 28
+(4) ಏಪ್ರಿಲ್‌ 5
+
+=== PAGE p-11
+॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+46. What is the storage level in the
+Almatti dam to a full reservoir level
+(FRL) allowed by the Krishna Water
+Disputes Tribunal (KWDT-II) for
+Karnataka in the recent verdict ?
+
+(1) 524-256 metres
+
+(2) 519-60 metres
+
+(3) 556-356 metres
+
+(4) None of the above
+
+47. In connection with euthanasia, which
+one of the following statements is
+not correct ?
+
+(1) Both the Netherlands and
+Belgium permit euthanasia with
+certain conditions
+
+(2) Switzerland permits assisted
+suicide but not euthanasia
+
+(3) Both euthanasia and
+physician-assisted suicide ೩೯೮
+illegal in the United Kingdom
+
+(4) Active euthanasia is legal in all
+States in the United States
+
+GK-IT/2011
+
+(17-A)
+
+49.
+
+50.
+
+51.
+
+What is the overall sex ratio
+nationwide as per 2011 Census ?
+
+(1) 1084
+
+(2) 933
+
+(3) 940
+
+(4) 954
+
+Who is the author of _ the
+controversial book, Great Soul
+
+Mahatma Gandhi And His Struggle
+With India ?
+
+(1) Joseph Lelyveld
+
+(2) Alex von Tunzelmann
+(3) John Grisham
+
+(4) Nassim Nicholas Taleb
+
+Who among the following was
+arrested for the CWG scam ?
+
+(1) R.K. Chandolia
+(2) Siddartha Behura
+(3) Asif Balwa
+
+(4) Lalit Bhanot
+
+On which day was the ‘Earth Hour’
+celebrated throughout the globe in
+2011 ?
+
+(1) 15 January
+(2) 26% March
+(3) 28% February
+(4) 5% April
+
+=== PAGE p-12
+52.
+
+53.
+
+GK-II/2011
+
+ಕರ್ನಾಟಕದಲ್ಲಿ, ಕನ್ನಡ ಅಭಿವೃದ್ಧಿ ಪ್ರಾಧಿಕಾರದ
+ಈಗಿನ ಅಧ್ಯಕ್ಷರು ಯಾರು ?
+
+(1) ಎಸ್‌.ಎಲ್‌. ಬೈರಪ್ಪ
+(2) ವಾಟಾಳ್‌ ನಾಗರಾಜ್‌
+(3) ಮುಖ್ಯಮಂತ್ರಿ ಚಂದ್ರು
+(4) ಪಾಟೀಲ ಪುಟ್ಟಪ್ಪ
+
+ಕರ್ನಾಟಕ ರಾಜ್ಯ ಸರ್ಕಾರದ ಮಹತ್ವಾಕಾಂಕ್ಷಿ
+ಯೊಜನೆ "ಆಸರೆ' ಯಾವುದಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ ?
+
+(1) ಉತ್ತರ ಕರ್ನಾಟಕದಲ್ಲಿ, 2009 ರಲ್ಲಿನ
+ಪ್ರವಾಹದ ಹಾವಳಿಯಿಂದ ತೀವ್ರ
+ತೊಂದರೆಗೊಳಗಾದ ಜನರಿಗಾಗಿ
+ಮನೆಗಳನ್ನು ನಿರ್ಮಿಸುವುದು
+
+ಬಡತನದ ರೇಖೆಗಿಂತ ಕೆಳಗಿರುವ ಜನರಿಗೆ
+ವಸತಿಯನ್ನು ಒದಗಿಸುವುದು
+
+ಭಿಕ್ಬುಕರಿಗೆ ಹಾಗೂ ಮನೆ ಇಲ್ಲದವರಿಗೆ
+ವಸತಿಯನ್ನು ಒದಗಿಸುವುದು
+ಕ್ರೀಡೆಗಳಲ್ಲಿ ಸಾಧನೆ
+
+ವಸತಿಯನ್ನು ಒದಗಿಸುವುದು
+
+(2)
+(8)
+
+(4) ಮಾಡಿದವರಿಗೆ
+
+2018ರ ಮಾರ್ಚ್‌ ತಿಂಗಳಲ್ಲಿ “ಮಿಲಿಯನ್‌
+
+ಮಾರ್ಚ್‌” ಕಾರ್ಯಕ್ರಮದ ಕರೆಯನ್ನು
+
+ನೀಡಿದರ ಉದೇಶ
+ಉಂ a
+
+(1) ಹೋಸ್ತಿ ಮುಬಾರಕ್‌ ಅವರನ್ನು 57.
+ಉಚ್ಛಾಟಿಸುವುದು
+
+(8) ಯೆಮೆನ್‌ನ ಅಧ್ಯಕ್ಷರನ್ನು
+ವಿರೋಧಿಸುವುದು
+
+(8) ತೆಲಂಗಾಣ ರಾಜ್ಯ ಸ್ಥಾಪನೆಯ ಸಲುವಾಗಿ
+
+(4) ನಾಗರಿಕ ಸಮಾಜದ ಪ್ರೇರಣೆಯ
+ಮೂಲಕ ರೂಪಿಸಲಾದ ಜನಲೋಕಪಾಲ
+ವಿಧೇಯಕವನ್ನು ಜಾರಿಗೊಳಿಸುವಂತೆ
+ಆಗ್ರಹಿಸುವುದು
+
+(18-18)
+
+58.
+
+56.
+
+INN NO
+
+ದೇವದೂಷಣೆ ಪ್ರಕರಣ (blasphemy issue)
+ಕ್ಕಾಗಿ ತೆಹ್ರೀಕ್‌-ಎ-ತಾಲಿಬಾನ್‌ ನಿಂದ ಇತ್ತೀಚೆಗೆ
+ಹತ್ಯೆಗೀಡಾದ ಪಾಕಿಸ್ತಾನದ ಸಚಿವರ ಹೆಸರು
+
+(1) ವಾಜಿದ್‌ ದುರ್ರಾನಿ
+(2) ಶಹಬಾಜ್‌ ಭಟ್ಟಿ
+(8) ಶೆರ್ರಿ ರೆಹಮಾನ್‌
+
+(4) ಸಲ್ಮಾನ್‌ ತಾಸೀರ್‌
+
+2011 ರ ಕೇಂದ್ರ ಬಜೆಟ್‌ನಲ್ಲಿ ಮಂಡನೆಯಾದ
+
+ಭಾರತ್‌ ನಿರ್ಮಾಣ್‌ ಕಾರ್ಯಕ್ರಮದ
+ವ್ಯಾಪ್ತಿಯಲ್ಲಿ. ಈ ಕೆಳಕಂಡ ಯಾವುದು
+ಸೇರ್ಪಡೆಯಾಗಿಲ್ಲ?
+
+(1) ಮಹಾತ್ಮ ಗಾಂಧಿ ರಾಷ್ಟ್ರೀಯ ಗ್ರಾಮೀಣ
+
+ಉದ್ಯೋಗ ಖಾತರಿ ಅಧಿನಿಯಮ
+
+(2) ಪ್ರಧಾನ ಮಂತ್ರಿಯವರ ಗ್ರಾಮ ಸಡಕ್‌
+
+ಯೊಜನೆ
+
+(8) ರಾಜೀವ್‌ ಗಾಂಧಿ
+
+ವಿದ್ಯುದೀಕರಣ ಯೊಜನೆ
+
+ಗ್ರಾಮೀಣ
+
+(4) ರಾಷ್ಟ್ರೀಯ ಗ್ರಾಮೀಣ ಕುಡಿಯುವ ನೀರಿನ
+
+ಯೋಜನೆ
+
+ಈ ಕೆಳಕಂಡ ಯಾವ ವಿದ್ಯುತ್‌ ಕಂಪನಿಯು
+ಭಾರತದ ಮೊತ್ತಮೊದಲ ತೆಲುವ ಸೌರ
+ಸ್ಥಾವರವನ್ನು ನಿರ್ಮಿಸಲಿದೆ ?
+
+(1) NTPC
+(2) ಟಾಟಾ ಪವರ್‌
+(8) ರಿಲಯನ್ಸ್‌ ಪವರ್‌
+
+(4) ನಾಗಾರ್ಜುನ ಪವರ್‌ ಕಾರ್ಪೊರೇಶನ್‌
+
+=== PAGE p-13
+52.
+
+53.
+
+GK-II/2011
+
+Who is the present Chairman of
+Kannada Development Authority in
+Karnataka ?
+
+(1) S.L. Bhairappa
+(2) Vatal Nagaraj
+(3) Mukhyamantri Chandru
+
+(4) Patil Puttappa
+
+‘Asare’, an ambitious scheme of the
+Karnataka State Government is
+related to
+
+(1) construction of houses for the
+people adversely affected by 2009
+floods in north Karnataka
+
+(2) providing shelter for the BPL
+
+groups
+
+(3) providing shelter for beggars and
+
+homeless
+
+(4) providing shelter for achievers in
+
+sports
+
+The call for “Million March”
+programme in March 2011 was given
+
+(1) to oust Hosni Mubarak
+
+(2) to oppose the President of Yemen
+
+(3) towards the creation of Telangana
+
+state
+
+(4) demanding passing of the Jan
+Lokpal Bill drafted through a
+
+civil society initiative
+
+55.
+
+56.
+
+57.
+
+(19-A)
+
+Name the minister of Pakistan who
+
+was recently assassinated on
+blasphemy issue’ by
+Tehreek-e-Taliban.
+
+(1) Wajid Durrani
+(2) Shahbaz Bhatti
+(3) Sherry Rehman
+
+(4) Salman Taseer
+
+Which one of the following sectors is
+not covered in the Bharat Nirman
+Programme presented in the Union
+Budget, 2011 ?
+
+(1) Mahatma Gandhi National Rural
+
+Employment Guarantee Act
+
+(2) Pradhan Mantri Gram Sadak
+
+Yojana
+
+(3) Rajiv Gandhi Grameen
+
+Vidyutikaran Yojana
+
+(4) National Rural Drinking Water
+
+Programme
+
+Which one of the following power
+companies is going to build India’s
+first floating solar plant ?
+
+(1) NTPC
+(2) Tata Power
+(3) Reliance Power
+
+(4) Nagarjuna Power Corporation
+
+=== PAGE p-14
+58.
+
+59.
+
+GK-II/2011
+
+2011ರ ಮಾರ್ಚ್‌ ತಿಂಗಳಲ್ಲಿ, ವಿಶ್ವ ಕನ್ನಡ
+ಸಮ್ಮೇಳನವನ್ನು ಯಾವ ನಗರದಲ್ಲಿ
+ನಡೆಸಲಾಯಿತು ?
+
+(1) ಬೆಂಗಳೂರು
+(2) ಬೆಳಗಾಂ
+(8) ಶಾರ್ಜಾ
+
+(4) ನ್ಯೂಯಾರ್ಕ್‌
+
+ಯುನೆಸ್ಕೋದ ಇಾಂಸ್ಕೃತಿಕ ಭೂದೃಶ್ಯ? ದಲ್ಲಿ
+ಸೇರ್ಪಡೆ ಮಾಡಿಕೊಳ್ಳುವಂತೆ ಈ
+ಕೆಳಕಂಡವುಗಳನ್ನು ನಾಮನಿರ್ದೇಶನ ಮಾಡಲು
+ಭಾರತ ಸರ್ಕಾರವು ಪ್ರಸ್ತಾಪಿಸಿದೆ
+
+(1) ಗೋವಾ
+
+(2) ಕೇರಳ ದಲ್ಲಿರುವ ಕೋವಳಂ ಕಡಲ ಕಿನಾರೆ
+
+(3) ಮಜುಲಿ, ಅಸ್ಸಾಂನ ನದೀ ದ್ವೀಪ
+
+(4) ಮುಂಬೈನ ಮೆರೀನ್‌ ಡ್ರೈವ್‌
+
+ಜಂಟಿ ಸಂಸದೀಯ ಸಮಿತಿಯೊಂದು (080) ಈ
+ಕೆಳಕಂಡದ್ದಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಹಗರಣವನ್ನು
+ಪ್ರಸ್ತುತದಲ್ಲಿ ತನಿಖೆಮಾಡುತ್ತಿದೆ
+
+(1) 26-ಸೆಕ್ಟಂ
+ತ್ರ
+
+ಬಿ.
+
+(2) 30-ಸ್ಪೆಕ್ಸಂ
+ಟ್ರ
+
+Oy
+
+(8) ಕಾಮನ್‌ವೆಲ್ಟ್‌ ಕ್ರೀಡೆಗಳು 2010
+
+(4) ಐ.ಪಿ.ಎಲ್‌. ಕ್ರಿಕೆಟ್‌
+
+61.
+
+62.
+
+(20-A)
+
+॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+ಒಂದೆರಡು ಜಿಲ್ಲೆಗಳ ಅನುಕೂಲಕ್ಕಾಗಿ
+ಕರ್ನಾಟಕದ ಈ ಕೆಳಕಂಡ ನದಿಗಳ ಹರಿವನ್ನು
+ತಿರುವು ಮುರುವು ಮಾಡುವ ಬಗ್ಗೆ ಮಾತುಗಳು
+ಕೇಳಿಬರುತ್ತಿದೆ.
+
+(1) ಕಾವೇರಿ
+
+(2) ಹೇಮಾವತಿ
+
+(3) ಕಾಳಿ
+
+(4) ನೇತ್ರಾವತಿ
+
+ಭಾರತದ ಜನಸಂಖ್ಯಾ ಗಣತಿಯನ್ನು
+ವರ್ಷಗಳಿಗೊಮ್ಮೆ ನಡೆಸಲಾಗುತ್ತದೆ. ಮತ್ತು
+ಇತ್ತೀಚಿನ ಜನಗಣತಿಯು ರಲ್ಲಿ
+ನಡೆಯಿತು. ಈ ತೆರಪು ಬಿಟ್ಟ ಜಾಗಗಳಿಗೆ
+ಸರಿಯಾಗಿ ತುಂಬ ಬೇಕಾದ ಅಂಕಿಗಳು
+ಕೆಳಕಂಡಂತಿವೆ.
+
+(1) (5, 2011)
+
+(2) (10, 2011)
+
+(3) (5, 2010)
+
+(4) (10, 2010)
+
+PAN ಎಂಬ ಸಂಕ್ಟೇಪಾಕ್ಟರಗಳ ವಿಸ್ತೃತ ರೂಪ
+ಹೀಗಿದೆ
+
+(1) Public Account Number
+
+(2) Personal Account Number
+
+(3) Permanent Account Number
+
+(4) Postal Account Number
+
+ನಕ್ಸಲೀಯ ಚಳುವಳಿಯು ಈ ಕೆಳಕಂಡ ರಾಜ್ಯದ
+
+ನಕ್ಸಲ್‌ಬಾರೀ ಪ್ರದೇಶದಲ್ಲಿ ಉಗಮಿಸಿತು
+(1) ಅಸ್ಸಾಂ
+
+(2) ಆಂದ್ರ ಪ್ರದೇಶ
+
+(8) ಕೇರಳ
+
+(4) ಪಶ್ಚಿಮ ಬಂಗಾಳ
+
+=== PAGE p-15
+58.
+
+59.
+
+60.
+
+GK-II/2011
+
+The World Kannada Meet was held
+in March 2011 in the city of
+
+(1) Bengaluru
+(2) Belgaum
+(3) Sharjah
+
+(4) New York
+
+Which one of the following places
+has the Indian Government proposed
+to nominate for inclusion in the
+‘cultural landscape’ category of
+UNESCO ?
+
+(1) Goa
+
+(2) Kovalam beach in Kerala
+
+(3) Majuli, Assam’s river island
+
+(4) Marine Drive in Mumbai
+
+A Joint Parliamentary Committee
+(JPC) is currently probing a scam
+regarding
+
+(1) 2G-spectrum
+(2) 3G-spectrum
+(3) Commonwealth Games 2010
+
+(4) IPL Cricket
+
+61.
+
+62.
+
+63.
+
+(21-A)
+
+There has been a talk to reverse the
+flow of the following rivers in
+Karnataka to benefit a couple of
+districts :
+
+(1) Cauvery
+(2) Hemavathy
+(3) Kali
+
+(4) Netravathy
+
+The population Census of India is
+
+conducted once in years
+and the latest Census was in
+
+The numbers that
+correctly fill up the gaps are,
+
+respectively
+
+(1) (5, 2011)
+(2) (10, 2011)
+(3) (5, 2010)
+(4) (10, 2010)
+
+The short form PAN stands for
+(1) Public Account Number
+
+(2) Personal Account Number
+(3) Permanent Account Number
+
+(4) Postal Account Number
+
+The Naxalite movement originated in
+Naxalbari region of
+
+(1) Assam
+
+(2) Andhra Pradesh
+(3) Kerala
+
+(4) West Bengal
+
+=== PAGE p-16
+65.
+
+66.
+
+67.
+
+68.
+
+GK-II/2011
+
+ಕೆಳಕಂಡ ನದಿಯನ್ನು ಪುನರುಜ್ಜೀವಗೊಳಿಸಲು
+ಪ್ರಸ್ತಾವಿಸಲಾಗಿದೆ
+
+(1) ಅರ್ಕಾವತಿ
+
+(2) ವೃಷಭಾವತಿ
+
+(8) ಹೇಮಾವತಿ
+
+(4) ಕುಮುದ್ಧತಿ
+
+ಜೂಲಿಯನ್‌ ಅಸಾಂಜೆ ಯವರ ಹೆಸರು
+ಯಾವುದಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆ ?
+
+(1) ನೊಬೆಲ್‌ ಬಹುಮಾನ
+
+(2) ಮಾನವ ಹಕ್ಕುಗಳ ಚಳುವಳಿ
+
+(8) ವಿಕಿಲೀಕ್ಸ್‌
+
+(4) ಸೈಬರ್‌ ಭದ್ರತೆ
+
+ಅತ್ಯಧಿಕ ಪರಮಾಣು ವಿಕಿರಣಕ್ಕಾಗಿ 2011 ರ
+ಮಾರ್ಚ ತಿಂಗಳಲ್ಲಿ ಈ ಕೆಳಕಂಡ ಪರಮಾಣು
+ರಿಯಾಕ್ಟರ್‌ ಸುದ್ಧಿಯಲ್ಲಿದ್ದಿತು
+
+(1) ಚೆರ್ನೊಬಿಲ್‌
+
+(2) ಫುಕುಶಿಮಾ-ಡಯಿಚಿ
+
+(3) ಜೈತಾಪುರ್‌
+
+(4) ತ್ರೀ ಮೈಲ್‌ ಐಲ್ಯಾಂಡ್‌
+
+ಬೆಂಗಳೂರು. ನಗರವನ್ನು ಪ್ಲಾಸ್ಟಿಕ್‌ ಮುಕ್ತ
+ನಗರವನ್ನಾಗಿ ಮಾಡುವ ಪ್ರಯತತ್ನದಲ್ಲಿ, ರಾಜ್ಯ
+ಸರ್ಕಾರವು 2011 ರ ಮಾರ್ಚ್‌ 15 ರಿಂದ
+ಜಾರಿಗೆ ಬರುವಂತೆ. ಈ ಕೆಳಕಂಡದ್ದಕ್ಕಿಂತ ಕಡಿಮೆ
+
+ದಪ್ಪವಿರುವ ಪ್ಲಾಸ್ಟಿಕ್‌ಗಳ ಬಳಕೆಯನ್ನು
+ನಿಷೇಧಿಸಿದೆ
+
+(1) 20 ಮೈಕ್ರಾನ್‌ಗಳಿಗಿಂತ ಕಡಿಮೆ
+(2) 80 ಮೈಕ್ರಾನ್‌ಗಳಿಗಿಂತ ಕಡಿಮೆ
+(3) 40 ಮೈಕ್ರಾನ್‌ಗಳಿಗಿಂತ ಕಡಿಮೆ
+(4) 45 ಮೈಕ್ರಾನ್‌ಗಳಿಗಿಂತ ಕಡಿಮೆ
+
+69.
+
+70.
+
+1].
+
+72.
+
+(22-A)
+
+ಇತ್ತೀಚಿಗೆ ನಡೆದ ಹುಲಿಗಳ ಸಂಖ್ಯಾ ಗಣತಿಯ
+ಪ್ರಕಾರ ಕರ್ನಾಟಕದಲ್ಲಿರುವ ಹುಲಿಗಳ ಸಂಖ್ಯೆ
+(ಸುಮಾರು)
+
+(1) 500
+(2) 800
+(3) 700
+(4) 1200
+
+ಅಂತರರಾಷ್ಟ್ರೀಯ ಕ್ರಿಕೆಟ ಕೌನ್ಸಿಲ್‌ನ ಅಧ್ಯಕ್ಷರು
+ಯಾರು ?
+
+(1) ಮುಖೇಶ್‌ ಅಂಬಾನಿ
+
+(2) ಜಗ್‌ಮೋಹನ್‌ ದಾಲ್ಮಿಯಾ
+(8) ಶರದ್‌ ಪವಾರ್‌
+
+(4) ಸೈಮನ್‌ ಟಾಫೆಲ್‌
+
+ಲಭ್ಯವಿರುವ 2011 ರ ಜನಗಣತಿ ಅಂಕಿ
+ಸಂಖ್ಯೆಗಳ (ಪ್ರಾಥಮಿಕ) ಪ್ರಕಾರ, ಕರ್ನಾಟಕದ
+ಜನಸಂಖ್ಯೆ
+
+(1) 7:5 ಕೋಟಿ
+(2) 6-1 ಕೋಟಿ
+(3) 8-2 ಕೋಟಿ
+(4) 5.4 ಕೋಟಿ
+
+2010 ರ ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಬ್ರಿಟಿಷ್‌ ಪೆಟ್ರೋಲಿಯಂ
+ಕಂಪನಿಯಿಂದ ಅತಿ ಹೆಚ್ಚು ತೈಲ ಸೋರಿಕೆ ಯಾವ
+ಪ್ರದೇಶದಲ್ಲಿ ಆಯಿತು ?
+
+(1) ಯು.ಎಸ್‌.ಎ.
+
+(2) ಗಲ್ಫ್‌ ಆಫ್‌ ಮೆಕ್ಸಿಕೊ
+(3) ಬಾಂಬೆ ಹೈ
+
+(4) ಪರ್ಶಿಯನ್‌ ಗಲ್ಫ್‌
+
+=== PAGE p-17
+ANITA
+
+65.
+
+66.
+
+67.
+
+GK-II/2011
+
+Which one of the following rivers is
+proposed to be rejuvenated ?
+
+(1) Arkavathy
+
+(2) Vrushabhavathy
+(3) Hemavathy
+
+(4) Kumudwathy
+
+The name of Julian Assange is
+associated with
+
+(1) Nobel Prize
+
+(2) Human Rights Movement
+(3) WikiLeaks
+
+(4) Cyber Security
+
+The atomic reactor in
+was in the news in March 2011 for
+excessive atomic radiation.
+
+(1) Chernobyl
+(2) Fukushima-Daiichi
+(3) Jaitapur
+(4) Three Mile Island
+
+In a bid to make Bengaluru City
+
+plastic-free the State Government
+
+has banned, effective from March 15,
+2011, the use of plastics of thickness
+less than
+
+(1) 20 microns
+(2) 30 microns
+(3) 40 microns
+
+(4) 45 microns
+
+69.
+
+70.
+
+71.
+
+72.
+
+According to the recently held tiger
+census, Karnataka is home _ to
+(approximately)
+
+(1) 500 tigers
+(2) 800 tigers
+(3) 700 tigers
+(4) 1200 tigers
+
+The President of the International
+Cricket Council is
+
+(1) Mukesh Ambani
+(2) Jagmohan Dalmiya
+(3) Sharad Pawar
+
+(4) Simon Taufel
+
+According to the 2011 Census figures
+(preliminary) that have been made
+
+available, the population of
+
+Karnataka is
+(1) 7-5 crore
+(2) 6:1 crore
+(3) 8-2 crore
+(4) 5:4 crore
+
+The largest oil spill by a British
+Petroleum Company in April 2010
+occurred in
+
+(1) U.S.A.
+
+(2) Gulf of Mexico
+(3) Bombay High
+(4) Persian Gulf
+
+=== PAGE p-18
+78.
+
+74.
+
+75.
+
+76.
+
+GK-II/2011
+
+ಇತ್ತೀಚೆಗೆ ಅರೇಬಿಯನ್‌ ಸಮುದ್ರದಲ್ಲಿ ವರ್ತಕ
+ಹಡಗುಗಳ ಮೇಲೆ ಆಕ್ರಮಣ ಮಾಡಿ
+ನಾವಿಕರನ್ನು ಒತ್ತೆಯಾಳುಗಳಾಗಿ ತೆಗೆದುಕೊಂಡು
+ಹೋಗುತ್ತಿರುವ ದರೋಡೆಕೋರರು ಯಾವ
+ದೇಶಕ್ಕೆ ಸೇರಿದ್ದಾರೆ ?
+
+(1) ಉಗಾಂಡ
+(2) ಬೊಲಿವಿಯಾ
+(8) ಸೊಮಾಲಿಯಾ
+(4) ಲಿಬಿಯಾ
+
+ರಾಜ್ಯ ಸಭೆಯಲ್ಲಿ
+
+ರಾಗಿರುವವರು
+
+(1) ಸುಷ್ಮಾ ಸ್ವರಾಜ್‌
+ಅರುಣ್‌ ಜೈಟ್ಲಿ
+ಎಲ್‌.ಕೆ. ಅಡ್ವಾಣಿ
+
+ಪ್ರತಿಪಕ್ಷದ. ನಾಯಕ
+
+(2)
+(3)
+
+(4) ಅನಂತ ಕುಮಾರ್‌
+
+ಇತ್ತೀಚೆಗೆ ಸುದ್ಧಿಯಲ್ಲಿದ್ದಂಥ, ಬಾಂಗ್ಲಾದೇಶದ
+ನೊಬೆಲ್‌ ಬಹುಮಾನ ಪುರಸ್ಕೃತರ ಹೆಸರು
+
+(1) ಮುಜೀಬುರ್‌ ರೆಹ್ಮಾನ್‌
+(2) ಮೊಹಮದ್‌ ಯೂನುಸ್‌
+(8) ಶೇಕ್‌ ಹಸೀನಾ
+
+(4) ಬೇಗಂ ನಜಾರಿತ್‌
+
+ಇತ್ತೀಚೆಗೆ ಬಹಿರಂಗ ಪಡಿಸಲಾದ 2011 ರ
+ಪ್ರಾಥಮಿಕ ಜನಗಣತಿ ಅಂಕಿ ಸಂಖ್ಯೆಗಳ ಪ್ರಕಾರ
+ಕರ್ನಾಟಕದ ಸಾಕ್ಟರತಾ ಪ್ರಮಾಣವು
+
+(1) 70%
+(2) 75.6%
+(3) 66-6%
+(4) 80%
+
+77.
+
+78.
+
+79.
+
+(24-A)
+
+ಇತ್ತೀಚಿಗೆ ಬಿಡುಗಡೆಯಾದ 2011ರ ಪ್ರಾಥಮಿಕ
+ಜನಗಣತಿ ಅಂಕಿ ಸಂಖ್ಯೆಗಳ ಪ್ರಕಾರ ಕೆಳಕಂಡ
+ಯಾವ ಗಾುಂಪಿನ ರಾಜ್ಯಗಳಲ್ಲಿನ ಜನಸಂಖ್ಯಾ
+ಸಾಂದ್ರತೆಯು ಪ್ರತಿ ಚದರ ಕಿಮೀಗೆ 500 ಕ್ಕಿಂತ
+ಹೆಜ್ಜಾಗಿದೆ ?
+
+(1) ಕರ್ನಾಟಕ, ಅಂಧ್ರ ಪ್ರದೇಶ, ದೆಹಲಿ
+(2) ತಮಿಳ ನಾಡು, ಕೇರಳ, ದೆಹಲಿ
+(8) ಮಹಾರಾಷ್ಟ್ರ, ಮಧ್ಯ ಪ್ರದೇಶ, ದೆಹಲಿ
+
+(4) ಪುದುಚೆರಿ, ಚಂಡೀಘರ್‌, ಗೋವಾ
+
+ಕೇಂದ್ರ ಕೃಷಿ ಸಚಿವರು ಬಹಿರಂಗ ಪಡಿಸಿದ
+ಇತ್ತೀಚಿನ ಅಂಕಿ ಅಂಶಗಳ ಪ್ರಕಾರ, ಭಾರತದಲ್ಲಿ
+ಈ ವರ್ಷ ಆಹಾರಧಾನ್ಯದ ಉತ್ಪಾದನೆಯು
+ಹಿಂದೆಂದಿಗಿಂತಲೂ ಅತಿ ಹೆಚ್ಚಿನ ಮಟ್ಟವನ್ನು
+ತಲುಪಿದ್ದು ಅದು ಹೀಗಿದೆ
+
+(1) 400 ಮಿಲಿಯನ್‌ ಟನ್‌ಗಳು
+(2) 150 ಮಿಲಿಯನ್‌ ಟನ್‌ಗಳು
+(8) 285 ಮಿಲಿಯನ್‌ ಟನ್‌ಗಳು
+
+(4) 275 ಮಿಲಿಯನ್‌ ಟನ್‌ಗಳು
+
+ಕಳಸಾ ಮತ್ತು ಬಂಡೂರಿ ಎಂಬುವು ಕೆಳಕಂಡದ್ದರ
+ಎರಡು ಉಪನದಿಗಳಾಗಿವೆ
+
+(1) ಕೃಷ್ಣಾ ಜಲಾನಯನ
+(2) ಮಹಾದಾಯಿ ಜಲಾನಯನ
+(3) ಗೋದಾವರಿ ಜಲಾನಯನ
+
+(4) ಕಾವೇರಿ ಜಲಾನಯನ
+
+=== PAGE p-19
+73.
+
+74.
+
+75.
+
+76.
+
+GK-II/2011
+
+The pirates who have been attacking
+merchant ships recently 1೧ the
+Arabian Sea and taking the sailors
+as hostages are from
+
+(1) Uganda
+
+(2) Bolivia
+
+(3) Somalia
+
+(4) Libya
+
+Who is the leader of the Opposition
+in the Rajya Sabha ?
+
+(1) Sushma Swaraj
+(2) Arun Jaitley
+(3) L.K. Advani
+(4) Anantha Kumar
+
+Name the Nobel Prize winner from
+Bangladesh who was in the news
+recently.
+
+(1)
+(2)
+(3)
+(4)
+
+Mujibur Rehman
+Muhammad Yunus
+Sheikh Hasina
+Begum Nazareth
+
+According to the preliminary 2011
+
+Census figures that were made
+public recently, Karnataka’s literacy
+
+rate is
+
+(1) 70%
+(2) 75-6%
+(3) 66-6%
+(4) 80%
+
+77.
+
+78.
+
+79.
+
+(25-A)
+
+Which of the following groups of
+states has a population density of
+above 500 per sq. km as per the
+preliminary 2011 Census figures
+
+released recently ?
+
+(1) Karnataka, Andhra Pradesh,
+
+Delhi
+(2)
+(3)
+
+Tamil Nadu, Kerala, Delhi
+
+Maharashtra, Madhya Pradesh,
+Delhi
+
+(4) Puducherry, Chandigarh, Goa
+
+According to some latest figures
+made public by the Union Minister
+for India’s
+production this year is at an all-time
+
+high of
+
+Agriculture, foodgrain
+
+(1) 400 million tonnes
+(2) 150 million tonnes
+(3) 235 million tonnes
+
+(4) 275 million tonnes
+
+Kalasa and Banduri are the two
+
+tributaries of
+
+(1) Krishna basin
+(2) Mahadayi basin
+(8) Godavari basin
+
+(4) Cauvery basin
+
+=== PAGE p-20
+80.
+
+81.
+
+82.
+
+GK-II/2011
+
+ಮಾನವ ಅಭಿವೃದ್ಧಿ ಸೂಚಿಯು ಈ
+
+ಕೆಳಕಂಡವುಗಳ ಸಂಮಿಶ್ರ ಸೂಚಿಯಾಗಿದೆ
+(1) ಆದಾಯ, ವ್ಯಾಪಾರ ಮತ್ತು ಹೂಡಿಕೆ
+(2) ಬಡತನ, ಮಾನವಹಕ್ಕುಗಳು ಮತ್ತು ಲಿಂಗ
+(8) ಅದಾಯ, ಆರೋಗ್ಯ ಮತ್ತು ಶಿಕ್ಷಣ
+
+(4) ಆರೋಗ್ಯ. ಶಿಕ್ಷಣ ಮತ್ತು ಪೌಷ್ಠಿಕತೆ
+
+‘BOSQ8 aoa . ಈ ಕೆಳಕಂಡ
+ವ್ಯಾಪ್ತಿಯಲ್ಲಿರುವ. ದೂರವಾಣಿಗಳ ಸಂಖ್ಯೆಗೆ
+ಸಂಬಂಧಿಸಿದೆ
+
+(1) ಪ್ರತಿ ಚದರ ಕಿಲೋಮೀಟರ್‌
+ವಿಸ್ತೀರ್ಣದಲ್ಲಿರುವ
+
+(2) 10,000 ಚದರ ಕಿಲೋಮೀಟರ್‌
+
+ವಿಸ್ತೀರ್ಣ ದಲ್ಲಿರುವ
+(8) ಪ್ರತಿ 100 ವ್ಯಕ್ತಿಗಳಿಗೆ
+
+(4) ಪ್ರತಿ ಒಂದು ಲಕ್ಷ ಜನಸಂಖ್ಯೆಗೆ
+
+2011-120 ಸಾಲಿಗೆ ಮಂಡಿತವಾದ
+ಕರ್ನಾಟಕದ ಬಜೆಟ್ಟಿನಲ್ಲಿ ದೇಶದಲ್ಲಿ ಪ್ರಥಮ
+ಬಾರಿಗೆ ಕೆಳಕಂಡದ್ದಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಪ್ರತ್ಯೇಕ
+ಬಜೆಟ್‌ ರೂಪಿತವಾಗಿದೆ
+
+(1) ಕೃಷಿ ಕ್ಷೇತ್ರ
+(2) ಕೈಗಾರಿಕಾ ಕ್ಷೇತ್ರ
+(3) ವ್ಯಾಪಾರ ಕ್ಷೇತ್ರ
+
+(4) ಸಾಗಾಣಿಕಾ ಕ್ಷೇತ್ರ
+
+83.
+
+85.
+
+86.
+
+(26-A)
+
+ಕೇಂದ್ರ ಸರ್ಕಾರದ ರಾಷ್ಟ್ರೀಯ ಗ್ರಾಮೀಣ
+ಅರೋಗ್ಯ ನಿಯೋಗದ ಅವಧಿಯು
+
+(1) 2005 ರಿಂದ 2011
+(2) 2005 ರಿಂದ 2012
+(3) 2005 ರಿಂದ 2013
+(4) 2005 ರಿಂದ 2014
+
+ಭಾರತ ಸರ್ಕಾರದ ರಾಷ್ಟ್ರೀಯ ಪಿಂಚಣಿ
+
+ಯೋಜನೆಯು ಕೆಳಕಂಡ ದಿನಾಂಕದಿಂದ ಜಾರಿಗೆ
+ಬರುವಂತೆ ಎಲ್ಲ ಪ್ರಜೆಗಳಿಗೂ ವ್ಯಾಪಿಸಿದೆ
+
+(1) 1 ಮೇ, 2008
+(2) 1 ಮೇ, 2009
+(8) 1 ಮೇ, 2010
+(4) 1 ಮೇ, 2011
+
+ನಮ್ಮ ದೇಶದಲ್ಲಿ ಕನ್ನಡ ಭಾಷೆಯು
+
+(1) ಎರಡನೇ ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಭಾಷೆಯಾಗಿದೆ
+
+(2) ಮೂರನೇ ಅತ್ಯಂತ ಪ್ರಾಚೀನ
+
+ಭಾಷೆಯಾಗಿದೆ
+
+(8) ನಾಲ್ಕನೇ ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಭಾಷೆಯಾಗಿದೆ
+
+(4) ಐದನೇ ಅತ್ಯಂತ ಪ್ರಾಚೀನ ಭಾಷೆಯಾಗಿದೆ
+
+ಅಂತರರಾಷ್ಟ್ರೀಯ ಮಹಿಳಾ ದಿನಾಚರಣೆಯ
+ಶತಮಾನೋತ್ಸವದ ಅಚರಣೆಯನ್ನು ಕೆಳಕಂಡ
+ವರ್ಷದ ಮಾರ್ಚ 8 ರಂದು ಆಚರಿಸಲಾಯಿತು
+
+(1) 2008
+(2) 2009
+(8) 2010
+(4) 2011
+
+=== PAGE p-21
+॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+80. Human Development Index is a/83. National Rural Health Mission of the
+
+composite indicator of Union Government is for the period
+(1) 2005 to 2011
+
+(2) 2005 to 2012
+
+(2) Poverty, Human Rights and’ (3) 2005 to 2013
+Gender
+
+(1) Income, Trade and Investment
+
+(4) 2005 to 2014
+
+(3) Income, Health and Education :
+84. National Pension Scheme of the
+
+(4) Health, Education and Nutrition Government of India is extended to
+all citizens with effect from
+
+- (1) 1 May 2008
+(2) 1 May 2009
+(3) 1 May 2010
+(4) 1 May 2011
+
+‘Teledensity’ refers to number of
+telephones
+
+(1) per square kilometre area
+
+(2) ೪% 6 10,000 aquare kilometrearga 85. In our country, Kannada language is
+
+(3) per 100 persons the
+
+(1) Second oldest language
+(4) per lakh population
+
+(2) Third oldest language
+
+Presentation of Karnataka Budget Gi: Fourth oldest Leptage
+
+2011-12 contains for the first time (4) Fifth oldest language
+in the country a separate budget on
+86. Centenary celebration of
+(1) Agriculture sector International Women’s Day was held
+
+on gth March
+(2) Industrial sector
+
+(1) 2008
+(3) Trade sector (2) 2009
+(4) Transport sector ಡು 20
+(4) 2011
+
+GK-II/2011 (27-A)
+
+=== PAGE p-22
+॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+87. ಸೌರಶಕ್ತಿ ಹೇಗೆ ಉಂಟಾಗುತ್ತದೆ ? 91. ದೂರದರ್ಶನದ ಕಾರ್ಯಾಚರಣೆಗಾಗಿ
+
+(1) ನ್ಯೂ ಕ್ಲಿಯಾರ್‌ ವಿದಳನ ರಿಮೋಟ್‌. ಕಂಟ್ರೋಲ್‌ನ್ನು ಬಳಸಿದಾಗ
+ಪ್ರಸಾರಣಗೊಳ್ಳುವ ವಿಕಿರಣ ಯಾವ
+
+(2) ನ್ಯೂಕ್ಲಿಯಾರ್‌ ಸಂಲಯನ scan.
+
+(3) ದಹನ (1) ಅತಿರಕ್ತ ವಿಕಿರಣ
+
+(4) ರಾಸಾಯನಿಕ ಪ್ರತಿಕ್ರಿಯೆ (2) ಅತಿನೇರಳೆ ವಿಕಿರಣ
+(3) ೫-ಕಿರಣ
+
+88. ಹಸಿರುಮನೆ ಪರಿಣಾಮವನ್ನು
+
+(4) ಗಾಮಾ ಕಿರಣ
+
+ಉಂಟುಮಾಡುವುದಕ್ಕೆ ಮುಖ್ಯವಾಗಿ ಕಾರಣ
+
+ವಾಗುವ ಅನಿಲ ಯಾವುದು ?
+92. ಕಬ್ಬಿಣಾಂಶದ ಕೊರತೆಯಿಂದ ಯಾವ ರೀತಿಯ
+
+(1) ಅಮ್ಲಜನಕ ತೊಂದರೆ ಉಂಟಾಗುತ್ತದೆ
+(2) ಸಾರಜನಕ (1) ರಕ್ತಹೀನತೆ
+(8) ಓಜೋನ್‌ (2) ಇರುಳುಗಣ್ಣು (ರಾತ್ರಿ ದೃಷ್ಟಿಮಾಂದ್ಯ)
+(4) ಇಂಗಾಲದ ಡಯಾಕ್ಸೈಡ್‌ (8) ಸ್ಕರ್ವಿ
+89. ಭೂಕಂಪನದ ತೀವ್ರತೆಯ ವ್ಯಾಪ್ತಿಯನ್ನು ಈ |  ಬೆರಿ-ಬೆರಿ
+ಕೆಳಕಂಡ ಅಳತೆಪಟ್ಟಿಯಿಂದ. ಮಾಪನ
+ಮಾಡಲಾಗುತದೆ 93. ಮನುಷ್ಯನ ಶರೀರದಲ್ಲಿರುವ ಅತಿದೊಡ್ಡ ಗ್ರಂಥಿ
+= ಯಾವುಡು ?
+1
+(1) ಠಿಕ್ಚರ್‌ (1) ಥೈರಾಯಿಡ್‌
+(2) ಕೆಲ್ವಿನ್‌ (2) ಪಿಟ್ಯುಟರಿ
+3) ಪ್ಲಾಸ ಲ್‌
+(3) Bary (3) ಪೀನಿಯಲ್‌
+4 ಟ
+(4) ನ್ಯೂಟನ್‌ (4) ಲಿವರ್‌
+
+90. ಈ ಕೆಳಗಿನ ಯಾವ ಪದಾರ್ಥವು
+
+ಅರೆವಾಹಕವಾಗಿದೆ ? 94. ವಾತಾವರಣದ ಯಾವ ಪದರದಲ್ಲಿ ಓಜೋನ್‌
+
+ಇರುತ್ತದೆ ?
+8 ಹೌದೆ (1) ಟ್ರೋಪೊಸ್ಫಿಯರ್‌
+(2) ತಾಮ್ರ (2) ಸ್ಲಾಟೊಸ್ಟಿಯರ್‌
+wy 2
+(3) ಸಿಲಿಕಾನ್‌ (3) ಮೀಸೊಸ್ಟಿಯರ್‌
+(4) ವಜ್ರ (4) ಥರ್ಮೊಸ್ಥಿಯರ್‌
+
+€8-11/2011 (28 - &)
+
+=== PAGE p-23
+INT AA
+87.
+
+Solar energy results from
+(1) nuclear fission
+(2) nuclear fusion
+
+(3) combustion
+
+(4) chemical reaction
+
+88. Which: of the following gases is
+
+mainly responsible for producing the
+greenhouse effect ?
+
+(1) Oxygen
+(2) Nitrogen
+(3)
+
+Ozone
+
+(4) Carbon dioxide
+
+89. The magnitude of the intensity of an
+
+earthquake is measured by the
+following scale :
+
+(1) Richter
+(2) Kelvin
+(3) Pascal
+
+(4) Newton
+
+Which of the
+semiconductor ?
+
+(1) Wood
+
+following is a
+
+(2) Copper
+(3) Silicon
+
+(4) Diamond
+
+GK-II/2011
+
+91.
+
+92.
+
+93.
+
+The type of radiation transmitted
+when a remote control is used to
+operate a TV is
+
+(1) Infra-red
+(2) Ultra-violet
+(3) X-ray
+
+(4) Gamma ray
+
+Which of the following is caused due
+to the deficiency of iron ?
+
+(1) Anaemia
+
+(2) Night-blindness
+(3) Scurvy
+
+(4) Beri-beri
+
+Which is the largest gland in the
+human body ?
+
+(1) Thyroid
+(2) Pituitary
+(3) Pineal
+(4) Liver
+
+In which layer of the atmosphere is
+ozone present ?
+
+(1) Troposphere
+(2) Stratosphere
+(3) Mesosphere
+
+(4) Thermosphere
+
+=== PAGE p-24
+95.
+
+97.
+
+ಸರ್‌ ಸಿ.ವಿ. ರಾಮನ್‌ ಅವರಿಗೆ ಭೌತಶಾಸ್ತ್ರದಲ್ಲಿ
+ಅವರು ಈ ಕೆಳಕಂಡದ್ದನ್ನು ಕುರಿತು ಮಾಡಿದ
+ಅಧ್ಯಯನಕ್ಕಾಗಿ ನೊಬೆಲ್‌ ಬಹುಮಾನ
+ನೀಡಲಾಯಿತು
+
+(1) ಚದುರಿಕೆ
+(2) ವ್ಯತಿಕರಣ
+(3) ವಿವರ್ತನೆ
+(4) ಧ್ರುವೀಕರಣ
+
+ತುಂಬ ಬಿಸಿಲಿನ ದಿನಗಳಲ್ಲಿ ಗೋಚರಿಸುವ
+ಮರೀಚಿಕೆಗಳಿಗೆ ಕಾರಣವಾಗುವ ಪ್ರಕ್ರಿಯೆ
+
+(1) ಪ್ರತಿಘಲನ
+
+(2) ವಕ್ರೀಭವನ
+
+(8) ಸಂಪೂರ್ಣ ಆಂತರಿಕ ಪ್ರತಿಘಲನ
+
+(4) ಪ್ರತಿಫಲನ ಹಾಗೂ ವಕ್ರೀಭವನ ಗಳೆರಡೂ
+
+ಭೂಮಿಯ ಸುತ್ತ ಕಕ್ಷೆಯಲ್ಲಿರುವ ಉಪಗ್ರಹವು
+ಕೆಳಕಂಡ ಸಂದರ್ಭದಲ್ಲಿ ಸ್ವಬ್ಧವಾಗಿರುವಂತೆ
+ತೋರುತ್ತದೆ
+
+(1) ಅದರ ಕಾಲಾವರ್ತವು ಒಂದು
+ದಿನವಾಗಿದ್ದು ಅದು ಭೂಮಿಯಂತೆಯೇ
+ಪರಿಭ್ರಮಿಸುತ್ತಿರುವಾಗ
+
+(2) ಅದರ ಕಾಲಾವರ್ತವು ಒಂದು ದಿನವಾಗಿದ್ದು
+ಅದರ ಪರಿಭ್ರಮಣವು ಭೂಮಿಯ ದಿಕ್ಕಿಗೆ
+
+ಅಭಿಲಂಬವಾಗಿದ್ದಾಗ (Normal)
+
+(8) ಅದರ ಕಾಲಾವರ್ತವು 12 ಗಂಟೆಗಳಾಗಿದ್ದು
+
+ಅದು ಭೂಮಿಯ ದಿಕ್ಕಿನಲ್ಲಿಯೇ
+ಪರಿಭ್ರಮಿಸುತ್ತಿದ್ದಾಗ
+(4) ಅದರ ಕಾಲಾವರ್ತವು 12 ಗಂಟೆಗಳಾಗಿದ್ದು
+ಅದು ಭೂಮಿಗೆ ಅಧಿಲಂಬವಾಗಿ
+ಪರಿಭ್ರಮಿಸುತ್ತಿರುವಾಗ
+GK-II/2011
+
+98.
+
+99.
+
+100.
+
+(30-A)
+
+ಇಂಗಾಲದ. ಯಾವ ರೂಪವು. ಉತ್ತಮ
+ವಾಹಕವಾಗಿದೆ ?
+
+(1)
+(2)
+(3)
+(4)
+
+ಅಸ್ಪಟಿಕರೂಪ
+ವಜ್ರ
+ಗ್ರಾಫೈಟ್‌
+ಕಲ್ಲಿದ್ದಲು
+
+ma
+
+ಒಂದು ಅಡುಗೆಯ ಪಾತ್ರೆಗೆ ಈ ಕೆಳಕಂಡ
+ಯಾವ ಗುಣಧರ್ಮಗಳ ಸಂಯೋಜನೆಯು
+ಹೆಚ್ಚು ಅಪೇಕ್ಷಣೇಯ ?
+
+(1) ಅಧಿಕವಾದ ವಿಶಿಷ್ಟ ಉಷ್ಣತೆ ಮತ್ತು ಕಡಿಮೆ
+
+ಶಾಖ ವಹನತ್ವ
+
+(2) ಕಡಿಮೆ ವಿಶಿಷ್ಟ ಉಷ್ಣತೆ ಮತ್ತು ಅಧಿಕ ಶಾಖ
+
+ವಹನತ್ವ
+
+(3) ಅಧಿಕ ವಿಶಿಷ್ಟ ಉಷ್ಣತೆ ಮತ್ತು ಅಧಿಕ ಶಾಖ
+
+ವಹನತ್ವ
+
+ಕಡಿಮೆ ವಿಶಿಷ್ಟ ಉಷ್ಣತೆ ಮತ್ತು ಕಡಿಮೆ ಶಾಖ
+ವಹನತ್ವ
+
+(4)
+
+ಒಂದು. 220 ವೋಲ್ಟ್‌ ಸಾಲಿನ ಮೇಲೆ ಒಂದು
+25 ವ್ಯಾಟ್‌ 220 ವೋಲ್ಟ್‌ ಬಲ್ಬನ್ನು ಮತ್ತು
+100 ವ್ಯಾಟ್‌ 220 ವೋಲ್ಟ್‌ ಬಲ್ಬನ್ನು
+ಸರಣಿಯಲ್ಲಿ ಸಂಪರ್ಕಿಸಲಾಗಿದೆ. ಹೀಗಿದ್ದಾಗ
+
+(1) 28 ವ್ಯಾಟನ್‌ ಬಲ್ಬು ಪ್ರಖರವಾಗಿ
+ಪ್ರಕಾಶಿಸುತ್ತದೆ
+
+(2) 100 ವ್ಯಾಟನ ಬಲ್ಬು ಪ್ರಖರವಾಗಿ
+ಪ್ರಕಾಶಿಸುತ್ತದೆ
+
+(8) ಎರಡೂ ಸಹ ಸಮಾನ ಪ್ರಖರತೆಯಿಂದ
+
+ಪ್ರಕಾಶಿಸುತ್ತವೆ
+
+ಇವೆರಡರಲ್ಲಿ ಯಾವುದೂ
+ಪ್ರಕಾಶಮಾನವಾಗಿರುವುದಿಲ್ಲ
+
+(4)
+
+=== PAGE p-25
+TAT
+
+95.
+
+96.
+
+97.
+
+GK-II/2011
+
+Sir C.V. Raman was awarded Nobel
+Prize in Physics for his work on
+
+(1) Scattering
+(2) Interference
+(3) Diffraction
+
+(4) Polarisation
+
+Mirages observed on hot summer
+days are due to
+
+(1) Reflection
+(2) Refraction
+(3) Total Internal Reflection
+
+(4) Both Reflection and Refraction
+
+A satellite orbiting round the Earth
+appears stationary when
+
+(1) its time period is one day and is
+rotating in the same sense as that
+of the Earth
+
+(2) its time period is one day and its
+rotation is normal to the direction
+of the Earth
+
+(3) its time period is 12 hours and it
+is rotating in the same direction
+
+as that of the Earth
+
+(4) its time period is 12 hours and it
+is rotating normal to the Earth
+
+98.
+
+99.
+
+100.
+
+(31-A)
+
+Which form of carbon is a good
+conductor ?
+
+(1) Amorphous
+(2) Diamond
+(3) Graphite
+
+(4) Coal
+
+Which of the following combinations
+of properties would be most desirable
+for a cooking pot ?
+
+(1) High heat and low
+
+thermal conductivity
+
+specific.
+
+(2) Low specific heat and high
+
+thermal conductivity
+
+(8) High specific heat and high
+
+thermal conductivity
+
+(4) Low specific heat and low thermal
+
+conductivity
+
+A 25 watt — 220 volt bulb and
+100 watt — 220 volt bulb are
+connected in series across a 220 volt
+line. Then
+
+(1) 25 watt bulb will glow brightly
+(2) 100 watt bulb will glow brightly
+
+(3) Both will glow equally brightly
+
+(4) None will glow
+
+=== PAGE p-26
+॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥॥
+
+DO NOT OPEN THIS QUESTION BOOKLET UNTIL YOU ARE ASKED TO DO SO
+GK-II 2011 Question Booklet
+
+Version Code
+
+QUESTION BOOKLET
+
+GENERAL KNOWLEDGE
+
+Time Allowed : 2 Hours Maximum Marks : 150
+
+INSTRUCTIONS
+
+1. Before beginning to Encode/Shade the Question Booklet version in the Answer Sheet,
+you should check that this Question Booklet does NOT have any unprinted or torn or
+missing pages or questions etc. If so, get it replaced by a complete ‘Question Booklet’
+of available series.
+
+2. Write and encode clearly the Question Booklet Version Code A, B, C, D ....... or H, as
+the case may be, in the appropriate space provided for the purpose, in the Answer
+Sheet.
+
+3. You have to enter your Register Number in the Register Number
+Question Booklet in the box provided alongside.
+
+DO NOT write anything else on the Question Booklet.
+
+4. This Question Booklet contains 100 questions. Each question contains four responses
+(answers). Select the response which you want to mark on the Answer Sheet. In case
+you feel that there is more than one correct response, mark the response which you
+consider the best. In any case, choose ONLY ONE RESPONSE for each question.
+
+5. All the responses should be marked ONLY on the separate Answer Sheet provided and
+ONLY in Black or Blue Ballpoint Pen. See instructions in the Answer Sheet.
+
+6. All questions carry equal marks. Attempt all questions. Your total marks will
+depend only on the number of correct responses marked by you in the Answer Sheet.
+
+7. Before proceeding to mark the responses in the Answer Sheet, you have to write and
+encode particulars regarding Register Number, Question Booklet Version Code -etc.,
+(along with your signature and Invigilator’s signature) in the space provided in the
+Answer Sheet.
+
+8. Sheets for rough work are appended in the Question Booklet at the end. You should
+not make any marking on any other part of the Question Booklet.
+
+9. Immediately after the final bell indicating the conclusion of the examination, stop
+making any further markings in the Answer Sheet. Be seated till the Answer 5700
+are collected and accounted for by the Invigilator.
+
+10. Questions are printed both in Kannada and English. If any confusion arises
+in the Kannada Version, please refer to the English Version of the questions.
+
+11. Use of calculators of any kind is not permitted.
+12.No marking should be made on the Bar Codes appearing in the Answer Sheet.
+
+DO NOT OPEN THIS QUESTION BOOKLET UNTIL YOU ARE ASKED TO DO SO
+ಗಮನಿಸಿ : ಸೂಚನೆಗಳ ಕನ್ನಡ ಆವೃತ್ತಿಯು ಈ ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯ ಮುಂಭಾಗದಲ್ಲಿ ಮುದ್ರಿಸಲ್ಪಟ್ಟೆದೆ.
+

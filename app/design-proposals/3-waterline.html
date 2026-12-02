@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geluvu, proposal 3: Waterline</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Noto+Sans+Kannada:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rice:#F3F5F7;
+  --indigo:#262E73;     /* monsoon sky over the Ghats */
+  --indigo-2:#3A4396;
+  --teal:#11807E;       /* reservoir water, Mysore silk teal */
+  --turmeric:#EAB20E;
+  --kumkum:#C3262D;
+  --slate:#5B6386;
+  --line:#DDE1EA;
+  --f:'Bricolage Grotesque','Noto Sans Kannada',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--rice);color:var(--indigo);font-family:var(--f);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+:focus-visible{outline:3px solid var(--turmeric);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-weight:800;font-size:24px;text-decoration:none;color:var(--indigo);display:flex;align-items:center;gap:10px;font-variation-settings:'opsz' 96}
+.logo svg{width:30px;height:30px}
+.pill{background:var(--indigo);color:#fff;border:0;border-radius:999px;padding:12px 20px;font:700 16px var(--f);cursor:pointer;text-decoration:none;display:inline-flex;gap:8px;align-items:center;transition:transform .2s}
+.pill:hover{transform:translateY(-2px)}
+.pill.y{background:var(--turmeric);color:var(--indigo)}
+.pill.o{background:transparent;color:var(--indigo);box-shadow:inset 0 0 0 2px var(--indigo)}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:30px;align-items:center;padding-top:20px;padding-bottom:40px}
+.hero h1{font-weight:800;font-size:clamp(44px,6vw,88px);line-height:.95;letter-spacing:-.03em;font-variation-settings:'opsz' 96}
+.hero h1 .k{display:block;font-family:'Noto Sans Kannada';font-weight:600;font-size:.36em;letter-spacing:0;color:var(--teal);margin-top:16px;line-height:1.3}
+.hero p{color:var(--slate);max-width:44ch;margin:22px 0 26px;font-size:18px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.lake{position:relative;width:100%;aspect-ratio:1.15/1}
+#lake{width:100%;height:100%;display:block;touch-action:none}
+.lake .tag{position:absolute;pointer-events:none;background:#fff;border-radius:12px;padding:8px 12px;font-size:14px;box-shadow:0 10px 30px -10px rgba(38,46,115,.35);opacity:0;transform:translate(-50%,-130%);transition:opacity .15s;white-space:nowrap}
+.lake .tag b{display:block;font-size:16px}
+.lake .readout{position:absolute;right:6px;top:8px;text-align:right;font-size:14px;color:var(--slate)}
+.lake .readout strong{display:block;font-size:44px;line-height:1;color:var(--indigo);font-variation-settings:'opsz' 96;font-weight:800}
+.scrub{display:flex;align-items:center;gap:14px;margin-top:8px;font-size:15px;color:var(--slate)}
+.scrub input{flex:1;accent-color:var(--teal)}
+@media (max-width:940px){.hero{grid-template-columns:1fr}.lake{aspect-ratio:auto}.lake .readout{position:static;text-align:left;margin-bottom:6px}#lake{height:auto;aspect-ratio:1.15/1}}
+
+/* PHONES */
+.phones-sec{padding:90px 0;background:linear-gradient(180deg,var(--rice),#E7EBF3)}
+.phones-sec h2,.feat h2{font-weight:800;font-size:clamp(32px,4.4vw,58px);letter-spacing:-.02em;line-height:1;max-width:18ch;font-variation-settings:'opsz' 96}
+.phones-sec .lede{color:var(--slate);max-width:58ch;margin-top:14px}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:56px;justify-items:center;perspective:1800px}
+.phone{width:100%;max-width:340px;aspect-ratio:9/19;border-radius:44px;background:#fff;box-shadow:0 0 0 10px var(--indigo),0 50px 80px -30px rgba(38,46,115,.55);overflow:hidden;position:relative;transform:rotateY(var(--ry,0deg)) rotateX(4deg);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.phone:nth-child(1){--ry:16deg}.phone:nth-child(3){--ry:-16deg}
+.phones:hover .phone{--ry:0deg}
+.phone .screen{position:absolute;inset:0;padding:46px 18px 84px;overflow:hidden;display:flex;flex-direction:column;gap:14px}
+.phone .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:96px;height:26px;border-radius:20px;background:var(--indigo);z-index:3}
+.tabbar{position:absolute;left:12px;right:12px;bottom:12px;height:60px;border-radius:22px;background:var(--indigo);display:grid;grid-template-columns:repeat(4,1fr);align-items:center;justify-items:center;color:#aeb4e6;font-size:11px;z-index:2}
+.tabbar span{display:grid;justify-items:center;gap:2px}
+.tabbar span.on{color:var(--turmeric)}
+.tabbar svg{width:20px;height:20px}
+@media (max-width:980px){.phones{grid-template-columns:1fr;gap:60px}.phone{--ry:0deg!important;transform:none}}
+
+/* screen 1: home */
+.hi{display:flex;justify-content:space-between;align-items:center}
+.hi h3{font-size:22px;font-weight:800}
+.hi small{display:block;color:var(--slate);font-size:13px;font-weight:400}
+.streak{display:flex;align-items:center;gap:6px;background:#FFF5D6;color:#8a6500;border-radius:999px;padding:6px 10px;font-weight:700;font-size:14px}
+.ring{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;background:var(--indigo);color:#fff;border-radius:24px;padding:16px}
+.ring svg{width:120px;height:120px}
+.ring b{font-size:34px;line-height:1;display:block;font-variation-settings:'opsz' 96}
+.ring span{font-size:13px;color:#c5caf2}
+.mission{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:14px}
+.mission h4{font-size:15px;margin-bottom:8px}
+.task{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.task:first-of-type{border-top:0}
+.task input{width:20px;height:20px;accent-color:var(--teal)}
+.task em{margin-left:auto;font-style:normal;color:var(--slate);font-size:12.5px}
+.task input:checked+span{text-decoration:line-through;color:var(--slate)}
+
+/* screen 2: forecast */
+.fc h3{font-size:22px;font-weight:800}
+.fc p{font-size:13px;color:var(--slate)}
+.bars{display:grid;gap:9px}
+.bars div{display:grid;grid-template-columns:96px 1fr 26px;gap:8px;align-items:center;font-size:13px}
+.bars i{height:12px;border-radius:6px;background:var(--line);position:relative;overflow:hidden}
+.bars i::after{content:'';position:absolute;inset:0;width:var(--w);background:var(--c,var(--teal));border-radius:6px;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+.bars b{text-align:right}
+.hot{background:#FDECEC;border-radius:18px;padding:12px 14px;font-size:13.5px}
+.hot b{color:var(--kumkum)}
+
+/* screen 3: swipe deck */
+.deck{position:relative;flex:1;margin-top:4px}
+.card{position:absolute;inset:0 0 8px;border-radius:24px;padding:20px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 40px -20px rgba(38,46,115,.6);touch-action:none;user-select:none;cursor:grab;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s}
+.card:nth-child(1){background:var(--teal)}
+.card:nth-child(2){background:var(--indigo-2)}
+.card:nth-child(3){background:var(--kumkum)}
+.card .src{font-size:12.5px;opacity:.85}
+.card h4{font-size:22px;line-height:1.15;font-weight:800}
+.card .qq{background:rgba(255,255,255,.14);border-radius:14px;padding:10px 12px;font-size:13.5px}
+.card .hint{font-size:12px;opacity:.8;text-align:center}
+.deck-actions{display:flex;justify-content:center;gap:12px}
+.deck-actions button{width:48px;height:48px;border-radius:50%;border:0;font-size:20px;cursor:pointer;background:#fff;box-shadow:0 6px 16px -6px rgba(38,46,115,.4)}
+
+/* FEATURES */
+.feat{padding:100px 0}
+.feat .grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px;margin-top:44px}
+.feat .tile{border-radius:28px;padding:26px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}
+.feat .tile h3{font-size:24px;font-weight:800;line-height:1.1}
+.feat .tile p{font-size:15.5px;opacity:.85}
+.feat .t1{background:var(--indigo);color:#fff;grid-row:span 2}
+.feat .t2{background:var(--turmeric)}
+.feat .t3{background:#fff;box-shadow:inset 0 0 0 2px var(--line)}
+.feat .t4{background:var(--teal);color:#fff;grid-column:span 2}
+.feat .big{font-size:96px;font-weight:800;line-height:.9;font-variation-settings:'opsz' 96;letter-spacing:-.04em}
+@media (max-width:900px){.feat .grid{grid-template-columns:1fr}.feat .t1,.feat .t4{grid-row:auto;grid-column:auto}}
+footer{padding:40px 0 70px;color:var(--slate);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 20 Q8 15 13 20 T23 20 T30 20 V30 H3Z" fill="#11807E"/><rect x="6" y="6" width="5" height="16" rx="2" fill="#EAB20E"/><rect x="13" y="2" width="5" height="20" rx="2" fill="#262E73"/><rect x="20" y="10" width="5" height="12" rx="2" fill="#262E73" opacity=".5"/></svg>ಗೆಲುವು</a>
+  <a class="pill" href="#app">Open the app</a>
+</div></header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>Raise every topic above the waterline.<span class="k">ಕಟ್-ಆಫ್ ಮಟ್ಟಕ್ಕಿಂತ ಮೇಲಕ್ಕೆ, ಪ್ರತಿ ವಿಷಯ</span></h1>
+      <p>Each pillar is one topic you will be tested on. Its height is your accuracy in practice. The water is the accuracy that gets you 160. Anything under water is where today's study goes.</p>
+      <div class="row"><button class="pill y" id="ff">Show me after 2 weeks of the plan</button><a class="pill o" href="#app">See the app screens</a></div>
+    </div>
+    <div>
+      <div class="lake">
+        <canvas id="lake" aria-label="3D model of 40 topic pillars standing in water. Pillars below the water are topics under 80 percent accuracy." role="img"></canvas>
+        <div class="tag" id="tag"></div>
+        <div class="readout"><strong id="above">0</strong>of 40 topics above water</div>
+      </div>
+      <label class="scrub">Waterline <input type="range" id="level" min="60" max="90" value="80" aria-label="Accuracy needed"><output id="lv">80%</output></label>
+    </div>
+  </div>
+
+  <section class="phones-sec" id="app">
+    <div class="wrap">
+      <h2>Built for the phone in your pocket on the bus</h2>
+      <p class="lede">Home tells you what to do now. Forecast tells you what the paper will lean on. Current affairs comes as cards you swipe: right if you knew it, left to see it again tomorrow.</p>
+      <div class="phones">
+        <div class="phone"><div class="notch"></div><div class="screen">
+          <div class="hi"><h3>Namaskara, Sachin<small>Day 3 of 32</small></h3><span class="streak">🔥 3</span></div>
+          <div class="ring">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" stroke="#3A4396" stroke-width="12" fill="none"/><circle id="arc" cx="60" cy="60" r="50" stroke="#EAB20E" stroke-width="12" fill="none" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="314" transform="rotate(-90 60 60)" style="transition:stroke-dashoffset 1.6s cubic-bezier(.2,.7,.2,1)"/></svg>
+            <div><b>118</b><span>predicted score from your last mock. 42 to go for 160.</span></div>
+          </div>
+          <div class="mission"><h4>Today's mission</h4>
+            <label class="task"><input type="checkbox" checked><span>ವಿಭಕ್ತಿ: 30 questions</span><em>90 min</em></label>
+            <label class="task"><input type="checkbox"><span>Science: hormones</span><em>2 h</em></label>
+            <label class="task"><input type="checkbox"><span>November current affairs</span><em>45 min</em></label>
+            <label class="task"><input type="checkbox"><span>Excel shortcuts</span><em>30 min</em></label>
+          </div>
+        </div><nav class="tabbar" aria-label="App tabs"><span class="on"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Home</span><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 20V10h3v10zm6 0V4h3v16zm6 0v-7h3v7z"/></svg>Forecast</span><span><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="5" width="16" height="14" rx="3"/></svg>News</span><span><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="8"/></svg>Mock</span></nav></div>
+
+        <div class="phone"><div class="notch"></div><div class="screen fc">
+          <h3>This paper will lean on</h3>
+          <p>Expected questions out of 100 in Paper 1, from 18 past papers. Bars turn red where your accuracy is under the waterline.</p>
+          <div class="bars">
+            <div><span>Science</span><i style="--w:57%;--c:var(--kumkum)"></i><b>20</b></div>
+            <div><span>Current affairs</span><i style="--w:46%;--c:var(--kumkum)"></i><b>16</b></div>
+            <div><span>History</span><i style="--w:40%"></i><b>14</b></div>
+            <div><span>Geography</span><i style="--w:37%"></i><b>13</b></div>
+            <div><span>Polity</span><i style="--w:29%"></i><b>10</b></div>
+            <div><span>Economy</span><i style="--w:23%;--c:var(--kumkum)"></i><b>8</b></div>
+            <div><span>Mental ability</span><i style="--w:23%"></i><b>8</b></div>
+          </div>
+          <div class="hot"><b>Biggest gain this week:</b> Science. It's 20 likely questions and you are at 58%. Getting to 80% adds about 4 marks.</div>
+        </div><nav class="tabbar" aria-label="App tabs"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Home</span><span class="on"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 20V10h3v10zm6 0V4h3v16zm6 0v-7h3v7z"/></svg>Forecast</span><span><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="5" width="16" height="14" rx="3"/></svg>News</span><span><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="8"/></svg>Mock</span></nav></div>
+
+        <div class="phone"><div class="notch"></div><div class="screen">
+          <div class="hi"><h3>Current affairs<small>Sample cards, 3 left today</small></h3></div>
+          <div class="deck" id="deck">
+            <div class="card"><span class="src">Sample: awards, feeds General Kannada</span><h4>Who won the latest Jnanpith, and for which work?</h4><div class="qq">Asked in 2018, 2019 and 2023. Expect one Jnanpith question.</div><span class="hint">Swipe right if you knew it, left to repeat</span></div>
+            <div class="card"><span class="src">Sample: Karnataka, feeds Polity</span><h4>A new state scheme: what it pays and who it is for</h4><div class="qq">The 2019 paper asked about a state scheme for SC/ST households.</div><span class="hint">Swipe right if you knew it, left to repeat</span></div>
+            <div class="card"><span class="src">Sample: science, feeds Paper 1</span><h4>The latest ISRO launch and what the satellite does</h4><div class="qq">GSAT-29's purpose was a 2019 question.</div><span class="hint">Swipe right if you knew it, left to repeat</span></div>
+          </div>
+          <div class="deck-actions"><button id="again" aria-label="Repeat tomorrow">↺</button><button id="knew" aria-label="I knew it">✓</button></div>
+        </div><nav class="tabbar" aria-label="App tabs"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Home</span><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 20V10h3v10zm6 0V4h3v16zm6 0v-7h3v7z"/></svg>Forecast</span><span class="on"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="5" width="16" height="14" rx="3"/></svg>News</span><span><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="8"/></svg>Mock</span></nav></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feat">
+    <div class="wrap">
+      <h2>Everything from ಅ to ಳ, in one place</h2>
+      <div class="grid">
+        <div class="tile t1"><div class="big">18</div><div><h3>Past papers, read question by question</h3><p>Every KPSC FDA and SDA paper from 2011 to 2023, sorted by topic, with explanations. The forecast learns from all of them.</p></div></div>
+        <div class="tile t2"><h3>Kannada lessons that start from zero</h3><p>All 29 chapters, from ವರ್ಣಮಾಲೆ to ಸಾಹಿತ್ಯ ಚರಿತ್ರೆ, with flashcards and drills.</p></div>
+        <div class="tile t3"><h3>Mocks that mark like KEA</h3><p>Two hours, minus 0.25, and the 5th bubble. You learn to skip without losing marks.</p></div>
+        <div class="tile t4"><h3>News researched every morning</h3><p>Karnataka and national stories from the last 12 months, each turned into the kind of question the paper asks.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Proposal 3 of 3: Waterline. Monsoon indigo, reservoir teal, turmeric and kumkum. Topic weights are from the analysis of 18 papers.</div></footer>
+
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* 8 subjects x 5 subtopics, accuracy now and after 2 weeks of the plan */
+const S = [
+ ['Science',['Human body','Chemistry in life','Physics basics','Plants & microbes','Environment']],
+ ['Current affairs',['Karnataka 2026','National 2026','Awards','Sports','Schemes']],
+ ['History',['Ancient India','Karnataka dynasties','Medieval','Freedom movement','Culture & art']],
+ ['Geography',['Physical','Karnataka rivers','India resources','Census 2011','World']],
+ ['Polity',['Articles','Parliament','State government','Panchayat Raj','Judiciary']],
+ ['Economy',['RBI & banking','Budget & tax','Planning','Karnataka economy','Agriculture']],
+ ['Kannada',['ಸಂಧಿ','ಸಮಾಸ','ವಿಭಕ್ತಿ','ನುಡಿಗಟ್ಟು','ಸಾಹಿತ್ಯ']],
+ ['Eng & Computer',['Vocabulary','Grammar','Comprehension','Computer basics','MS Office']],
+];
+function seed(i){ const x=Math.sin(i*12.9898)*43758.5453; return x-Math.floor(x); }
+const P=[]; S.forEach((s,r)=>s[1].forEach((t,c)=>{ const i=r*5+c; let now=0.45+seed(i)*0.45; if(r===7) now=0.78+seed(i)*0.18; if(r===6) now=0.35+seed(i)*0.3; P.push({r,c,sub:s[0],t,now,later:Math.min(0.97,now+0.12+seed(i+9)*0.18),h:now}); }));
+
+(() => {
+  const cv=document.getElementById('lake'), ctx=cv.getContext('2d'), box=cv.parentElement, tag=document.getElementById('tag');
+  let W,H,dpr; function size(){ dpr=Math.min(2,devicePixelRatio||1); const r=cv.getBoundingClientRect(); W=r.width; H=r.height; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);} size(); addEventListener('resize',size);
+  let level=0.8, t=0, target='now', hover=-1, rot=0, drag=null;
+  const lv=document.getElementById('level'); lv.addEventListener('input',()=>{ level=lv.value/100; document.getElementById('lv').textContent=lv.value+'%'; });
+  document.getElementById('ff').addEventListener('click',e=>{ target = target==='now'?'later':'now'; e.target.textContent = target==='later'?'Back to today':'Show me after 2 weeks of the plan'; });
+  function iso(x,y,z){ // x,y grid; z height
+    const cx=Math.cos(rot), sx=Math.sin(rot); const X=x*cx-y*sx, Y=x*sx+y*cx;
+    const s=Math.min(W/15.5,H/10.5);
+    return [W/2+(X-Y)*s*0.92, H*0.42+(X+Y)*s*0.5 - z*s*4.2];
+  }
+  function quad(a,b,c,d,fill,stroke){ ctx.beginPath(); ctx.moveTo(...a); ctx.lineTo(...b); ctx.lineTo(...c); ctx.lineTo(...d); ctx.closePath(); ctx.fillStyle=fill; ctx.fill(); if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1;ctx.stroke();} }
+  let hits=[];
+  function frame(){
+    t+=0.016;
+    P.forEach(p=>{ const goal = target==='now'?p.now:p.later; p.h += (goal-p.h)*(reduce?1:0.06); });
+    ctx.clearRect(0,0,W,H);
+    const g=4.4/2; // grid centre offset: 8 rows x 5 cols -> centre
+    const cells = P.map((p,i)=>({p,i,x:p.c-2,y:p.r-3.5})).sort((a,b)=>{ const cx=Math.cos(rot),sx=Math.sin(rot); return ((a.x*cx-a.y*sx)+(a.x*sx+a.y*cx))-((b.x*cx-b.y*sx)+(b.x*sx+b.y*cx)); });
+    // lake bed
+    const bed=[iso(-3,-4.6,0),iso(3,-4.6,0),iso(3,4.6,0),iso(-3,4.6,0)];
+    quad(...bed,'#E3E8F1');
+    hits=[];
+    const wl = level*0.55; // water plane height in model units
+    for(const {p,i,x,y} of cells){
+      const h=p.h*0.55, w=0.36;
+      const A=iso(x-w,y-w,0),B=iso(x+w,y-w,0),C=iso(x+w,y+w,0),D=iso(x-w,y+w,0);
+      const At=iso(x-w,y-w,h),Bt=iso(x+w,y-w,h),Ct=iso(x+w,y+w,h),Dt=iso(x-w,y+w,h);
+      const above = p.h>=level;
+      const hot = i===hover;
+      const base = above ? [234,178,14] : [38,46,115];
+      const col=(k)=>`rgb(${Math.round(base[0]*k)},${Math.round(base[1]*k)},${Math.round(base[2]*k)})`;
+      quad(B,C,Ct,Bt,col(0.78)); quad(C,D,Dt,Ct,col(0.62));
+      quad(At,Bt,Ct,Dt, hot?'#ffffff':col(1),'rgba(255,255,255,.35)');
+      hits.push({i,poly:[At,Bt,Ct,Dt,C,D]});
+    }
+    // water plane with ripple
+    const ripple = reduce?0:Math.sin(t*1.6)*0.006;
+    const w1=iso(-3,-4.6,wl+ripple),w2=iso(3,-4.6,wl+ripple),w3=iso(3,4.6,wl+ripple),w4=iso(-3,4.6,wl+ripple);
+    quad(w1,w2,w3,w4,'rgba(17,128,126,0.42)','rgba(17,128,126,0.9)');
+    // shimmer lines
+    if(!reduce){ ctx.strokeStyle='rgba(255,255,255,.35)'; ctx.lineWidth=1.2; for(let k=0;k<6;k++){ const yy=-4.2+((t*0.5+k*1.5)%9); const a=iso(-2.8,yy,wl+ripple), b=iso(-1.2,yy,wl+ripple); ctx.beginPath(); ctx.moveTo(...a); ctx.lineTo(...b); ctx.stroke(); } }
+    // redraw tops of pillars above water so they read on top of the plane
+    for(const {p,i,x,y} of cells){ if(p.h*0.55<=wl) continue; const h=p.h*0.55,w=0.36;
+      const B=iso(x+w,y-w,wl),C=iso(x+w,y+w,wl),D=iso(x-w,y+w,wl);
+      const At=iso(x-w,y-w,h),Bt=iso(x+w,y-w,h),Ct=iso(x+w,y+w,h),Dt=iso(x-w,y+w,h);
+      quad(B,C,Ct,Bt,'rgb(183,139,11)'); quad(C,D,Dt,Ct,'rgb(145,110,9)'); quad(At,Bt,Ct,Dt, i===hover?'#fff':'#EAB20E','rgba(255,255,255,.5)'); }
+    document.getElementById('above').textContent = P.filter(p=>p.h>=level).length;
+    requestAnimationFrame(frame);
+  }
+  function inPoly(pt,poly){ let c=false; for(let i=0,j=poly.length-1;i<poly.length;j=i++){ const [xi,yi]=poly[i],[xj,yj]=poly[j]; if(((yi>pt[1])!==(yj>pt[1]))&&(pt[0]<(xj-xi)*(pt[1]-yi)/(yj-yi)+xi)) c=!c; } return c; }
+  cv.addEventListener('pointermove',e=>{ const r=cv.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+    if(drag){ rot=drag.rot+(e.clientX-drag.x)*0.006; }
+    hover=-1; for(let k=hits.length-1;k>=0;k--){ if(inPoly([x,y],hits[k].poly)){ hover=hits[k].i; break; } }
+    if(hover>=0){ const p=P[hover]; tag.innerHTML=`<b>${p.t}</b>${p.sub}: ${Math.round(p.h*100)}% accurate`; tag.style.left=x+'px'; tag.style.top=y+'px'; tag.style.opacity=1; } else tag.style.opacity=0; });
+  cv.addEventListener('pointerdown',e=>{ drag={x:e.clientX,rot}; cv.setPointerCapture(e.pointerId); });
+  cv.addEventListener('pointerup',()=>drag=null);
+  cv.addEventListener('pointerleave',()=>{hover=-1;tag.style.opacity=0;});
+  frame();
+})();
+
+/* home ring */
+(() => { const arc=document.getElementById('arc'); new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ arc.style.strokeDashoffset = 314*(1-118/160); o.disconnect(); } }),{threshold:.4}).observe(arc); })();
+
+/* swipe deck */
+(() => {
+  const deck=document.getElementById('deck');
+  function top(){ const cs=[...deck.querySelectorAll('.card:not(.gone)')]; return cs[cs.length-1]; }
+  function out(dir){ const c=top(); if(!c) return; c.classList.add('gone'); c.style.transform=`translateX(${dir*140}%) rotate(${dir*18}deg)`; c.style.opacity=0;
+    if(!top()) setTimeout(()=>{ deck.querySelectorAll('.card').forEach(x=>{x.classList.remove('gone');x.style.transform='';x.style.opacity='';}); },700); }
+  document.getElementById('knew').onclick=()=>out(1); document.getElementById('again').onclick=()=>out(-1);
+  let sx=null, card=null;
+  deck.addEventListener('pointerdown',e=>{ card=top(); if(!card) return; sx=e.clientX; card.style.transition='none'; card.setPointerCapture(e.pointerId); });
+  deck.addEventListener('pointermove',e=>{ if(sx===null||!card) return; const dx=e.clientX-sx; card.style.transform=`translateX(${dx}px) rotateY(${dx*0.08}deg) rotate(${dx*0.05}deg)`; });
+  deck.addEventListener('pointerup',e=>{ if(sx===null||!card) return; const dx=e.clientX-sx; card.style.transition=''; sx=null; if(Math.abs(dx)>70) out(Math.sign(dx)); else card.style.transform=''; card=null; });
+})();
+</script>
+</body>
+</html>

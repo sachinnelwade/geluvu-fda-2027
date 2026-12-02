@@ -1,0 +1,3480 @@
+=== PAGE p-01
+5. testbook.com ಶಿ: Download Testbook App
+
+KPSC Previous Year Paper
+FDA 2019 Kannada English
+
+=== PAGE p-02
+A testbook.com ೫ Download Testbook App
+
+ಈ ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯಲ್ಲಿ ಸಾಮಾನ್ಯ ಕನ್ನಡ (ವಿಷಯ ಸಂಕೇತ : 367) ಹಾಗೂ ಸಾಮಾನ್ಯ ಇಂಗ್ಲೀಷ್‌ (ವಿಷಯ ಸಂಕೇತ : 868) ಎಂಬ
+ಎರಡು" ಏಿಷಯದ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳಿವೆ. ಅಭ್ಯ ರ್ಥಿಗಳು ಸಾಮಾನ್ಯ ಕನ್ನಡ ಅಥವಾ ಸಾಮಾನ್ಯ ಇಂಗ್ಲೀಷ್‌ ಇವುಗಳಲ್ಲಿ ಯಾವುದಾದರೂ
+ಒಂದನ್ನು ಮಾತ್ರ ಆರಿಸಿ ez) ಉತ್ತರಿಸಬೇಕು. ಅಭ್ಯರ್ಥಿಯು ತಾನು ಆಯ್ಕೆ ಮಿಕಾ ು ಉತ್ತರಿಸುವ ವಿಷಯದ ಮುಂದಿನ
+ವೃತ್ತವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಒ.ಎಂ.ಆರ್‌. ಉತ್ತರ ಹಾಳೆಯಲ್ಲಿರುವ ನಿಗದಿತ ಸ್ಥಳದಲ್ಲಿ ಎನ್‌ಕೋಡ್‌ ಮಾಡತಕ್ಕದ್ದು ಎಷಯ ಸಂಕೇತವನ್ನು
+ಎನ್‌ಕೋಡ್‌ ಮಾಡದಿದ್ದಲಿ OMR ಉತ್ತರ ಹಾಳೆಯನ್ನು ತಿರಸ್ಕರಿಸಲಾಗುವುದು.
+
+ಈ ಪಶ್ನೆಪುಸ್ತಿಕೆಯನ್ನುತೆರೆಯುವಂತೆ ನಿಮಗೆ ತಿಳಿಸುವವರೆಗೂ ಇದನ್ನುತೆರೆಯಕೂಡದು
+
+ಪಟ್ಟಕ. 80111 ny
+ಸಾಮಾನ್ಯ ಕನ್ನಡ (2381)
+ಸಮಯ: 13 ಗಂಟೆಗಳು ವಿಷಯ ಸಂಕೇತ: 367 ಗರಿಷ್ಠ ಅಂಕಗಳು : 100
+ಸೂಚನೆಗಳು
+
+1. ಪರೀಕ್ಷೆ ಪ್ರಾರಂಭವಾದ ಕೂಡಲೇ ನಿಮ್ಮ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯಲ್ಲಿ ಅಮುದ್ರಿತ ಅಥವಾ ಹರಿದಿರುವ ಅಥವಾ ಬಿಟ್ಟು ಹೋಗಿರುವ ಪುಟಗಳು ಅಥವಾ ಪ್ರಶ್ನೆಗಳು
+ಇತ್ಯಾದಿಗಳು ಕಂಡುಬಂದಲ್ಲಿ ನಿಮ್ಮ ಒ.ಎಂ.ಆರ್‌. ಉತ್ತರ ಹಾಳೆಯಲ್ಲಿ ಮುದ್ರಿತವಾಗಿರುವ ಅದೇ ಶ್ರೇಣಿಯ ಪೂರ್ಣ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಯೊಂದಿಗೆ
+ಬದಲಾಯಿಸಿ ಕೊಳ್ಳತಕ್ಕದ್ದು
+
+2. ಅಭ್ಯರ್ಥಿಯು ಪ್ರಶ್ನ ಪತ್ರಿಕೆಯ ಶ್ರೇಣಿಯು, ತಮ್ಮ ಒ.ಎಂ.ಆರ್‌. ಉತ್ತರ ಹಾಳೆಯಲ್ಲಿ ಮುದ್ರಿತವಾಗಿರುವ ಅದೇ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯ ಶ್ರೇಣಿಯಾಗಿರುವುದೇ
+ಎಂಬುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಬೇಕು. ವ್ಯತ್ಯಾಸಗಳು: ಕಂಡುಬಂದಲ್ಲಿ ಸಂವೀಕ್ಷಕರ ಗಮನಕ್ಕೆ ತರುವುದು ಮತ್ತು ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯ ಶ್ರೇಣಿಯು ತಮಗೆ
+ಹೊಂದುವ (ಅದೇ) ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯಾದ ಮತ್ತು ಒ.ಎಂ.ಆರ್‌.ಉತ್ತರ ಹಾಳೆಯಲ್ಲಿಮುದ್ರಿತವಾಗಿರುವ ಶ್ರೇಣಿಯ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯನ್ನೇ ಪಡೆಯತಕ್ಕದ್ದು
+
+3... ಪಕ್ಕದಲ್ಲಿ ಒದಗಿಸಿರುವ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯ ಚೌಕದಲ್ಲೇ ನಿಮ್ಮನೋಂದಣಿ ಸಂಖ್ಯೆಯನ್ನು ನೋಂದಣಿ ಸಂಖ್ಯೆ
+ನಮೂದಿಸಬೇಕು. ಪ್ರಶ್ನ ಪುಸ್ತಿಕೆಯಲ್ಲಿ ಬೇರೆ ಏನನ್ನೂಬರೆಯಬಾರದು.
+
+4. ಈಪ್ರಶ್ನೆಪಸ್ಟಿಕೆ 100 ಪ್ರಶ್ನೆಗಳನ್ನುಒಳಗೊಂಡಿರುತ್ತದೆ. ಪ್ರತಿಯೊಂದು ಪ್ರಶ್ನೆಯು 4 ಪ್ರತಿಕ್ರಿಯೆಗಳನ್ನು (ಉತ್ತರಗಳನ್ನು) ಒಳಗೊಂಡಿರುತ್ತದೆ. ನೀವು ಉತ್ತರ
+
+ಹಾಳೆಯಲ್ಲಿಗುರುತು ಮಾಡಬೇಕೆನಿಸುವ ಉತ್ತರವನ್ನು ಆಯ್ಕೆ ಮಾಡಿಕೊಳ್ಳಿ. ಒಂದು ವೇಳೆ ಅಲ್ಲಿ ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಸರಿಯಾದ ಉತ್ತರಗಳಿವೆಯೆಂದು
+ನೀವು ಭಾವಿಸಿದರೆ ನಿಮಗೆ ಅತ್ಯುತ್ತಮವೆನಿಸುವ ಉತ್ತರಕ್ಕೆ ಗುರುತು ಮಾಡಿ, date ಅದರೂ ಪ್ರತಿ ಪ್ರಶ್ನೆಗೆ ನೀವು ಕೇವಲ ಒಂದು ಉತ್ತರವನ್ನು ಮಾತ್ರ
+
+ಆಯ್ಕೆ ಮಾಡಬೇಕು.
+
+5. ಎಲ್ಲಾ ಉತ್ತರಗಳನ್ನು ನಿಮಗೆ ಒದಗಿಸಲಾಗಿರುವ ಪ್ರತ್ಯೇಕ ಒ.ಎಂ.ಆರ್‌. ಉತ್ತರ ಹಾಳೆಯ ಮೇಲೆ ಕೇವಲ ಕಪ್ಪು ಅಥವಾ ನೀಲಿ ಶಾಯಿಯ
+ಬಾಲ್‌ಪಾಯಿಂಟ್‌ ಪೆನ್ನಿನಲ್ಲಿಮಾತ್ರ ಗುರುತು ಮಾಡಬೇಕು. ಒ.ಎಂ.ಆರ್‌. ಉತ್ತರ ಪತ್ರಿಕೆ ಹಾಳೆಯಲ್ಲಿನ ವಿವರವಾದ ಸೂಚನೆಗಳನ್ನು ಗಮನಿಸುವುದು.
+
+6. ಎಲ್ಲಾ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸಮಾನ ಅಂಕಗಳು. ಎಲ್ಲಾ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸಿರಿ. ನೀವು ಗಳಿಸುವ ಒಟ್ಟಾರೆ ಅಂಕಗಳು ನೀವು ಉತ್ತರ ಪತ್ರಿಕೆ ಹಾಳೆಯಲ್ಲಿ ಗುರುತು
+ಮಾಡುವ ಸರಿಯಾದ ಉತ್ತರಗಳ ಸಂಖ್ಯೆಯನ್ನುಮಾತ್ರ ಆಧರಿಸಿರುತ್ತದೆ.
+
+T. ಚಿತ್ತು ಕೆಲಸಕ್ಕಾಗಿ ಹಾಳೆಗಳನ್ನು ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯ ಕೊನೆಯಲ್ಲಿ ಸೇರಿಸಲಾಗಿದೆ. ಪ್ರಶ್ನೆ ಪುಸ್ತಿಕೆಯ ಇನ್ನುಳಿದ ಯಾವ ಭಾಗದಲ್ಲಿಯೂ ನೀವು ಯಾವ ರೀತಿಯ
+ಗುರುತನ್ನು ಮಾಡತಕ್ಕದ್ದಲ್ಲ
+
+8. ಪರೀಕ್ಷೆಯ ಮುಕ್ತಾಯವನ್ನು ಸೂಚಿಸುವ ಅಂತಿಮ ಗಂಟೆ ಬಾರಿಸಿದ ತಕ್ಷಣವೇ ಒ.ಎಂ.ಆರ್‌. ಉತ್ತರ ಪತ್ರಿಕೆ ಹಾಳೆಯಲ್ಲಿ ಇನ್ನಾವುದೇ ಗುರುತು
+ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸಬೇಕು. ಸಂವೀಕ್ಷಕರು ಬಂದು ನಿಮ್ಮಲ್ಲಿರುವ ಒ.ಎಂ.ಆರ್‌. ಉತ್ತರ ಹಾಳೆಯನ್ನು ತಮ್ಮ ವಶಕ್ಕೆ ಪಡೆದುಕೊಂಡು ಲೆಕ್ಕಕ್ಕೆ
+ತೆಗೆದುಕೊಳ್ಳುವವರೆಗೂ ನಿಮ್ಮ ನಿಮ್ಮ ಆಸನದಲ್ಲಿಯೇ ಕುಳಿತಿರತಕ್ಕದ್ವು
+
+ಯಾವುದೇರೀತಿಯ ಮೊಬೈಲ್‌ ಫೋನ್‌, ಕ್ಯಾಲ್‌ಕ್ಯುಲೇಟರ್‌ ಮತ್ತು ಇತರೆ ರೀತಿಯ ಎಲೆಕ್ಟ್ರಾನಿಕ್‌/ಕಮ್ಯೂನಿಕೇಷನ್‌ ಸಾಧನಗಳು ಇತ್ಯಾದಿಗಳನ್ನುಪರೀಕ್ಷಾ
+ಕೇಂದ್ರದ ಆವರಣದೊಳಗೆ ತರುವುದನ್ನುನಿಷೇಧಿಸಿದೆ.
+
+Note : English version of the instructions is printed on the back cover of this booklet.
+
+367 (1-A)
+
+ಇ
+
+ory nl 9 2
+=== PAGE p-03
+& testbook.com x
+ಸೂಚನೆಗಳು : ಕೆಳಗಿನ ಪದಗಳಿಗೆ (ಪಶ್ನೆ
+
+ಸಂಖ್ಯೆ 1-9) ಅವುಗಳ ಮುಂದೆ ಸೂಚಿಸಿದ
+ಪರ್ಯಾಯ ರೂಪಗಳಲ್ಲಿ ಸಮಾನಾರ್ಥಕವಾದ
+
+ಅಥವಾ
+
+ಅತಿ ಸಮೀಪದ
+
+ಅರ್ಥವುಳ್ಳ
+
+ರೂಪವನ್ನು ಗುರ್ತಿಸಿ.
+
+367
+
+ಉದಾಹರಣೆ: ಮೀನ್‌ ಎಂದರೆ
+
+(1) ಹೊಳೆಯುವ
+
+(2) ಮೀಯು
+
+(8) ಮೇಯು
+
+(4) ಆಕಾಶ
+
+ಇಲ್ಲಿ “ಹೊಳೆಯುವ” ಎಂಬುದು “ಮೀನ್‌”ನ
+ಅರ್ಥವನ್ನು ಹೇಳುವ ಪದ ಆದುದರಿಂದ ( ನ್ನು
+ಗುರುತಿಸಬೇಕು.
+
+ಹಳು ಎಂದರೆ
+ಅಳು
+ರೋದಿಸು
+ಕಾಡು
+
+ಆಲಾಪ
+
+(1)
+(2)
+(3)
+(4)
+
+ತಸ್ಕರ ಎಂದರೆ
+(1) ಭಾಸ್ಕರ
+ಕಳ್ಳ
+v
+ದಿವಾಕರ
+ತಕಲಿ '
+
+(2)
+(3)
+(4)
+
+೫ Download Testbook App
+
+8. ಪಂಜ ಎಂದರೆ
+(1)
+(2)
+(3)
+(4)
+
+ಪಂಜು
+ಪಂಚೆ
+ಹುಲಿಯ ಅಂಗಾಲು
+
+ಪಂದ್ಯ
+
+4. Boo ಎಂದರೆ
+
+1) ಪಲ್ಲವ
+
+(2) ಪಲ್ಲಟ
+(8) ಕೊಳ
+
+(4) ಮೇಲಿನ ಯಾವುದೂ ಅಲ್ಲ
+
+ಕೋಮಣ, ಇದರ ಸಮಾನಾರ್ಥಕ ಪದಗಳು
+(1) ತೋರಣ, ಕಲ್ಯಾಣ
+
+(2) ಲಂಗೋಟಿ, ಕೌಪೀನ
+
+(8) ಕೌಪೀನ, ತೋರಣ
+
+( ಕಲ್ಯಾಣ, ಲಂಗೋಟಿ
+
+6. ದೂರ್ವೆ ಇದರ ಸಮಾನಾರ್ಥಕ ಪದ
+
+ಹರಟೆ
+ಭಯ
+ಹಸು
+ಗರಿಕೆ
+
+(1)
+(2)
+(3)
+(4)
+
+7. ದ್ವಿರದ ಎಂದರೆ
+(1) ಆನೆ
+(2) ಕರಡಿ
+(8) ನರಿ
+(4) ಜಿಂಕೆ
+
+(2-A)
+=== PAGE p-04
+f&{ testbook.com (7ನ ೫ Download Testbook App
+
+8. ಪಾಷಾಣ ಎಂಬುದರ ಸಮಾನಾರ್ಥ (10) ಸಂಧ್ಯಾಕಾಲ
+@ ಹಗ್ಗ (1) ಮಧ್ಯಾಹ್ನ
+(2) ಪಾಯಸ - (2) ಪ್ರಾತಚಾಲ
+(3) ಹರಿಶಿಣ (3) ರಾತ್ರಿಕಾಲ
+4) ಕಲ್ಲು (4) ಒಳ್ಳೆಯ ಕಾಲ
+ಇ
+9. ಗೋಸಾಯಿ ಇದರ ಸಮಾನಾರ್ಥಕ ಪದ ಸ್‌ ಕೃತಜ್ಞ
+1) ಗೋಶಾಲೆ
+QD ಅಕೃತಜ್ಞ
+(2) ಸನ್ಯಾಸಿ
+(2) ಸರ್ವಜ್ಞ
+(8) ಗೋರಕ್ಷಕ
+(3) ಕ್ಸ
+(4) ಸೇವಕಿ ತಪ್ಪ
+(4) ಉಪಕಾರಿ
+
+ಸೂಚನೆಗಳು : ಕೆಳಗೆ ಕೊಟ್ಟರುವ ಪದಗಳಿಗೆ @
+ದುರ್ಬಲ
+(1)
+
+(ಪಶ್ನೆ ಸಂಖ್ಯೆ 19 - 17) ವಿರುದ್ಧಾರ್ಥಕ
+
+ಸಬಲ,
+ಪದಗಳನ್ನು ಮುಂದೆ ಕೊಟ್ಟಿರುವ ಪರ್ಯಾಯ
+
+ರೂಪಗಳಿಂದ ಗುರ್ತಿಸಿ. ಈ
+ಉದಾಹರಣೆ : ತೆಂಕಣ ತ as
+(1) ಮೂಡಣ (4 ನಿರ್ಬಲ
+(2) ಬಡಗಣ
+8) ಪಡುವಣ 38. save
+(4) ತೆಗಣ (1) ನರ
+(2) ಅಮಾನವ
+
+ಇಲ್ಲಿ “ತೆಂಕಣ? ಪದಕ್ಕೆ ವಿರುದ್ಧಾರ್ಥಕ ರೂಪ
+“ಬಡಗಣ? ಎಂಬುದು (2) ನು (3) ಕ್ರೂರಿ
+
+ನ
+
+ಗುರುತಿಸಬಹುದು. (4) ದಾನವ
+
+367 (3-A)
+=== PAGE p-05
+5 testbook.com
+
+14.
+
+15.
+
+16.
+
+17.
+
+367
+
+ಸುವಿಖ್ಯಾತಿ
+
+(1) ಸುಪ್ರಸಿದ್ಧ
+(2 ಕುವಿಖ್ಯಾತಿ
+(3) ಅಪ್ರಸಿದ್ಧ
+( ಪ್ರಸಿದ್ಧ
+
+ಆಸ್ತಿಕ
+(1) ನಾಸ್ತಿಕ
+(2) ನಾಸಿಕ
+
+(8) ಧಾರ್ಮಿಕ
+(4) ಸಿರಿವಂತ
+
+(1). ವಿಜಾತ
+(2) ಹುಟ್ಟು
+(8) ಅಜಾತ
+(೪) ಸಾವು
+
+(1) ಹೊಟ್ಟೆಕಿಚ್ಚು
+(2) ಅಮತ್ತರ
+(8) ದುರ್ಮತ್ತರ
+(4) ನಿರ್ಮತ್ತರ
+
+18.
+
+(4-A)
+
+೫ Download Testbook App
+
+ಸೂಚನೆಗಳು : ಈ ಕೆಳಗೆ ಕೆಲವು ಕನ್ನಡದ
+ನುಡಿಗಟ್ಟುಗಳನ್ನು (ಪಶ್ನೆ ಸಂಖ್ಯೆ 18 - 22)
+ಅವುಗಳ ಮುಂದೆ ನಾಲ್ಕು ಪರ್ಕಾಯ
+ರೂಪಗಳನ್ನು ನೀಡಿದೆ. ನುಡಿಗಟ್ಟಿನ ಅರ್ಥವನ್ನು
+ವಿವರಿಸುವ. ರೂಪವನ್ನು ಆಯ್ಕೆಮಾಡಿ
+ಗುರುತಿಸಿ.
+
+ಉದಾಹರಣೆ : “ಬೆಣ್ಣೆ ಹಚ್ಚು”
+(1) ರೊಟ್ಟಿಗೆ ಬೆಣ್ಣೆಹಚ್ಚು
+(2) ಮೈಯುಜ್ಜುವುದು
+(3) ಹೊಗಳುವುದು
+
+(ಠ ಸೇವೆ ಮಾಡುವುದು
+
+ಇಲ್ಲಿ “ಹೊಗಳುವುದು” ಸರಿಯಾದ ಅರ್ಥ
+ಆದುದರಿಂದ (8) ನ್ನುಗುರುತಿಸಬೇಕು.
+
+“ಏತಿ ಎಂದರೆ ಪ್ರೇತಿಯನ್ನು? ನುಡಿಗಟ್ಟೆನ ಅರ್ಥ
+(1) ಹೇಳಿದ್ದಕ್ಕೆ ವಿರುದ್ಧವಾಗಿ ಹೇಳು
+
+(2) ಕೈಬಿಡು
+
+(3) ನೆಪ ಮಾತ್ರಕ್ಕೆ ಗಟ ಮಾಡು
+
+(೪ ಪ್ರಸಿದ್ಧವಾಗಿರುವ
+=== PAGE p-06
+5 testbook.com
+
+19.
+
+20.
+
+21,
+
+22.
+
+367
+
+ಸೆರಗಿನಲ್ಲಿ ಗಂಟು. ಹಾಕಿಕೊಳ್ಳು -. ನುಡಿಗಟ್ಟಿನ
+ಅರ್ಥ
+
+(LD) ಜ್ಞಾಪಕದಲ್ಲಿಟ್ಟುಕೊಳ್ಳು
+
+(2 ಪ್ರೀತಿಯಿಂದ ಇರು
+
+(8) ಯಜಮಾನಿಕೆ ನಡೆಸು
+
+(೪) ಸ್ವಾವಲಂಬಿಯಾಗುವಂತೆ
+
+“ಗಾಳಿಗೆ ತೂರು'
+
+(1) ರಾಶಿ ಮಾಡು
+
+(2) ಕೈ ಬಿಡು
+
+(3) ತಿರಸ್ಕರಿಸು
+
+(4) ಹೊರಹಾಕು
+“ೆಂಡಕಾರು'
+
+(1) ಮೋಸ ಮಾಡು
+(2) ಹೊಟ್ಟೆಕಿಚ್ಚುಪಡು
+(8) ಬೆಂಕಿಗೆ ಹಾಕು
+(4) ಸಿಟ್ಟಾಗು
+ಮೂಗು ದಾರ ತೊಡಿಸು
+(1) ವಿರೂಪಗೊಳಿಸು
+(2) ಮುದ್ದುಮಾಡು
+
+(8) ಹತೋಟಿಯಲ್ಲಿಇಡು
+(4) ಮತ್ತೊಬ್ಬರ ರಕ್ಷಣೆಯಲ್ಲಿರು
+
+೫ Download Testbook App
+
+ಸೂಚನೆಗಳು : ಕೆಳಗಿನ ವಾಕ್ಯಗಳಲ್ಲಿ (ಪಶ್ನೆ
+ಸಂಖ್ಯೆ 28 - 27) ಗೆರೆ ಎಳೆದ ಭಾಗದಲ್ಲಿ
+ಕೊಡಲಾದ ಇಂಗ್ಲೀಷ್‌ ರೂಪಕ್ಕೆ
+ಪರ್ಯಾಯವಾಗಿ ನಾಲ್ಕು ಕನ್ನಡ ರೂಪಗಳನ್ನು
+ನೀಡಲಾಗಿದೆ. ಅವುಗಳಲ್ಲಿ ಸೂಕ್ತವಾದುದನ್ನು
+ಗುರುತಿಸಿ.
+
+ಉದಾಹರಣೆ : ಹೆದ್ದಾರಿಯಲ್ಲಿ ಕಾರೊಂದು
+ಆಕ್ಸಿಡೆಂಟ್‌ ಗೊಳಗಾಯಿತು.
+
+(1) ಪ್ರಮಾದ
+(2) ಅಪಘಾತ
+(8) ವಿಪತ್ತು
+
+(4) ಅಕಸ್ಟಾತ್‌
+
+ಇಲ್ಲಿ“ಅಪಘಾತ'” ಎಂಬುದು ಸೂಕ್ತ
+ರೂಪವಾದುದರಿಂದ (2) ನ್ನುಗುರುತಿಸಬೇಕು.
+
+28. ಹೊಸ್ಕದಾದ ಕನ್ನಡ ಚಿತ್ರದ ರಿವ್ಯೂ ನೋಡಿದೆ
+
+(1) ಅನಿಸಿಕೆ
+
+(2 ವಿಮರ್ಶೆ
+
+(8) ಟೀಕೆ
+
+(4) ಹೊರನೋಟ
+
+(5-A)
+=== PAGE p-07
+5 testbook.com
+
+25.
+
+26.
+
+27.
+
+367
+
+el
+ey
+
+(4) ಪಠ್ಯಕ್ರ
+ಇತ್ತಿತ್ತಲಾಗಿ ಸೋಷಿಯಲ್‌ ಮೀಡಿಯಾಗಳು ಸುಳ್ಳು
+ಸುದ್ದಿಗಳನ್ನು ಹಚ್ಚಿಸುತ್ತಲಿವೆ.
+
+(1) ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮಗಳು
+
+(2) ಸಮಾಜ ಸೇವಾ ಸಂಸ್ಥೆಗಳು
+
+(8) ಸಾಮಾಜಿಕ ಪತ್ರಿಕೆಗಳು
+
+(4) ಸಾಮಾಜಿಕ ಸಂಘಟನೆಗಳು
+
+ಸ್ವಾಮಿ ವಿವೇಕಾನಂದರ ಜನ್ಮ ದಿನಾಚರಣೆಗೆ
+ಆಗಮಿಸಿದ ಅತಿಥಿಗಳು ತುಂಬ "ಆಥೆಂಟಿಕ್‌' ಆಗಿ
+ಮಾತನಾಡಿದರು.
+
+(1) ಅಧಿಕೃತವಾಗಿ
+
+(2) ಸರಳವಾಗಿ
+
+(8) ಸುಲಲಿತವಾಗಿ
+
+(4) ಚೆನ್ನಾಗಿ
+
+ಮುಖ್ಯಮಂತ್ರಿಗಳು ಬರಗಾಲ ಕಾಮಗಾರಿಯನ್ನು
+ಕುರಿತು ಸೆಕ್ರೆಟರಿಯೆಟ್‌ ಸ್ಟಾಫ್‌ ನ್ನು ಉದ್ದೇಶಿಸಿ
+ಮಾತನಾಡಿದರು.
+
+(1). ರಹಸ್ಯ ಕಾರ್ಯದರ್ಶಿ ಸಿಬ್ಬಂದಿ
+
+(2) ಸಚಿವಾಲಯದ ಸಿಬ್ಬಂದಿ
+(8) ಆಷ್ಟ ಸಿಬ್ಬಂದಿ
+
+(4) ಕಾರ್ಯಕ್ರಮ ಕಾರ್ಯದರ್ಶಿ ಸಿಬ್ಬಂದಿ
+
+೫ Download Testbook App
+
+ಸೂಚನೆಗಳು: ಈ ಕೆಳಗೆ ಕೊಟ್ಟ ಶಬ್ದಗಳಲ್ಲಿ
+
+(ಪಶ್ನೆ ಸಂಖ್ಯೆ 28 - 32) ಒಂದು
+ಉಳಿದವುಗಳ
+
+ಪದ
+
+ಗುಂಪಿಗೆ ಸೇರುವುದಿಲ್ಲ.
+
+ಅ೦ತಹ ಪದ ಗುರುತಿಸಿ.
+
+ಉದಾಹರಣೆ :
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+ಹುಡುಗಿ
+ನವಿಲು
+ಗಿಳಿ
+
+ಕಿತ್ತಳೆ
+
+ಇಲ್ಲಿ“ಕಿತ್ತಳೆ” ಇತರ ಪದಗಳ ಜಾತಿಗೆ ಸೇರುವುದಿಲ್ಲ
+ಆದುದರಿಂದ (4) ನ್ನುಗುರುತಿಸಬೇಕು.
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(6-A)
+
+ಕಿಲಕಿಲ
+
+ಜುಳುಜುಳು
+
+ಅಬ್ಬಬ್ಬಾ
+ರಪರಪ
+=== PAGE p-08
+5 testbook.com
+
+30.
+
+31.
+
+32.
+
+367
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+ಶ್ರೀರಾಮಾಯಣ ದರ್ಶನಂ
+ಮೂಕಜ್ಜಿಯ ಕನಸುಗಳು:
+ಭಾರತ ಸಿಂಧುರಶ್ಮಿ
+
+ಕವಿರಾಜಮಾರ್ಗ
+
+5
+=
+
+24
+gah
+
+ಬೇಸಿಗೆ
+
+ಕುಠಾರ
+
+ನಾನು
+
+ನೀನು
+
+ಅವನು
+
+ಯಾರು
+
+33.
+
+(7-A)
+
+೫ Download Testbook App
+
+ಸೂಚನೆಗಳು: ಕೆಳಗಿನ ವಾಕ್ಯಗಳಲ್ಲಿ ಗೆರೆ ಹಾಕಿ
+ಸೂಚಿಸಿದ ಭಾಗ ತಪ್ಪಾಗಿದ್ದರೆ. ಮುಂದೆ
+ಕೊಡಲಾದ ಮೂರು ಪರ್ಯಾಯ ರೂಪಗಳಲ್ಲಿ
+ಸರಿಯಾದ ರೂಪವನ್ನು ಗುರುತಿಸಿ.
+ತಪ್ಪಿಲ್ಲದಿದ್ದರೆ "ಸುಧಾರಣೆ ಬೇಕಿಲ್ಲ” ಎ೦ಬ (4)
+ನ್ನು ಗುರುತಿಸಿ (HF, ಸಂಖ್ಯೆ 38- 38).
+
+ಉದಾಹರಣೆ : ಲೋಕಾಯುಕ್ತ ಲಂಚ ಹಗುರಣಕ್ಕೆ
+ಸಂಬಂಧಿಸಿ ಎಂಟು ಜನರ ಬಂಧನ
+
+(1) ಹಾಗರಣ
+@) ಹಗರಣ
+(8) ಹಗರನ
+(4) ತಪ್ಪಿಲ್ಲ
+
+ಇಲ್ಲಿ ಗೆರೆ ಎಳೆದ. “ಹಗುರಣ” ತಪ್ಪಾಗಿದ್ದು ಅದರ
+ಸರಿಯಾದ ರೂಪವು “ಹಗರಣ” ಎಂದಾಗಿದೆ
+ಅದರಿಂದ (2) ನ್ನುಗುರುತಿಸಬೇಕು.
+
+ಬುದ್ಧನ ಅನುಯಾಯಿಗಳು ಬೌದ್ಧ ಧರ್ಮವನ್ನು
+ಪ್ರಸಾರ ಮಾಡಿದರು.
+
+(1) ಅನುಯಾಹಿಗಳು
+(2 ಅನುಹಾಯಿಗಳು
+(8) ಅನುವಾಯಿಗಳು
+
+(4) ತಪ್ಪಿಲ್ಲ
+=== PAGE p-09
+5 testbook.com
+
+84. ನವೆಂಬರ್‌ ಒಂದರಂದು ಕರ್ನಾಟಕ ರಾಜೊಸ್ತವ
+
+ಕಾರ್ಯಕ್ರಮ ನಡೆಯುತ್ತದೆ.
+(1) ರಾಜ್ಯೋತ್ಸವ
+(2 ರಾಜೋತ್ಸವ
+(8) ರಾಜ್ಯೋಸ್ತವ
+
+(4) ತಪ್ಪಿಲ್ಲ
+
+87.
+
+35. ಶ್ರೀಯವರಿಗೆ ಗ್ರೀಕ್‌ ದುರಂತ ನಾಟಕಗಳ ಛಾಯೆ | 38
+
+ಎದ್ದುಕಂಡಿದೆ.
+(1) ದುರಂಥ
+(2) ದುರಂತಾ
+(8) ಧುರಂತ
+
+(4) Bay
+
+36. ಬಾದಾಮಿ ಚಾಲುಕ್ಯರ ಏಳಿಗೆಯಿಂದ ಕರ್ನಾಟಕ
+ಇತಿಹಾಸಕ್ಕೆ ಒಂದು ನಿರ್ದಿಷ್ಟಸ್ವರೂಪ ಬಂದಿದೆ.
+
+(1) ಏಳೀಗೆ:
+(2) weer
+(3) wer
+
+(4) ತಪ್ಪೀ
+
+ನಾ
+
+367
+
+(8-A)
+
+೫ Download Testbook App
+
+ವಿಧ್ಯಾರ್ಥಿ ಸಂಘದ ಚುನಾವಣೆಯನ್ನು ನಡೆಸಲು
+
+ನಿರ್ಧರಿಸಲಾಗಿದೆ.
+(1) ವಿದ್ಯಾರ್ಥಿ ಸಂಘ
+(2) ವಿದ್ಯರ್ಥಿ ಸಂಘ
+
+(8) ವಿದ್ಯಾರ್ತಿ ಸಂಘ
+
+. 4) ತಪ್ಪಿಲ್ಲ
+
+ಪ್ರಜೆಗಳಿಂದ ಪ್ರಜೆಗಳಿಗಾಗಿ ನಡೆಸುವಂತಹ ಆಡಳಿತ
+
+ಪ್ರಜಾಪ್ರಭುತ್ವ.
+
+(1) ಪ್ರಜೆಪ್ರಭುತ್ವ
+(2) ಪ್ರಜಪ್ರಭುತ್ವ
+(3) ಪ್ರಜಾಪ್ರಬತ್ವ
+(4) ತಪ್ಪಿಲ್ಲ
+
+ಸೂಚನೆಗಳು: ಖಾಲಿ ಬಿಟ್ಟಿರುವ ಜಾಗಕ್ಕೆ ಸರಿಯಾದ
+ಉತ್ತರ ಗುರುತಿಸಿ ಅಥವಾ ಪಶ್ಚೆಗೆ ಸರಿಯಾದ ಉತ್ತರ
+ಆಯ್ಕೆ ಮಾಡಿ. (ಪಶ್ನೆ ಸಂಖ್ಯೆ 39 - 65)
+
+ಉದಾಹರಣೆ : ನಡೆಯುತ್ತಿದೆ ಎಂಬುದು
+ದ ಪದ.
+
+(1) ಭೂತಕಾಲ
+
+(2) ವರ್ತಮಾನ ಕಾಲ
+(3) ಭವಿಷ್ಯತ್‌ ಕಾಲ
+(4) ಹಿಂದಿನ ಕಾಲ
+
+ಇಲ್ಲಿ “ವರ್ತಮಾನ me” ಎಂಬುದು ಸರಿಯಾದ
+ಉತ್ತರ ಅದುದರಿಂದ (2) ನ್ನುಗುರುತಿಸಬೇಕು.
+=== PAGE p-10
+5 testbook.com
+
+(ತ್ರ ನಡದೀಯ್ಯದು ಪದವನ್ನು ಚಿಡಿಸಿದಾಗ
+
+41.
+
+42.
+
+367
+
+(1)
+(2)
+(3)
+(4)
+
+"ಭಾಷಾ ವಿಜ್ಞಾನದ ಮೂಲ ತತ್ವಗಳು' ಕೃತಿಯನ್ನು
+
+ಪಡೆದು + ಈಯ್ಯೆದು
+ಪಡೆದೀ * ಐದು
+
+ಪಡೆದು + ಈ * ಐದು
+ಪಡೆದು +-Q+ ಐದು
+
+ರಚಿಸಿದವರು
+
+(1)
+(2)
+(8)
+(4)
+
+ಕುಶಾಲಪ್ಪಗೌಡ
+ರಾಜೇಶ್ವರಿ. ಎಂ
+
+ಡಾ. ಸೌದತ್ತಿ ಮಠ
+ಚಿದಾನಂದ ಮೂರ್ತಿ
+
+"ಹೊಸಅಂಗಿ' - ಈ ಸಂಧಿಯ ಉದಾಹರಣೆ
+
+(1)
+(2)
+(3)
+
+(4)
+
+ಆಗಮ
+ಲೋಪ
+ಪ್ರಕೃತಿಭಾವ
+ಆದೇಶ
+
+“ಬಸವ' - ಈ ಪದದ ತತ್ತಮ
+
+(1)
+(2)
+(3)
+
+(4)
+
+ಯಷಭ
+ಖೂಷಭಾ
+ವಸವ
+ವೃಷಧ
+
+೫ Download Testbook App
+
+43. ಅರಿಸಮಾಸ ಪದ
+ರಣಶೂರ
+ಮಂಗಳಾರತಿ
+ಹೊಸಗನ್ನಡ
+ಮೂಲೋಕ
+
+(3)
+(2)
+(3)
+(4)
+
+a ಭರಿ
+(2)
+(3)
+(4)
+
+ಬಾಲ
+
+ಭಾಳು
+ಭಲಾ
+
+ಅ
+
+ಎಂಬುದು
+
+ಉಪಮಾ ಅಲಂಕಾರ
+ರೂಪಕ ಅಲಂಕಾರ
+ದೀಪಕ ಅಲಂಕಾರ
+
+ಛು
+(2)
+(3)
+
+(4) wesegooomd
+
+ಕರೆಯುತ್ತಾರೆ
+(1) ಯೋಗವಾಹ '
+(2)
+(3)
+
+(4)
+
+ಪುತ
+ಸ್ವರ
+ವ್ಯಂಜನ
+
+(9-A)
+
+ಎಂಬುದು ಭಾವಸೂಚಕಾವ್ಯಯ.
+
+ಸುಲಿದ ಬಾಳೆ ಹಣ್ಣಿನಂದದಿ ಕನ್ನಡ ನುಡಿ
+
+ಈ
+(ಈ ಸ್ರಂತ್ರವಾಗಿ ಉಚ್ಚಾರವಾಗದ ಅಕ್ಷರಗಳನ್ನು ಹೀಗೆ
+=== PAGE p-11
+5 testbook.com ಹ
+
+೫ Download Testbook App
+
+47, "ಜ್‌' ಈ ಅಕ್ಷರದ ಉತ್ಪತ್ತಿ ಸ್ಥಾನ ಇದಾಗಿದೆ. 51. ವಾಚಿಸು ಎಂದರೆ
+
+(1) ಕಂಠ್ಯ (1) ಮಾತನಾಡು
+
+(2) ತಾಲವ್ಯ (2) ಓದು
+
+(3) ಮೂರನ (8) ಅಧ್ಯಯನ ಮಾಡು
+
+(4) ಪಿಸುಗುಟು
+(4) ಅನುನಾಸಿಕ ಆ
+ತ ಹ್‌ ಈ 52. "ಪಂಡಿತೆ ಎಂಬುದು ಈ ಕೆಳಗಿನ ಯಾವ
+48. "ರಾ ಈ ಪ ಯಾ ಜಾತಿಯ | '
+ಲ್ವ mo
+
+ಸಂಯುಕ್ತಾಕ್ಷರಗಳಿವೆ? ನಾಮಪದಕ್ಕೆ ಉದಾಹರಣೆಯಾಗಿದೆ ?
+
+(1) ಪರಜಾತೀಯ (1) ರೂಢನಾಮ
+
+(2) ಸಜಾತೀಯ (2) ಅಂಕಿತನಾಮ
+
+(8) ವಿಜಾತೀಯ (8) ಸರ್ವನಾಮ ;
+
+ಇನಿ
+
+(4 ಶಕಯ (4) ಅನ್ವರ್ಥಕನಾಮ
+
+49, ದೇವರು ಒಳ್ಳೆಯದನ್ನು ಮಾಡಲಿ ಎನ್ನುವದು
+ಹಣದಾಸೆಗೆ ಎಂಬುದು ಯಾವ ಸಂಧಿ?
+ವಾಕ್ಯ.
+
+(1) ಸಂಭಾವನಾರ್ಥಕ (1) ಸವರ್ಣದೀರ್ಫ ಸಂಧಿ
+
+(2) ಕ್ರಿಯಾರ್ಥಕ (2) ಆದೇಶ ಸಂಧಿ
+
+(3) ವಿಧ್ಯರ್ಥಕ (8) ಲೋಪ ಸಂಧಿ
+
+(4) ನಿಷೇದಾರ್ಥಕ (4) ಜಸ್ತ ಕೌ ಸಂಧಿ
+50. “ಕನ್ನಡಿಗ ಎಂಬುದು ದ ಉದಾಹರಣೆ. (54. ಸಜ್ಜನ ಎಂಬುದು ಯಾವ ಲಿಂಗ?
+
+(1) ಕೃದಂತಾವ್ಯಯ (1) ನಪುಂಸಕ ಲಿಂಗ
+
+(2) ತದ್ದಿತನಾಮ (2 ಪುಲ್ಲಿಂಗ
+
+(3) ಭಾವಕೃದಂತ (3) ನಿತ್ಯ ನಪುಂಸಕ ಲಿಂಗ
+
+(4) ಭೂತಕೃದಂತ (4) ಸಾಮಾನ್ಯ ಲಿಂಗ
+367 (10-A)
+=== PAGE p-12
+5 testbook.com
+
+ಹೆ
+
+367
+
+ಕನ್ನಡ. ವ್ಯಾಕರಣವನ್ನು ಸಂಸ್ಕೃತದಲ್ಲಿ ಬರೆದ
+
+ಪಂಡಿತರು ಯಾರು?
+(1) ಒಂದನೇಯ ನಾಗವರ್ಮ
+(2) ಎರಡನೇ ನಾಗವರ್ಮ
+(8) ಕೇಶಿರಾಜ
+(4) ಒಂದನೇ ಗುಣವರ್ಮ
+
+ಪ್ರಶ್ನಾರ್ಥಕ ಮತ್ತು ಆತ್ಮಾರ್ಥಕ ಸರ್ವನಾಮಗಳು
+
+ಯಾವು?
+(1) ತಾನ್‌,ಯಾ
+
+(2) ಯಾ, ತಾನ್‌
+
+(8) ಆನ್‌ ಏನ್‌
+
+(4) ಏನ್‌ ಆನ್‌
+
+ಕನ್ನಡದ ಯಾವ ಶಬ್ದಗಳಲ್ಲಿ ಪ್ರತ್ಯಯಗಳು ಲಿಂಗ
+
+ವಿವಕ್ಷೆ ಮಾಡುತ್ತವೆ?
+(1) ಮಹತ್‌
+(2) ಆ ಮಹತ್‌
+
+(8) ಮೇಲಿನ ಎರಡು
+
+(4) ಯಾವುದು ಅಲ್ಲ
+
+೫ Download Testbook App
+
+58. ಬಾಳುವವನಿಗೆ ಒಂದು ಮಾತು
+
+61.
+
+(1) ಮಡಿಕೆಗೆ ಒಂದು ಹೊಡೆತ
+
+() ದೊಣ್ಣೆಗೆ ಒಂದು ನಿಮಿಷ
+
+(8)... ಬಾಳೆ ಗಿಡಕ್ಕೆ ಒಂದು ಗೊನೆ
+
+(1 ಯಾವುದು ಅಲ್ಲ
+ದೇಶ್ಯ ಪದವನ್ನುಗುರುತಿಸಿ
+ನಕಲಿ
+
+ಕಾಗದ
+
+ಮಹತ್‌
+
+ನೇಸರ
+
+(1)
+(2)
+(3)
+
+(4)
+ಕೂಸು ಮಲಗಿತು ಎಂಬುದು
+(1) ಅಕರ್ಮಕ ಕ್ರಿಯಾಪದ
+ಸಕರ್ಮಕ ಕ್ರಿಯಾಪದ
+
+ಕಾಲಸೂಚಕ ಪ್ರತ್ಯಯ
+
+(2)
+(3)
+
+(೪ ಅಖ್ಯಾತ ಪ್ರತ್ಯಯ
+
+ತಾರನು ಎನ್ನುವುದು
+
+(1) ವರ್ತಮಾನ ಕಾಲದ ಕ್ರಿಯಾಪದ
+(2) ಸಂಭಾವಾರ್ಥಕ ಕ್ರಿಯಾಪದ
+
+(8) ನಿಷೇಧಾರ್ಥಕ ಕ್ರಿಯಾಪದ
+
+(4) ಭವಿಷತ್‌ ಕಾಲದ ಕ್ರಿಯಾಪದ
+
+(11-೬೩)
+=== PAGE p-13
+5 testbook.com
+
+62. ಕರ್ಮಿಣಿ ಪ್ರಯೋಗದಲ್ಲಿ
+ಪಡೆದುಕೊಳ್ಳುವ ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ
+
+ಪ್ರಥಮಾ
+
+ದ್ವಿತೀಯಾ
+
+ತೃತೀಯಾ
+
+ಕರ್ತೃ
+
+(1)
+(2)
+(3)
+
+(4) ಸಪ್ತಮೀ
+
+ಕೊಳಕು ಪದದ ವಿರುದ್ಧರೂಪ
+ಸ್ವಚ್ಛ
+
+ಕ್ಲೀನು
+
+ಮಡಿ
+
+ಶುದ್ಧ
+
+(1)
+(2)
+(3)
+(4)
+
+ನೀಲಗಾರರು ಈ ಪರಂಪರೆಗೆ ಸೇರಿದವರು
+ಜಾನಪದ
+
+ಶರಣ ಪರಂಪರೆ
+
+ಮಂಟೇಸ್ವಾಮಿ
+
+ಯಕ್ಷಗಾನ
+
+(1)
+(2)
+(8)
+
+(4)
+
+ಕೆರೆಗೆ ಹಾರ - ಇದು
+ಜನಪದ ಕಥನಗೀತೆ
+ಜನಪದ ಗೀತೆ
+ಜನಪದ ಮಹಾಕಾವ್ಯ
+ಜನಪದ
+
+(1)
+(2)
+(3)
+
+(4)
+
+367
+
+ಪ
+
+ದವು
+
+ಸೂಚನೆಗಳು :
+
+೫ Download Testbook App
+
+ಕೆಳಗಿನ ಪಶ್ನೆಗಳಲ್ಲಿ (ಪಶ್ನೆ
+
+ಸಂಖ್ಯೆ 66 - 69) ಕನ್ನಡ ಮೂಲದ್ದು ಅಲ್ಲದ
+(ಅನ್ಯಭಾಷೆಯಿಂದ ಸ್ವೀಕೃತವಾದ) ಶಬ್ದವನ್ನು
+7ುರುತಿಸಿ.
+
+69.
+
+ಉದಾಹರಣೆ :
+(1)
+(2)
+(3)
+
+ದಾರಿ
+
+ಹಾದಿ
+
+ರಸ್ತೆ
+
+(4) ಕಾಡು
+
+ಈ ನಾಲ್ಕು ಪದಗಳಲ್ಲಿ. “ರಸ್ತೆ”. ಮಾತ್ರ
+ಅನ್ಯಭಾಷೆಯಿಂದ ಸ್ವೀಕೃತವಾದ ಪದವಾಗಿದೆ
+ಅದುದರಿಂದ ಇಲ್ಲಿ (8) ನ್ನುಗುರುತಿಸಬೇಕು.
+(1) ಮನೆ
+
+(2) ಜವಾನ
+
+(3) ಮೋಡ
+
+(4) ಸಾಹಸ
+
+(1) ದಿವಾನ
+
+(2) ಅರಸು
+
+(3) ಆಳು
+
+(4) ಅಂಬಿಗ
+
+(1) ಜೀವನ
+
+(2) ಹಾಲು
+
+(8) ಗದ್ದೆ
+
+(4) ಗುಲಾಮ
+
+(1) ಇನಾಮು
+
+(2) ಬಹುಮಾನ
+
+(8) ಉಡುಗೆ
+
+(4) ಗಮನ
+
+(12-A)
+=== PAGE p-14
+5 testbook.com x
+
+ಸೂಚನೆಗಳು : ಕಳಗಿನ ವಾಕ್ಯಗಳಲ್ಲಿ (ಪಶ್ನೆ ಸಂಖ್ಯೆ
+70 - 72) ದೋಷವಿದ್ದರೆ ಅದನ್ನು ಸರಿಪಡಿಸಲು
+ಮುಂದೆ ಕೊಟ್ಟಿರುವ ಪರ್ಯಾಯ ರೂಪಗಳಲ್ಲಿ
+ಸೂಕ್ತವಾದುದನ್ನು ಗುರ್ತಿಸಿ.  ದೋಷಂಲ್ಲದಿದ್ದರೆ
+ಸುಧಾರಣೆ ಬೇಕಿಲ್ಲ, ಆಗ (4 ನ್ನು ಗುರುತಿಸಿ.
+
+ಉದಾಹರಣೆ : ಮಕ್ಕಳು ಸಂಗೀತವನ್ನು
+
+ಸುಶ್ರಾವ್ಯವಾಗಿ ಆಡಿದರು.
+
+(1) ಹಾಡಿದರು
+
+(2) ಆಲಿಸಿದರು
+
+(8) ಮಾಡಿಸಿದರು
+
+(4) ಸುಧಾರಣೆ ಬೇಕಿಲ್ಲ
+
+ಇಲ್ಲಿ “ಆಡಿದರು” ಎಂಬುದು ದೋಷವಾಗಿದ್ದು
+
+“ಹಾಡಿದರು” ಎಂದಿರಬೇಕು ಆದುದರಿಂದ (1)
+
+ನ್ನುಗುರುತಿಸಬೇಕು.
+
+ಚುನಾವಣೆಯ ಸಭೆಯಲ್ಲಿಬಹಳ ಜನ ಸೇರಿದ್ದರು.
+(1) ಚುಣಾವಣೆ
+
+(2) ಛುನಾವಣೆ
+
+(8) ಚುಣಾವನೆ
+
+(4) ಸುಧಾರಣೆ ಬೇಕಿಲ್ಲ
+
+70.
+
+ರಸ್ತೆಯ ದುರಸ್ತಿ ಕಾರ್ಯದಿಂದ ಸಂಚಾರಕ್ಕೆ
+ಅನಾನುಕೂಲವಾಗಿದೆ.
+
+(1) ಅನನುಕೂಲ
+
+(2) ಅನಾನೂಕುಲ
+
+(8) ಅನಾನೂಕೂಲ
+
+(4) ಸುಧಾರಣೆ ಬೇಕಿಲ್ಲ
+
+ಗಂಧೋದಕದ ಸ್ನಾನ ಮಾಡುವುದು ಒಳ್ಳೆಯದು
+(೩). ಗಂದೊಧಕ
+
+(2) ಘಂದೊದಕ
+
+(8) ಘಂಧೋದಕ
+
+(4) ಸುಧಾರಣೆ ಬೇಕಿಲ್ಲ
+
+367
+
+72.
+
+೫ Download Testbook App
+
+r
+
+ಸೂಚನೆಗಳು: ಕೆಳಗಿನವುಗಳಲ್ಲಿ (ಪಶ್ನೆ ಸಂಖ್ಯೆ
+73 - 77) ಗೆರೆಹಾಕಿದ ಭಾಗಗಳು ತಪ್ಪಾಗಿವೆ.
+ಅವುಗಳ ಮುಂದೆ ಕೊಟ್ಟ ನಾಲ್ಕು ಪರ್ಯಾಯ
+ರೂಪಗಳಿಂದ ಸರಿಯಾದ ಉತ್ತರವನ್ನು
+7ುರುತಿಸಿ.
+
+ಉದಾಹರಣೆ: : ಕುವೆಂಪು ಚೋಮನದುಡಿ ಎಂಬ
+
+ಕಾದಂಬರಿಯನ್ನು ರಚಿಸಿದ್ದಾರೆ.
+
+(1) ಬೆಟ್ಟದ ಜೀವ
+
+(2) ಕಾನೂರ ಹೆಗ್ಗಡತಿ
+
+(8) ಚಿಕ್ಕವೀರ ರಾಜೇಂದ್ರ
+
+(4) ದುರ್ಗಾಸ್ತಮಾನ
+
+ಇಲ್ಲಿ “ಕಾನೂರ sre ” ಸರಿಯಾದ ಉತ್ತರ
+
+ಆದುದರಿಂದ (2) ನ್ನುಗುರುತಿಸಬೇಕು.
+
+ಜೈಮಿನಿ ಭಾರತವು ಭಾಮಿನಿ ಷಟ್ಪದಿಯಲ್ಲಿದೆ.
+(3) ವಾರ್ಧಕ ಷಟ್ಪದಿ
+(2) ಕುಸುಮ ಷಟ್ಟದಿ
+(8) ಪರಿವರ್ಧಿನಿ ABO |
+(4) ಶರಷಟ್ಟದಿ
+
+74. ಕನಕದಾಸರ ಪೂರ್ವಾಶ್ರಮದ ಹೆಸರು ಶ್ರೀನಿವಾಸ
+ನಾಯಕ
+
+ಶ್ರೀಪಾದರು
+ಪುರಂದರ ದಾಸ
+
+(1)
+(2)
+(8) ಗೋಪಾಲದಾಸ
+
+(4) ವಿಜಯದಾಸ
+
+(13-A)
+=== PAGE p-15
+5 testbook.com
+
+75.
+
+76.
+
+77.
+
+367
+
+ನಂಜುಂಡಕವಿ ಮಿತ್ರಾವಿಂದಗೋವಿಂದ ನಾಟಕ
+ಬರೆದಿದ್ದಾನೆ.
+
+(1): ತಿರುಮಲಾರ್ಯ
+(2) ಸಿಂಗರಾರ್ಯ
+(8) ಸಿಂಗಿರಾಜ
+(4) ಚಾಮರಸ
+
+ನಯಸೇನನು "ಕರ್ಣಟಕ ಕಾದಂಬರಿ' ಕೃತಿಯನ್ನು
+ಬರೆದನು
+
+(1) ಒಂದನೇ ನಾಗವರ್ಮ
+(2) ನಾಗವರ್ಮಾಚಾರ್ಯ
+(8) ಎರಡನೇ ನಾಗವರ್ಮ
+
+(4) ನಾಗಚಂದ್ರ
+
+ಕಾವೇರಿಯಿಂದ ಗೋದಾವರಿವರೆಗೆ ಹಬ್ಬಿದ ನಾಡು
+ಕನ್ನಡ ನಾಡು ಎಂಬುದಾಗಿ ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯದಲ್ಲಿ
+ಹೇಳಲಾಗಿದೆ.
+
+(1). ವಿಕ್ರಮಾರ್ಜುನ ವಿಜಯ
+(2) ಸಾರ್ವ ಭೀಮ ವಿಜಯ
+(8) ಕವಿರಾಜ ಮಾರ್ಗ
+
+(4) ವಡ್ಡಾರಾಧನೆ
+
+೫ Download Testbook App
+
+ಸೂಚನೆಗಳು: ಮುಂದಿನ ವಾಕ್ಯಗಳಲ್ಲಿ (ಪಶ್ನೆ
+ಸಂಖ್ಯೆ 78 - 82) ಪದಗಳು ಕ್ರಮಬದ್ಧವಾಗಿಲ್ಲ.
+ಅವು ಅರ್ಥಪೂರ್ಣವಾಗುವಂತೆ ಗೆರೆಹಾಕಿ
+ಸೂಚಿಸಿದ ಭಾಗಗಳನ್ನು ಪುನಃ ಜೋಡಿಸಿ.
+ಅವುಗಳ ಅನುಕ್ರಮವನ್ನು ಗುರುತಿಸಿ.
+
+ಉದಾಹರಣೆ :
+
+ವಿದ್ಯಾರ್ಥಿಗಳು ಜಾಸ್ತಿಯಾಗಿದೆ
+
+P Q
+ಆಕರ್ಷಿತರಾಗುತ್ತಿರುವುದು
+R
+ದುರಭ್ಯಾಸಗಳ ಕಡೆಗೆ
+
+(1) PSRQ
+(2) QRSP
+(3) SQRP
+(4) QSRP
+
+ಇಲ್ಲಿ ೫? 8 R Q ಎಂಬುದು ಸರಿಯಾದ
+ಜೋಡಣೆಯ ಕ್ರಮ ಅದುದರಿಂದ ಇಲ್ಲಿ 1ನ್ನು
+ಗುರುತಿಸಬೇಕು.
+
+(14-A)
+=== PAGE p-16
+5 testbook.com ೫ Download Testbook App
+
+78. ಪ್ರಶ್ನೆ ವಿಜ್ಞಾನದ ಕೇಳುವುದು ಅಡಿಪಾಯವೇ | 84. ವರ್ಗಕ್ಕೆ ದ್ರಾವಿಡ ಭಾಷಾ ಸೇರಿದೆ
+P Q R 5 Q R
+(1) QRSP ಕನ್ನಡ ಭಾಷೆಯು
+(2) QSPR .
+(3) RSPQ
+(1) RSPQ
+(4) PRQS
+(2) PRSQ
+(3) SRQP
+79. ಮರಸೊಬಗು ಹೊಸಚಿಗುರು (4) SQPR
+RB Q
+ಹಳೆಬೇರು. ಕೂಡಿರಲು
+R 5
+() RQSP
+(2) QRPS
+82. ದೈಯಿಕ ವ್ಯಾಯಾಮ ಮಾಡುವುದು ಶರೀರಕ್ಕೆ
+(3) SPQR
+ಚ Q
+(4) SPRQ ಪ್ರತಿದಿನವೂ ತುಂಬಾ ಒಳ್ಳೆಯದು
+80. ಕರುಳಿಲ್ಲದ ತಲೆಯಾತಂಗೆ ತಲೆಯಿಲ್ಲದ re i
+x Q ಹ (2) QRSP
+ಒಡಲು ನೋಡಾ
+8 (2) RPQS
+() PQRS (3) ೫೫೦8
+(2) SQRP
+(3) RQPS (4) QRPS
+(4) RPQS
+
+367 (15-A)
+=== PAGE p-17
+5 testbook.com
+
+83.
+
+367
+
+ಸಂಜೆಗಣ್ಣಿನ ಹಿನ್ನೋಟ' ಇದು ಯಾರ ಆತ್ಮಕಥನ?
+(1) ಎಂ. ಗೋಪಾಲ ಕೃಷ್ಣಅಡಿಗ
+
+(2) ಎಚ್‌.ಎಲ್‌. ನಾಗೇಗೌಡ
+
+(8) ರಾವ್‌ ಬಹಾದ್ದೂರ್‌
+
+(4) ಎ.ಎನ್‌. ಮೂರ್ತಿರಾವ್‌
+
+ಎಸ್‌.ಎಲ್‌. ಭೈರಪ್ಪರವರಿಗೆ ಕೇಂದ್ರ ಸಾಹಿತ್ಯ
+ಅಕಾಡೆಮಿ ಪ್ರಶಸ್ತಿ ದೊರಕಿಸಿಕೊಟ್ಟಕ್ಳತಿ
+
+(1) ಮಂದ್ರ
+
+() ದಾಟು
+
+(8) ಪರ್ವ
+
+(4) ವಂಶವೃಕ್ಷ
+
+“ಇಗೋ ಕನ್ನಡ ಎಂಬ
+ಬರೆಯುತ್ತಿದ್ದವರು
+
+(1) ಪಾ.ವೆಂ. ಆಚಾರ್ಯ
+(2). ಅಮೃತ ಸೋಮೇಶ್ವರ
+(3) ಕೆ.ವಿ. ನಾರಾಯಣ
+(4) ಜಿ. ವೆಂಕಟಸುಬ್ಬಯ್ಯ
+ಪಟ್ಟಿ 1 ಮತ್ತು ಪಟ್ಟಿ 11 ನ್ನು ಹೋಲಿಸಿ ಕೆಳಗೆ ನೀಡಿರುವ
+ಉತ್ತರಗಳ ಗುಂಪಿನಲ್ಲಿಸರಿಹೊಂದುವುದನ್ನು ಗುರುತಿಸಿ :
+
+ಹೆಸರಿನ ಅಂಕಣ
+
+ಪಟ್ಟಿ I ಪಟ್ಟಿ IT
+A. ಹರಿಶ್ಚಂದ್ರ ಕಾವ್ಯ 1. ಸಾಂಗತ್ಯ
+೫. ಆದಿ ಪುರಾಣ 1. ಷಟ್ಪದಿ
+೮. ಭರತೇಶ ವೈಭವ ೫]. ಕಂದ
+7.
+
+ಅಜಿತ ತೀರ್ಥಂಕರ ಪುರಾಣ IV. ಚಂಪೂ
+
+ಸಂಕೇತಗಳ ಸಹಾಯದಿಂದ. ಸರಿ ಉತ್ತರಗಳನ್ನು
+ಆರಿಸಿ :
+
+A B € 2
+| a | 1... 3 II
+(2) I IV I Il
+(3) I I 111 IV
+(4) Il 1] IV I
+
+)» Download Testbook App
+
+ಸೂಚನೆಗಳು : ಕೆಳಗಿನ ವಾಕ್ಯಗಳಲ್ಲಿ (ಪಶ್ನೆ
+ಸಂಖ್ಯೆ 87 - 92) (1) (2) (3) ಎಂಬ ಗೆರೆ
+ಎಳೆದ ಭಾಗಗಳಿವೆ. ಈ ಯಾವುದೇ ಭಾಗದಲ್ಲಿ
+ವ್ಯಾಕರಣ, ಕಾಗುಣಿತ ಅಥವಾ ಚಿಹ್ನೆಗೆ
+ಸಂಬಂಧಿಸಿದ ದೋಷವಿದ್ದರೆ ಆ ಭಾಗವನ್ನು
+ಗುರ್ತಿಸಿ. ದೋಷವಿಲ್ಲದಿದ್ದರೆ “ತಪ್ಪಿಲ್ಲ” ಎಂಬ
+ನಾಲ್ಕನೆ (4) ಭಾಗವನ್ನು ಗುರುತಿಸಿ.
+
+ಉದಾಹರಣೆ : ವಿದ್ಯಾರ್ಥಿಗಳು ಶಾಲೆಗೆ
+(1) (2)
+
+ಮುಗಿಸಿಕೊಂಡು ಬಂದರು ತಪ್ಪಿಲ್ಲ
+
+(8) (4)
+ಇಲ್ಲಿ ಭಾಗ (2) ರಲ್ಲಿ “ಶಾಲೆಯನ್ನು? ಎಂದಿರ
+
+ಬೇಕಾಗಿತ್ತು ಈ ಭಾಗದಲ್ಲಿ ದೋಷವಿರುವುದರಿಂದ
+ಇಲ್ಲಿ(2) ನ್ನುಗುರುತಿಸಬೇಕು.
+
+87. ನಾನು ನಮ್ಮಗುರುಗಳಿಗೆ
+(1) (2)
+ಹಲವು ವಿಚಾರಗಳನ್ನು ಕಲಿತೆನು ತಪ್ಪಿಲ್ಲ
+
+(3) (4)
+ಮತಧಾನವು ನಮ್ಮಪವಿತ್ರ
+(1) (2)
+ಕರ್ತವ್ಯವಾಗಿದೆ ತಪ್ಪಿಲ್ಲ
+(4)
+
+(3)
+
+89. ರಾಘವಾಂಕನನ್ನು ಶಟ್ಟದಿಯ ಬ್ರಹ್ಮ
+
+(1) (2)
+ಎಂದು ಕರೆಯಲಾಗಿದೆ ತಪ್ಪಿಲ್ಲ
+
+(3) (4)
+
+(16-A)
+=== PAGE p-18
+5 testbook.com
+
+4,3
+
+90. ನಮ್ಮಪರೀಕ್ಷೆ ಮುಗಿಯಿತು
+(1) (2)
+ತಂದೆಗೆ ಮಗನು ತಿಳಿಸಿದನು ತಪ್ಪಿಲ್ಲ
+
+(3) (4)
+
+91. ಬುದ್ಧಿವಂತನಾದ ಅವನು ಪಾಠವನ್ನು
+
+(1) (2)
+ಚೆನ್ನಾಗಿ ಓದಿದರು. ತಪ್ಪಿಲ್ಲ
+
+(3) (4)
+
+@B ದೇವರು ಸಮಸ್ತಲೋಕಗಳನ್ನು
+
+೫ Download Testbook App
+
+96. ವೈದೇಹಿ ಇದು ಯಾರ ಕಾವ್ಯ ನಾಮ?
+(1) ತಿರುಮಲೆ ರಾಜಮ್ಮ
+(2 ಜಾನಕಿ ಎಸ್‌. ಮೂರ್ತಿ
+(8) ಬಿ.ಎನ್‌. ಸುಬ್ಬಮ್ಮ
+(4) ವೆಂಕಟಲಕ್ಷ್ಮಿ
+
+ಸೂಚನೆಗಳು : ಈ ಕೆಳಗೆ (ಪಶ್ನೆ ಸಂಖ್ಯೆ 97- 100
+೫088 ಎಂಬ ನಾಲ್ಕು ವಾಕ್ಯಗಳನ್ನು ಕೊಡಲಾಗಿದೆ.
+ಈ ವಾಕ್ಯಗಳು ಸ್ಥಾನಪಲ್ಲಟವಾಗಿವೆ. ಅವುಗಳನ್ನು
+ಅರ್ಥಪೂರ್ಣವಾಗಿ  _ ಜೋಡಿಸುವ ಉತ್ತರವನ್ನು
+7ರಿರುತಿಸಬೇಕು.
+
+(1) (2) oe
+ಪ್ರೀತಿಯಿಂದ ಕಾಪಾಡುವನು ತಪ್ಪಿಲ್ಲ ೫. ROMS, ಕಿಸುವೂಳಲ್‌, Seely ಮತ್ತು
+ಷ್ಟ (4) ಒಕ್ಕುಂದ ಇವೇ ಆ Meg Andre.
+98. ಅಜಗಣ್ಣಇದು ಯಾರ ವಚನಗಳ ಅಂಕಿತ? ig cee. ೌನಾಡು
+(1) ಅಕಮಹಾದೇವಿ ಕಾವೇರಿಯಿಂದ ಗೋದಾವರಿಯವರೆಗೆ
+8
+(2) ಗಂಗಾಂಬಿಕೆ ಹಬ್ಬಿತ್ತು.
+(8). ನೀಜಾಂಜಿಕೆ R. ಆನಾಡಿನಲ್ಲಿನ ನಾಲ್ಕುನಗರಗಳ ಮಧ್ಯದ
+(ಬ. See, ಕನ್ನಡವೇ ಕನ್ನಡದ ತಿರುಳೆಂದು ಕವ
+94 ಕೆಳಗಿನವರಲ್ಲಿ ಪಂಪ ಪ್ರಶಸ್ತಿ ವಿಜೇತ ಕವಿ ಹೆ
+ಕ ಇದ್ದಾನೆ.
+(1) ಬಿ.ಎಂ. ಶ್ರೀ
+2 ತಿ.ನಂ.ಶ್ರೀ S. ಆ ನಾಡಿನಲ್ಲಿ ವಾಸವಾಗಿದ್ದ ಜನತೆಯ
+(3) ದ.ರಾ. ಬೇಂದ್ರೆ ಉನ್ನತ ಸಂಸ್ಕೃತಿಯಿಂದಾಗಿ ಇಡೀ ವಿಶ್ವದಲ್ಲಿ
+( ಅ.ನ.ಕೃ ಕನ್ನಡ ನಾಡು ಒಂದು 'ವಿಶೇಷ ಸ್ವಾನವನ್ನು
+95. “ನೀರೊಳಗಿರ್ದುಂ ಬೆಮರ್ತನುರಗೆ ಪತಾಕಂ' ಈ ಪಡೆದಿತ್ತು.
+ಮಾತುಗಳು ಯಾವ ಕೃತಿಯಲ್ಲಿಬಂದಿವೆ? 1) ೦8827
+(2 ಗದಾಯುದ್ಧ = ಬೂತ
+(2) ರಾಮಚಂದ್ರ ಚರಿತ ಪುರಾಣ (4) RPQS
+
+(3) ಕರ್ಣಾಟ ಭಾರತ ಕಥಾ ಮಂಜರಿ
+(4) ಪಂಪ ಭಾರತ
+
+367
+
+ಇಲ್ಲಿಸರಿಯಾದ ಉತ್ತರ QS R P ಆದುದರಿಂದ
+(1) ನ್ನುಗುರುತಿಸಬೇಕು.
+
+(17-A)
+=== PAGE p-19
+5 testbook.com ೫ Download Testbook App
+
+97. P. 2500 ವರ್ಷಗಳ ಹಿಂದೆ ಸಂಸ್ಕೃತದಲ್ಲಿ ಬರೆದ | 99. ಭಾರತರತ್ನ ಅಂಬೇಡ್ಕರರ ಬದುಕಿನ ಒಂದು ಘಟನೆ
+"ಮಹಾಕಾವ್ಯವೇ "ಮಹಾಭಾರತ ಇದರಲ್ಲಿ18 | ೫. ದುಃುದಿಂದ ಅಂಬೇಡ್ಕರ್‌ ಮನೆಗೆ ಬಂದರು
+spice Q. ಬಾಲಕ ಅಂಬೇಡರ ಕ್ಷೌರಿಕನ ಬಳಿಗೆ
+
+Q. ಈ ಗೀತೆ ಕೂಡಾ ಮಹಾಭಾರತದ 6 ನೇ ಜಾ ದ
+ಪರ್ವದಲ್ಲಿದ್ದು ಇದರಲ್ಲಿಯೂ 18
+ಅಧ್ಧಾಯಗಳಿರುತ್ತವೆ ೫. ಅವರನ್ನು ಅಕ್ಕಂದಿರು ಸಮಾಧಾನ ಮಾಡಿ
+ಶ್ರ =
+೫. ಕೃಷ್ಣಾರ್ಜುನರ ನಡುವೆ ನಡೆದ ಸಂಭಾಷಣೆ ಕೂದಲನ್ನು ತಾವೇ ಕತ್ತರಿಸಿದರು
+ಇದಾಗಿದ್ದು S. ಕ್ಷೌರಿಕನು ಕ್ಷೌರ ಮಾಡಲು ನಿರಾಕರಿಸಿದ.
+ಈ ದ. sat ಎನ್ನುತ್ತಾರೆ | ನಾಯಿ ಸರಿಗಳನ್ನು ಮುಟ್ಟುವ ಜನರು ನನ್ನನ್ನೇಕೆ
+ಪದಶಃ ಅರ್ಥ “ಭಗವಂತ ಹಾಡಿದ ಗೀತೆ”
+ಮುಟುವುದಿಲ್ಲ ಕೀಳೆ? ಎಂದು
+ಯೇ “ಭಗವದ್ಗೀತೆ” - ಯಾಗಿದೆ. ee
+(1) RPSQ ಚಿಂತಿಸಿದರು
+(2) SRQP
+(3) SPRQ () PRSQ .
+(4) PRSQ (2) QSPR
+98. ಗುರುವಿನ we ಒಬ್ಬ ಕೇಳುತ್ತಾನೆ “ಗುರುವೇ (3) QPRS
+ದಾರಿಯಾವುದು....' i ಟ್‌
+P. ನೀನು ದಾರಿಯ ಬಗ್ಗೆ ಯೋಚಿಸುತ್ತಿಲ್ಲ ನಿನ್ನ “ಇ
+ಬಗ್ಗೆ ಚಂತಸುತ್ತಿದ್ದೆ ಅದಕ್ಕೆ 300. 7. : ಅವನತಿಯ ಅಂಚಿನಲ್ಲಿರುವವನು
+Q. ಹಾಗಿದ್ದಲ್ಲಿನನಗೇಕೆ ಅದು ಕಾಣಿಸುತ್ತಿಲ್ಲ? ಹಾಕ
+R. ಅಯ್ಯಾ ಅದು ನಿನ್ನ ಕಣ್ಣ ಎದುರಲ್ಲೇ ಇದೆ| 4" ಒಂ ಟ್ಟ
+ಅಂತರ್ಯದಲ್ಲಿಜಾಗವಿ
+ಷಾ R. ಉನ್ನತಿಯ ಶಿಖರದಲ್ಲಿರುವನು.
+S. ಹಾಗಿದ್ದಲ್ಲಿಅದು ನಿಮಗೆ ಕಾಣಿಸುತ್ತದೋ? ತ್ಕ
+ಎಲ್ಲಿಯವರೆಗೆ ನನಗೆ ಕಾಣಿಸುವುದಿಲ್ಲ ನಿನಗೆ ಅವನತಿಯಂಚಿಗೆ ಸರಿದು ಬಿಡಬಲ್ಲ
+ಕಾಣಿಸುತ್ತದೆ... ಎಂಬಂತೆ ಯೋಚಿಸುತ್ತೀಯೋ 5 ಟ್ವಷ್ದಜ್ಟಾ ಂ್ಗ 72 ದ ಬು
+ಅಲ್ಲಿಯೆವರೆಗೆ ನಿನ್ನ ಕಣ್ಣುಗಳಿಗೆ ಆ ನಡೆಯನ್ನೇ ಅವಲಂಬಿಸಿರುತ್ತವೆ.
+`ಮುಸುಕಿರುತ್ತದೆ. () ೫೦೫8
+2) PRQS (2) QSRP
+oo (3) RSQP
+(3) QRSP
+(4) RPSQ (4) SRQP
+
+367 (18-A)
+=== PAGE p-20
+f& testbook.com ೫ Download Testbook App
+
+DO NOT OPEN THIS QUESTION BOOKLET UNTIL YOU ARE ASKED TO DO SO
+
+Subject Code 2019 Question Paper Version Code
+QUESTION BOOKLET
+3 6 8 GENERAL ENGLISH (PAPER II) A
+Time Allowed : 1 ಣೆ Hours Maximum Marks : 100
+
+368 (19-A)
+=== PAGE p-21
+5 testbook.com
+
+Directions : For Questions no. 1 to 6, you have 2.
+
+to choose the correct meaning of the idiom, and
+
+shade/blacken the correct circle in your answer
+
+sheet.
+
+368
+
+Example :
+
+Once in a blue moon
+(1) Regularly
+(2) Rarely
+(3) Fortnightly
+
+(4) Frequently, but not regularly
+
+Explanation :
+
+The answer is Option (2) as the idiom
+“Once in a blue moon” means rare
+occurrence of something. So you have to
+choose Option (2) and shade/blacken the
+
+corresponding answer in your answer
+
+sheet for this example.
+
+Where the shoe pinches
+
+(1) Sound argument
+
+(2) Stand scrutiny
+
+(3) Where the trouble lies
+
+(4) Speaking truth
+
+3.
+
+4.
+
+(20-A)
+
+)» Download Testbook App
+
+Bury the hatchet
+
+(1)
+(2)
+(3)
+(4)
+
+Taking short-cut
+Irrational
+Sort out the differences
+
+Burying bodies
+
+To eat like a bird
+
+(1)
+(2)
+(3)
+(4)
+
+To starve
+
+To eat a great deal
+To eat moderately
+To eat very little
+
+Midas touch
+
+(1)
+(2)
+(3)
+(4)
+
+A touch by any person
+
+Abad signal
+
+Ability to succeed in everything
+Ability to destroy everything
+
+A hard nut to crack
+
+(1)
+(2)
+(3)
+(4)
+
+One who is very obstinate
+Avery difficult child
+
+A walnut or a fruit
+
+A problem difficult to be solved
+
+Not my cup of tea
+
+(1)
+(2)
+(3)
+(4)
+
+A refreshing drink
+A routine work
+Not what I like
+Not liking tea
+=== PAGE p-22
+& testbook.com
+
+Directions : In Questions no. 7 to 10, there is a
+relationship between the given two words. A
+similar relationship exists between one pair of
+words from amongst the four options. Identify
+the correct pair of words that has a similar
+relationship as the given pair of words and
+shade/blacken the corresponding circle in your
+
+answer sheet.
+
+368
+
+Example :
+
+Hand : Fingers
+
+(1) Book : Cover
+
+9.
+(2) Eyes : Vision
+
+(3) Heart: Blood
+
+(4) Foot: Toes
+
+Explanation :
+10.
+
+The answer is Option (4) as “Foot : Toes”
+has a_ similar relationship as
+“Hands : Fingers”. So you have to
+
+shade/blacken Option (4) in your answer
+
+sheet for this example.
+
+(21-A)
+
+)» Download Testbook App
+
+Straws : Nest
+
+(1) Water : Stream
+(2) Animals : Zoo
+(3) Threads : Cloth
+
+(4) Wood : Paper
+
+Umpire : Game
+
+" (1). Prodigy : Wonder
+
+(2) Chef: Banquet
+(3) Legislator : Election
+
+(4) Moderator : Debate
+
+Round : Earth
+(1) Thin: Paper
+(2) Height : Mountain
+
+(3) Transparent : Glass
+
+(4) Cube: Dice
+Hockey : Game
+(1) King: Rule
+
+(2) Constitution : Assembly
+(3) Book: Read
+
+(4) Latin : Language
+=== PAGE p-23
+5 testbook.com
+
+Directions : For Questions no. 11 to 16, a 12.
+
+word/phrase is given followed by four options.
+You have to select the option which explains the
+meaning of the word/phrase and mark the
+
+correct answer in your answer sheet.
+
+Example : 13.
+
+Alma mater
+
+(1)
+(2)
+(3)
+
+(4)
+
+Explanation :
+
+Alma mater means “a school you
+graduated from”, so Option (2) is correct
+and you have to mark the same in your
+
+answer sheet for this example.
+
+11. Omnipresent
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+368
+
+A private residential settlement
+A school you graduated from
+Matter pending in the court
+
+14.
+A kind of political declaration
+
+15.
+
+Present everywhere 16.
+Not present everywhere
+
+Present on the Earth
+
+None of the above
+
+(22-A)
+
+)» Download Testbook App
+
+Decade
+
+(1) A period of twenty years
+(2) A period of ten years
+(3) A period of fifty years
+(4) A period of hundred years
+Timid
+
+(1) Bold
+
+(2) Shy
+
+(3) Careless
+
+(4) Confident
+
+Plaintive
+
+(1) Gay
+
+(2) Happy
+
+(3) Mournful
+
+(4) Noisy
+
+Residue
+
+(1) Powder
+
+(2) Colour
+
+(3) Sweetness.
+
+(4) Remainder
+Vainglory
+
+(1) Strength
+
+(2) Tyranny
+
+(3) Might
+
+(4) Boastfulness
+=== PAGE p-24
+5 testbook.com
+
+Directions : For Questions no. 17 to 24, four
+words have been given and one of those words
+is correctly spelt. You have to identify the word
+with the correct spelling and mark the correct
+
+answer in your answer sheet.
+
+Example :
+
+Select the correctly spelt word from the
+
+following :
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+Relevent
+
+Relevant
+
+Ralevant
+
+Relavent
+
+Explanation :
+
+From the above given words Option (2)
+“Relevant” is correctly spelt as that is the
+correct spelling. You have to mark answer
+
+as Option (2) in your answer sheet for
+
+this example.
+
+ಸಥ್ಯ ಗ್ನು
+(2)
+(3)
+
+(4)
+
+368
+
+Randezues
+
+Randizvous
+
+Rendezvous
+
+Rendazvous
+
+18.
+
+19.
+
+21.
+
+22.
+
+(23-A)
+
+(1)
+(2)
+(3)
+(4)
+
+(1)
+(2)
+(3)
+(4)
+
+(1)
+(2)
+(3)
+(4)
+
+(1)
+(2)
+(3)
+(4)
+
+(1)
+(2)
+(3)
+(4)
+
+೫ Download Testbook App
+
+Playright
+Playwright
+Playrite
+
+Playwrite
+
+Meandre
+Meandar
+Meander
+Maender
+
+Incessant
+Incassant
+Inscassant
+
+Incessent
+
+Labourynth
+Labrinth
+Labyrynth
+Labyrinth
+
+Shevalerous
+Chivalrous
+Shivalrous
+
+Chivelrous
+=== PAGE p-25
+5 testbook.com
+
+23.
+
+(1) Conscience
+(2) Consience
+(8) Consciense
+(4) Counscience
+(1) Synchronyse
+(2) Sinchronyse
+(3) Synchronize
+(4) Sinchronize
+
+Directions : Questions no. 25 to 32 have an
+expression which can be replaced by a single
+
+word. Choose the most appropriate one word
+
+from
+
+among the alternatives and
+
+shade/blacken the corresponding circle in your
+
+answer sheet.
+
+368
+
+Example :
+
+A person who is able to think clearly,
+sensibly and logically.
+
+(1) Rationalist
+
+(2) Optimist
+
+(3) Pessimist
+
+(4) Choreographer
+
+Explanation :
+“Rationalist” is the
+
+appropriate one word for the given
+
+Since most
+expression, you have to shade/blacken
+Option (1) in your answer sheet for this
+example.
+
+(24-A)
+
+25.
+
+27.
+
+28.
+
+೫ Download Testbook App
+
+A person who works in a store that sells
+flowers and plants
+
+(1) Zoologist
+(2) Biologist
+(3) . Chemist
+(4) Florist
+
+A person who makes or sells cakes and
+sweets
+
+(1) Conservator
+(2) Confectioner
+(3) Curator
+
+(4) Cultivator
+
+Not able to be brought back or made right
+
+(1) Retrieve
+
+(2) Retreat
+
+(3) Retrace
+
+(4) Irretrievable
+
+A machine with a blade used for cutting
+
+(1)
+
+Guillemot
+
+(2) Guillotine
+
+(3) Guilder
+
+(4)
+
+Guinea
+=== PAGE p-26
+5 testbook.com
+
+29.
+
+30.
+
+31.
+
+32.
+
+368
+
+‘Lack of clarity’, is best suggested by the
+word
+
+(1) Mistake
+(2) Dilemma
+(3) Wrong
+
+(4) Ambiguity
+
+Fear of the people of other race or
+ethnicity
+
+(1) Hydrophobia
+(2) Agoraphobia
+(3) Xenophobia
+
+(4) Nyctophobia
+
+Lack of confidence in one’s own worth
+means lack of
+
+(1) Selfishness
+(2) Vanity
+(3) Self-esteem
+
+(4) Self-pity
+
+An estimate of income and spending for a
+
+set period of time is called
+(1) Buffet
+
+(2) Bugbear
+
+(3) Budget
+
+(4) Bullion
+
+(25-A)
+
+)» Download Testbook App
+
+Directions : For Questions no. 33 to 36, you
+have to choose the word from the options given
+below which has the same meaning and can be
+used in the same context as the underlined
+word in both the sentences and mark the correct
+
+answer in your answer sheet.
+
+Example :
+
+A. This rule does not hold good in his
+
+case.
+
+B. They failed to put themselves to the
+task with dedication and spirit.
+
+(1) accede
+(2) secede
+(3) apply
+
+(4) approach
+
+Explanation :
+
+Here the correct word is “apply” which
+can replace the underlined word in both
+the sentences in the best way and the
+meaning of both sentences will remain
+the same. So for this question, you have
+to select Option (3) and mark the same in
+
+your answer sheet.
+=== PAGE p-27
+5 testbook.com
+
+33.
+
+34.
+
+35.
+
+36.
+
+368
+
+A.
+
+(3)
+(2
+(8)
+(4)
+
+(1)
+(2)
+(3)
+(4)
+
+(1)
+(2)
+(3)
+(4)
+
+(1)
+(2)
+(3)
+(4)
+
+She carried a look of defeated
+resignation as the Dean and his wife
+joined her.
+
+Miller rich but he is a
+dull and uninteresting person.
+
+is
+
+show
+bore
+picture
+
+mean
+
+The street was all dark except for a
+small dot of colour.
+
+It came to the decisive moment he
+would probably do what was
+expected of him.
+
+point
+
+speck
+
+scale
+
+stage
+
+He trimmed the hedge.
+
+In all the years he ran the place, he
+was robbed only once.
+
+hit
+
+snapped
+
+clipped
+beaten
+
+There is a significant fall in the
+consumer spending.
+
+Just put in the post when you've
+got time.
+
+decline
+
+dip
+
+stick
+
+drop
+
+(26 -
+
+)» Download Testbook App
+
+Directions : To answer Questions no. 37 to 43,
+
+choose the word or phrase which is a synonym
+
+or nearest in meaning to the word or phrase
+
+given
+
+below and shade/blacken the
+
+corresponding circle in your answer sheet.
+
+37.
+
+38.
+
+A)
+
+Example :
+Dilemma
+
+(1) Darkness
+(2) Trap
+
+(3) Freedom
+(4) Confusion
+Explanation :
+
+In the answers, the word “Confusion” that
+is Option (4) is nearest in meaning to the
+given word. So you have to shade/blacken
+
+Option (4) in your answer sheet for this
+
+example.
+Ameliorate
+
+(1) Degenerate
+(2) Worsen
+
+(3) Deteriorate
+(4) Improve
+Morbid
+
+(1) Healthy
+
+(2) Happy
+
+(3) 510%
+
+(4) Strong
+=== PAGE p-28
+5 testbook.com
+
+89.
+
+40.
+
+41,
+
+368
+
+Relinquish
+
+(1)
+(2)
+(3)
+(4)
+
+Continue
+Surrender
+Hold
+
+Occupy
+
+Tranquil
+
+(1)
+(2)
+(3)
+(4)
+
+Calm
+Violent
+Chaotic
+
+Stormy
+
+Dearth
+
+(1)
+(2)
+(3)
+(4)
+
+Plenty
+Abundant
+Excess
+
+Shortage
+
+Mutual
+
+(೩)
+(2)
+(3)
+(4)
+
+Detached
+Reciprocal
+Unknown
+
+Imaginative
+
+Obstinate
+
+(1)
+(2)
+(8)
+(4)
+
+Stubborn
+Changeable
+Adjustable
+
+Irrational
+
+೫ Download Testbook App
+
+Directions : To answer Questions no. 44 to 51,
+choose the word or phrase which is an antonym
+or the most opposite in meaning to the word or
+phrase given below and shade/blacken the
+corresponding circle in your answer sheet.
+
+Example :
+
+Transparent
+(1) Opaque
+(2) Misty —
+(3) Covered
+(4) Clear
+
+Explanation :
+
+In the answers, the word “Opaque” that is
+Option (1) is the opposite of the given
+word “Transparent”. So you have to
+shade/blacken the Option (1) in your
+answer sheet for this example.
+
+‘
+
+44. Revealed
+(1) Denied
+(2) Concealed
+(3) Ignored —
+(4) Overlooked
+
+45. Frugal
+(1) Copious
+(2) Generous
+(3) Extravagant
+
+(4) Ostentatious
+
+(27-A)
+=== PAGE p-29
+5 testbook.com
+
+47.
+
+49.
+
+50.
+
+51.
+
+368
+
+Vindicate
+
+(1)
+(2)
+(3)
+(4)
+
+Contend
+Excuse
+Rationalise
+Destroy
+
+Skeptical
+
+(1)
+(2)
+(3)
+(4)
+
+Suspicious
+Clear
+Dubious
+
+Cruel
+
+Fervent
+
+(1)
+(2)
+(3)
+(4)
+
+Calm
+Pious
+Abnormal
+Studious
+
+Scanty
+
+(3)
+(2)
+(3)
+(4)
+
+Abundant
+Limited
+Ignorant
+Spiritualistic
+
+Desecrate
+
+(1)
+(2)
+(3)
+(4)
+
+Pollute
+Purity
+Magnify
+Frequent
+
+Mandatory
+
+(3)
+(2)
+(8)
+(4)
+
+Optional
+Obligatory
+Permanent
+
+Extraordinary
+
+52.
+
+(28-A)
+
+Directions :
+designed to test your ability to use the right
+prefix. Add a prefix so that the word conveys the
+meaning given in the brackets. Choose the most
+
+೫ Download Testbook App
+
+Questions no. 52 to 58 are
+
+appropriate answer from the alternatives given
+below to complete the word by adding a prefix
+and shade/blacken the corresponding answer
+in your answer sheet.
+
+Example :
+
+Frogs and crocodiles are bians.
+(Live both on land and water)
+
+(1) ambi
+
+(2) ambhi
+
+(3) amphi
+
+(4) cata
+
+Explanation :
+
+The correct answer is “amphi” here which
+is Option (3). You have to shade/blacken
+
+Option (3) in your answer sheet for this
+example.
+
+All the employees of the company
+expressed their agreement
+over their rate of increment.
+
+(All the employees were not agreeing to
+
+their increment)
+
+QQ) ir
+(2) mis
+(3) un
+(4) dis
+=== PAGE p-30
+5 testbook.com
+
+53.
+
+368
+
+Dr. Salim Ali is a/an
+ornithologist in India.
+(People of India never forget Dr. Salim Ali
+as an ornithologist of India)
+
+forgettable
+
+(1) wun
+
+(2) in
+
+3) 1
+(4) dis
+
+P. Lankesh wrote that the nature of
+human beings moves from visible wealth
+towards visible wealth.
+(According to P. Lankesh the nature of
+human beings moves towards wealth that
+is not visible eventually)
+
+(1) in
+
+(2) un
+
+im
+
+(3)
+
+(4) bi
+
+All the people of the village believed that
+
+Appanna is a sane person whereas the
+
+king recognized him as a/an
+sane person.
+
+(The king recognized that Appanna was
+
+not a sane person)
+
+(1) de
+(2)
+(3)
+
+(4)
+
+ex
+in
+
+en
+
+(29-A)
+
+56.
+
+57.
+
+)» Download Testbook App
+
+One should not eat chicken that is
+cooked.
+
+(It means one shouldn’t eat chicken which
+
+is not properly cooked)
+
+(1). under
+
+(2)
+
+over
+
+(3)
+
+in
+
+(4) im
+
+In India, only ten percentage of the
+population is literate.
+
+(Only ten percentage of the population of
+India is unable to read and write)
+
+(1) de
+
+(2) non
+
+(3) il
+
+(4) post
+
+____legal to
+keep a gun in your house.
+
+(It means to keep a gun in your house is
+not legal) ;
+
+In many countries, it is
+
+in
+
+(1)
+(2) imp
+(3) il
+
+mis
+
+(4)
+=== PAGE p-31
+5 testbook.com
+
+Identify
+incorrect part of the following sentences in
+Questions no. 59 to 64 and darken the
+corresponding number in your answer sheet.
+
+Directions the grammatically
+
+Example :
+Neitherhe norhis team
+(1) (2) (3)
+were present that day.
+(4)
+Explanation :
+
+The correct answer in this case is Option
+(4). It should be “was present that day”.
+So you must shade/blacken Option (4) for
+this question in your answer sheet.
+
+59. Will you pleaserepeat again
+
+(1) (2) (8)
+
+what you said ?
+(4)
+
+60. One of the drawbacks
+(1)
+
+of modern education are that
+
+2
+it does not a original thinking.
+
+(3) (4)
+
+61. Theboy whometyou yesterday
+
+(1) (2) (3)
+is my cousin brother.
+
+(4)
+
+368
+
+)» Download Testbook App
+
+62. Where didyou loose your watch?
+
+(1) (2) (3) (4)
+
+The number of the absentees
+(1) (2)
+
+in the annual examination
+
+(3)
+are increasing.
+
+(4)
+
+Take twospoonsful of this medicine
+(1) (2) (3)
+
+every three hours.
+(4)
+
+Directions : Questions no. 65 to 70 deal with
+your ability to use appropriate prepositions. Fill
+in the blanks with the appropriate preposition
+and shade/blacken the correct answer from the
+options given below in your answer sheet.
+
+Example :
+
+They took possession
+
+their own goal line.
+
+(1) of
+
+(2) to
+
+(3) for
+
+(4) with
+
+Explanation :
+
+the ball on
+
+The correct answer is “of” here which is
+Option (1). You have to shade/blacken
+Option (1) in your answer sheet for this
+example.
+
+(30-A)
+=== PAGE p-32
+5 testbook.com
+
+67.
+
+69.
+
+368
+
+This dress was made old clothes. | 70.
+(1) of
+(2) from
+(3) out of
+(4) by
+I met him the church in
+Bangalore.
+1) in
+(2) at
+(3) among
+(4) within
+The train blew its whistle as it went
+the tunnel.
+(1) inside
+(2) upon
+(3) round
+(4) through
+What would you like todo 811೧
+in the river ?
+(1). beside ma
+(2) with
+(3) besides
+(4) without
+The sky is us.
+72.
+(1) over
+(2) upon
+(3) . on
+(4) above
+(31-A)
+
+೫ Download Testbook App
+
+We have no evidence to go
+
+(1) through
+(2) on
+
+(3) upon
+(4) none
+
+Directions : In Questions no. 71 to 78, a
+sentence is given with a blank. You have to
+select the correct form of the phrasal verb for
+the blank given in the sentence and mark the
+correct answer in your answer sheet.
+
+Example :
+
+He the orders given by his boss.
+(1) carried out (
+
+(2) carried away
+
+(3) carried on
+
+(4) carried off
+
+Explanation :
+
+Here the Option (1) “carried out” is
+correct. You have to mark Option (1) as
+the answer in your answer sheet for this
+example.
+
+He as an innocent man; looks
+are deceptive.
+
+(1) comes off
+
+(2) comes on
+
+(3) comes by
+
+(4) comes out
+
+She after a month’s absence.
+(1) turned in
+
+(2) turned up
+
+(3) turned for
+
+(4) turned aside
+=== PAGE p-33
+5 testbook.com
+
+73.
+
+74.
+
+75.
+
+76.
+
+77,
+
+78.
+
+368
+
+The footballer’s haircut with the
+young generation within no time.
+
+(1) catching on
+(2) caught on
+(3) caught up
+(4) catches in
+
+There was a in the traffic which
+inconvenienced the public.
+(1) hold up
+
+(2) hold out
+(3) hold over
+(4) hold around
+
+After getting hit by the mob, the thief
+and had to be shifted to the
+
+hospital.
+
+(1) passed up
+
+(2) _ passed after
+
+(3) passed out
+
+(4) passed in
+
+Celebrities have a tendency to in
+the presence of the media.
+
+(1) show of
+
+(2) show off
+
+(3) show out
+
+(4) 800% up
+
+I got a trendy jacket at a price.
+(1) throw out
+
+(2) through over
+
+(3) throw away
+
+(4) throw at
+
+It was by sheer coincidence that Karan
+
+_______ his English Professor at the
+shopping mall.
+
+(1) ran into
+(2) ran across
+(3) ran over
+(4) ran by
+
+)» Download Testbook App
+
+Directions : In Questions no. 79 to 85, a
+proverb is given in each question with a blank.
+You have to complete the proverb by selecting
+the correct answer from the options given below
+each question and fill in the blanks with the
+appropriate word so that the proverb conveys
+the meaning given in the brackets.
+
+Example :
+
+To leave in the
+
+(Abandon or desert someone in difficult
+straits)
+
+(1) lurch
+
+(2) search
+
+(3) earth
+
+(4) girth
+
+Explanation :
+
+The correct answer is Option (1) “lurch”
+according to the meaning given in the
+brackets. So you have to shade/blacken
+Option (1) in your answer sheet for this
+
+example.
+
+79. Don’t count 700೫ 60076 they
+hatch.
+(Don’t expect a positive result before you
+actually see it)
+
+(1) sparrows
+(2) roosters
+(8) chickens
+(4) ducks
+
+(32-A)
+=== PAGE p-34
+5 testbook.com
+
+80... You can lead a horse to
+you can’t make him drink it.
+
+, but
+
+(To give someone an opportunity but not
+
+force him to take it)
+(1) ocean
+
+(2) stream
+
+(3) river
+
+(4) water
+
+81. Skeleton in the
+
+೫ Download Testbook App
+
+84. Cowards die many times before their
+
+(To fear constantly about the challenges
+in life)
+
+(1) deaths
+
+(2) games
+
+(3) paths
+
+(4) riddles
+
+85. Fall seven times,
+(To be strong and try despite continuous
+
+eight.
+
+(An embarrassing fact which someone
+wishes to keep secret)
+
+(1) cupboard
+
+failures)
+
+(1) stand for
+(2) stand up
+(3) stand on
+(4) stand in
+
+(2) wardrobe
+(8) shelf
+(4) closet
+
+82. Strike while the
+
+is hot.
+
+(Make use of an opportunity immediately)
+
+(1) - gold
+(2) iron
+(3) silver
+(4) 861
+
+83. Fools rush in where angels fear to ಸ
+
+(A foolish person gets into situations
+
+without much thought)
+ಯ. fly
+
+(2) tread
+
+(3) sleep
+
+(4) ransack
+
+368
+
+Directions : Questions 86 to 90 consist of an
+incomplete sentence, followed by four words or
+phrases out of which one completes the sentence
+in the best and most appropriate way. You have
+to choose the correct option and shade/blacken
+the correct circle in your answer sheet.
+
+Example :
+
+His family was economically ruined on
+
+account of his wife being fashionable and
+
+(1) extravagant
+(2) thrifty
+
+(3) frugal
+
+(ಕ) remiss
+Explanation :
+
+In the incomplete sentence given above,
+the word “extravagant” completes the
+sentence in the best and most appropriate
+way. So you have to choose Option (1) and
+mark it in your answer sheet.
+
+(33-A)
+=== PAGE p-35
+5 testbook.com
+
+87.
+
+89.
+
+368
+
+she had fever, she attended
+the conference.
+
+(1)
+(2)
+(3)
+(4)
+
+However
+Although
+In spite of
+Despite
+
+Many students doing their
+homework until it is almost too late.
+
+(3)
+(2)
+(3)
+(4)
+
+pay off
+write off
+put off
+lay off
+
+you study, you won't pass the
+exam.
+
+(1) When
+(2) If
+
+(3) While
+(4) Unless
+
+The plane
+
+high over the town.
+(1)
+(2)
+(3)
+(4)
+
+and was soon flying
+
+put off
+run off
+took off
+
+went off
+
+Compare your answers your
+partner.
+
+(1) with
+
+(2)
+(3)
+
+(4)
+
+೫ Download Testbook App
+
+Directions : Read the following passage and
+answer the questions that follow (Questions
+no. 91 to 95). Your answers to these questions
+should be based on the passage only.
+
+Passage 1
+
+A Sanyasi, in the strictest sense of the
+term, is always a free soul. Like a river, he is
+always on the move. Sometimes he spends
+the night at a burning ghat, sometimes he
+sleeps in the palace of the king, sometimes he
+rests at a railway station but he is always
+happy. Such a Sanyasi was Swami
+Vivekananda whom people found living at a
+railway station in Rajasthan. People kept
+coming to him all day long. They had many
+questions, mostly religious, and Swamiji was
+tireless in answering them. Three days and
+three nights passed in this manner. Swamiji
+
+` was so engrossed in talking about spiritual
+
+matters that he did not even stop to eat. The
+people who flocked to him also did not think
+of asking him if he had any food to eat !
+
+On the third night of his stay there,
+when the visitors had all left, a poor man
+came forward and said to him lovingly,
+‘Swamiji, I have noticed that for three days
+you have been talking and talking. You have
+not taken even a drop of water ! This has
+
+pained me very much.’
+
+(34-A)
+=== PAGE p-36
+5 testbook.com ೫ Download Testbook App
+
+Daridra Narayana or Daridranarayana In the meantime, some men found that
+
+or Daridra Narayan is i iated
+ತೇ ae Swamiji was eating food offered by a
+
+by the Swamiji himself, espousing that
+ರಗಳ: ಕೂ ಸ ಅಹ: ಕೂ ಇತಯಯ in shoemaker and were annoyed. They came to
+importance and piety to service to God. | Swamiji and told him that it was improper
+Swamiji always saw God in poor people as | for him to accept food from a man of low
+Daridra Narayan, he felt that God had
+appeared before him in the form of this poor
+man. He looked at him and said, ‘Will you
+please give me something to eat ?' The man
+was a cobbler by profession, so he said with | not even care to inquire if I had taken any
+
+some hesitation, ‘Swamiji, my heart yearns to | food and rest. You claim you are gentlemen
+give you some bread, but how can I ? I have and boast of your high ‘caste; what is more
+
+touched it. If you permit, I will bring you
+shameful, you condemn this man for being of
+
+caste. Swamiji patiently heard them and then
+said, ‘You people made me talk without
+respite for the past three days, but you did
+
+some coarse flour and dal and you can :
+prepare them as you please !' a low caste. Can you overlook the humanity
+he has just shown and despise him without
+Swamiji smiled and said, ‘No, my child; ಸೋ ಟ್‌
+give me the bread you have baked. I shall be
+happy to eat it.’ The poor man was frightened
+at first. He feared the few people might Swamiji knew that Varna System was
+punish him if they came to know that he, a | contaminated in India by invaders while
+low caste person, had prepared food for a | infecting it with the inhumane Caste System.
+Sanyasi. But the eagerness to serve a Sage
+overpowered his fear. He hurriedly went back
+home and soon returned with bread freshly 91. Why did Swami Vivekananda not feel
+baked for Swamiji. The kindness and ಜಾ, 2
+unselfish love of this penurious man brought
+tears to Swamiji’s eyes. How many persons (1) He did not have appetite.
+like this live in the huts of our country ; ;
+’ (2) He was talking nonstop.
+unnoticed, he thought. They are materially
+
+poor and of so-called humble origin, yet they (3) He was engrossed in spiritual talk.
+
+are so noble and large-hearted. : :
+(4) He was feeling tired.
+
+368 (35-A)
+=== PAGE p-37
+5 testbook.com
+
+92. What was the profession of the poor man
+mentioned in the passage ?
+
+(1) Cobbler
+
+(2) Carpenter
+
+(3) Woodcutter
+
+(4) Blacksmith
+
+93. Why did the shoemaker fear that the
+
+people might punish him for preparing
+food for a Sanyasi in the passage ?
+
+(1) As he was an illiterate person.
+
+(2)
+
+He was a poor man.
+
+(3) He was not good looking.
+
+(4) He was a low caste person.
+
+94. Why did tears come into the eyes of
+
+Swamiji in the passage ?
+
+(1) People were annoyed when they
+saw Swamiji eating food from a
+
+shoemaker.
+
+(2) He had not eaten for the past three
+
+days.
+
+(3) He could not bear the sight of the
+
+man wearing rags.
+
+(4) Looking at the
+
+unselfish love of the extremely poor
+
+kindness and
+
+man.
+
+368
+
+)» Download Testbook App
+
+95. Who is referred to as the ‘free soul’ by the
+
+author in this passage ?
+
+(1) The poor man
+
+(2) Theso called gentlemen
+(3) Swamiji
+(4) A Sanyasi
+
+Directions : Read the following passage and
+answer the questions that follow (Questions
+no. 96 to 98). Your answers to these questions
+should be based on the passage only.
+
+Passage 2
+
+The flaw in the thinking of so many
+people is that money will solve all problems.
+But more money will often not solve the
+problem. In fact, it may actually accelerate the
+problem. Money often makes obvious our
+tragic human flaws. Money often puts a
+spotlight on what we do not know. That is
+why, all too often, a person who comes into a
+sudden windfall of cash—let’s say an
+inheritance, a pay lottery
+winnings — soon returns to the same financial
+
+raise ~- or
+mess, if not worse than the mess they were in
+before they received the money. Money only
+accentuates the cash flow pattern running in
+your head. If your pattern is to spend
+everything you get, most likely an increase in
+cash will just result in an increase in
+spending, thus, the saying, “A fool and his
+
+money is one big party.”
+
+(36-A)
+=== PAGE p-38
+5 testbook.com
+
+97.
+
+98.
+
+368
+
+What wrong conception about money
+
+affects many human minds according to
+
+the passage ?
+
+(1)
+(2)
+
+(3)
+(4)
+
+Money solves most human problems
+
+Money solves none of the human
+
+problems
+To be stinking rich is bad
+
+Money is a solution to every human
+problem
+
+“A fool and his money is one big party”
+
+refers to
+
+(1)
+
+(2)
+(3)
+
+(4)
+
+One who spends quite a bit of his
+money
+
+A stingy person
+
+A person who spends whatever he
+gets
+
+A person who is cautious while
+spending money
+
+What is too often the consequence of a
+sudden windfall of cash as per the
+
+author’s view ?
+
+(1)
+(2)
+(3)
+(4)
+
+Bankruptcy to a certain extent
+Could be soon cheated by someone
+To be the focus of all eyes
+
+Comes back to the same financial
+mess he began with or sometimes
+
+even worse than before
+
+೫ Download Testbook App
+
+Directions : Read the following passage and
+answer the questions that follow (Questions
+no. 99 to 100). Your answers to these questions
+should be based on the passage only.
+
+Passage 3
+
+The best way to ensure peace is to make
+life comfortable for the world’s majority. To a
+large extent, this has been achieved. Before
+the world wars, comfort was a privilege for a
+few affluent people in high society. Now, we
+have reached a minimum critical mass for the
+comfort level, such that it does not pay to fight
+any more. In the present consumer-oriented
+culture, people want jobs, money, exposure,
+entertainment, products and services. They
+are least concerned about conflict and
+confrontation. They are part of the new ‘ME’
+generation that is concerned only about
+personal freedom and personal prosperity and
+is least bothered about wars and victories. The
+new awakening offers a great hope for a free,
+fair and flexible world full of enjoyable
+opportunities to travel, entertain and explore.
+
+99. What phrase does the author use to
+
+describe the present day culture ?
+(1) Conflict-oriented
+
+(2) Consumer-oriented
+
+(3)
+(4)
+
+People-oriented
+Freedom-oriented
+
+100. The ‘ME’ generation in the passage
+addresses
+
+(1)
+(2)
+(3)
+(4)
+
+The victorious
+
+The selfless
+
+The women of today
+The selfish
+
+(37-A)
+=== PAGE p-39
+ಹಡಪ: ಹ
+ಗತಾ ಸಾಲ 5
+
+5 | sine ಇ
+
+ಹೂ.
+ಓಟದ
+
+pias
+ಬ
+=== PAGE p-40
+ಸಗ & deeds Dibra Ww 0ಬಿ (ಚತ
+222 i ee ero BES ಸುತ 0
+i"
+
+5 ಬತ್ತಿ. ಹೆ ಪ
+2. ನಂಟು ಇಟಟ ste Yo on) acs
+vt eae anes ಇ, FP *
+ಛೆ
+
+te ಎ Ship aot tae”
+
+367/368
+
+Poo j
+oh FAY et
+
+reste
+
+ತೆ 300
+
+vis ಇಹ ಜಂ peat sion
+
+2 ತ
+jens teh ಲತ ಡಾ
+ope ಎಪಿಪಿ ಓಂ (ಚ
+
+2 ಇಗೊ a baler ae
+
+ಈ ತ ಕಾಂ
+te fect) ಇಜು ್ಬಉಊ hes
+ol eframags Sera 73
+
+a
+
+nea”
+Se
+
+(39-A)
+
+=== PAGE p-41
+5 testbook.com ೫ Download Testbook App
+
+This Question Booklet contains two subject Question Papers namely General Kannada (Subject
+Code : 367) and General English (Subject Code : 368). The candidate can select and answer
+either General English or General Kannada. The candidate must clearly encode the circle in front
+of the Subject which he/she is answering in the OMR Answer Sheet in the designated place. The
+OMR sheets in which subject is not encoded will not be evaluated.
+
+DO NOT OPEN THIS QUESTION BOOKLET UNTIL YOU ARE ASKED TO DO SO
+
+20 1 9 Question Paper Version Code
+QUESTION BOOKLET
+
+GENERAL ENGLISH (PAPER 11)
+
+SUBJECT CODE : 368
+Time Allowed : 1 ತ Hours Maximum Marks : 100
+
+INSTRUCTIONS
+
+1. Immediately after the commencement of the Examination, you should check that this Question
+Booklet does NOT have any unprinted or torn or missing pages or questions etc. If so, get it replaced
+by a complete ‘Question Booklet’ of the same Question Paper Version Code as printed in your OMR
+Answer Sheet.
+
+2. Candidate has to ensure that Question Paper Version Code of the Question Booklet given
+is same as the Question Paper Version Code printed on OMR Answer Sheet. Discrepancy,
+if any should be reported to the Invigilator and a new Question Booklet should be taken
+whose Question Paper Version Code tallies with the Question Paper Version Code printed
+on the OMR Answer Sheet.
+
+3. You have to enter your Register Number in the Register Number
+Question Booklet in the box provided alongside.
+
+DO NOT write anything else on the Question Booklet.
+
+4. This Question Booklet contains 100 questions. Each question contains four responses (answers).
+Select the response which you want to mark on the Answer Sheet. In case you feel that there is more
+than one correct response, mark the response which you consider the most appropriate. In any case,
+choose ONLY ONE RESPONSE for each question.
+
+5. All the responses should be marked ONLY on the separate OMR Answer Sheet provided and ONLY
+in Black or Blue Ball Point Pen. See detailed instructions in the OMR Answer Sheet.
+
+6. All questions carry equal marks. Attempt all questions. Your total marks will depend only on the
+number of correct responses marked by you in the Answer Sheet.
+
+7. Sheets for rough work are appended in the Question Booklet at the end. You should not make any
+marking on any other part of the Question Booklet.
+
+8. Immediately after the final bell indicating the conclusion of the examination, stop making any further
+markings in the OMR Answer Sheet. Be seated till the OMR Answer Sheets are collected and
+accounted for by the Invigilator.
+
+Possession of Mobile Phones, Calculators and other Electronic/Communication gadgets
+of any kind is prohibited inside the Examination venue.
+
+ಗಮನಿಸಿ: ಸೂಚನೆಗಳ ಕನ್ನಡ ಆವೃತ್ತಿಯು ಈ ಪಶ್ನೆ ಪುಸ್ತಿಕೆಯ ಮುಂಭಾಗದಲ್ಲಿ ಮುದ್ರಿಸಲ್ಪಟ್ಟಿದೆ.
+
+368 (40-A)
+

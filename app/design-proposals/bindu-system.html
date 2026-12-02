@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bindu: the Geluvu design system</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Kannada&family=Anek+Kannada:wdth,wght@75..125,300..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --stone-0:#111814; --stone-1:#151D19; --stone-2:#1C2622; --stone-3:#26332D; --stone-4:#34433C;
+  --soap:#9DAEA4; --mist:#E6ECE8; --gold:#D8AC47; --gold-hi:#F4D98C; --gold-lo:#8C6B23; --kumkum:#C9452F;
+  --serif:'Tiro Kannada', Georgia, serif; --sans:'Anek Kannada', system-ui, sans-serif;
+  --b:8px; --ease-glide:cubic-bezier(.16,1,.3,1); --ease-press:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--stone-1);color:var(--mist);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:4px;border-radius:10px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+@media (max-width:640px){.wrap{padding:0 20px}}
+header{padding:96px 0 64px;border-bottom:1px solid var(--stone-3)}
+header h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,9vw,128px);line-height:.9}
+header h1 span{color:var(--gold)}
+header p{color:var(--soap);max-width:60ch;margin-top:24px;font-size:19px}
+section{padding:80px 0;border-bottom:1px solid var(--stone-3)}
+.head{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:start}
+.head h2{font-family:var(--serif);font-weight:400;font-size:40px;line-height:1.05}
+.head p{color:var(--soap);max-width:56ch}
+@media (max-width:860px){.head{grid-template-columns:1fr;gap:16px}}
+.body{margin-top:48px}
+code{font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--soap)}
+
+/* bindu primitive */
+.bindu{--s:22px;width:var(--s);height:var(--s);border-radius:50%;flex:none;display:inline-grid;place-items:center;box-shadow:inset 0 0 0 1.5px var(--stone-4),inset 0 2px 3px rgba(0,0,0,.45);transition:transform .42s var(--ease-press),box-shadow .3s,background .3s}
+.bindu.fill{background:radial-gradient(circle at 35% 30%,var(--gold-hi),var(--gold) 45%,var(--gold-lo));box-shadow:0 0 0 1px rgba(244,217,140,.4),0 2px 8px -2px rgba(216,172,71,.6)}
+.bindu.loss{box-shadow:inset 0 0 0 1.5px var(--kumkum)}
+.bindu.skip{box-shadow:none;border:1.5px dashed var(--soap)}
+.bindu.focus{box-shadow:inset 0 0 0 1.5px var(--stone-4),0 0 0 3px var(--stone-1),0 0 0 5px var(--gold-hi)}
+
+/* principles */
+.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--stone-3);border-radius:28px;overflow:hidden}
+.principles div{background:var(--stone-2);padding:32px}
+.principles .bindu{--s:36px;margin-bottom:20px}
+.principles h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1;margin-bottom:10px}
+.principles p{color:var(--soap);font-size:16px}
+@media (max-width:860px){.principles{grid-template-columns:1fr}}
+
+/* colour */
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:28px 20px}
+.sw{display:grid;gap:10px}
+.sw .dot{width:88px;height:88px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.sw b{font-weight:600;font-size:16px}
+.sw span{font-size:14px;color:var(--soap);line-height:1.4}
+.ratio{margin-top:40px;display:flex;height:22px;border-radius:11px;overflow:hidden}
+.ratio i{display:block}
+.ratio-note{margin-top:12px;color:var(--soap);font-size:15px}
+
+/* type */
+.type{display:grid;gap:0}
+.ts{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--stone-3)}
+.ts:last-child{border-bottom:0}
+.ts .meta{font-size:14px;color:var(--soap);line-height:1.4}
+.ts .meta b{display:block;color:var(--mist);font-weight:600;font-size:15px}
+@media (max-width:760px){.ts{grid-template-columns:1fr;gap:6px}}
+
+/* states */
+.states{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.st{background:var(--stone-2);border-radius:24px;padding:28px;display:grid;gap:14px;justify-items:start}
+.st .bindu{--s:52px}
+.st h4{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1}
+.st p{font-size:14.5px;color:var(--soap)}
+.st code{display:block}
+@media (max-width:980px){.states{grid-template-columns:repeat(2,1fr)}}
+.playground{margin-top:28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--stone-2);border-radius:24px;padding:24px 28px}
+.playground .bindu{--s:64px;cursor:pointer}
+.playground .bindu:active{transform:scale(.9)}
+.playground p{color:var(--soap);font-size:15px;max-width:50ch}
+
+/* data in bindus */
+.encode{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.enc{background:var(--stone-2);border-radius:24px;padding:28px}
+.enc h4{font-weight:600;font-size:17px;margin-bottom:6px}
+.enc p{font-size:14.5px;color:var(--soap);margin-bottom:20px}
+.row35{display:grid;grid-template-columns:repeat(35,1fr);gap:3px}
+.row35 i{aspect-ratio:1;border-radius:50%;box-shadow:inset 0 0 0 1px var(--stone-4)}
+.row35 i.r{box-shadow:inset 0 0 0 1.5px var(--gold-lo)}
+.row35 i.g{background:radial-gradient(circle at 35% 30%,var(--gold-hi),var(--gold) 50%,var(--gold-lo));box-shadow:none}
+.ringbar{display:flex;align-items:center;gap:14px}
+.ringbar svg{width:84px;height:84px}
+.ringbar b{font-family:var(--serif);font-weight:400;font-size:40px;line-height:1}
+@media (max-width:860px){.encode{grid-template-columns:1fr}}
+
+/* motion */
+.motion{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mv{background:var(--stone-2);border-radius:24px;padding:28px;display:grid;gap:14px}
+.mv svg{width:100%;height:120px;overflow:visible}
+.mv h4{font-weight:600;font-size:17px}
+.mv p{font-size:14.5px;color:var(--soap)}
+.lane{position:relative;height:28px;border-radius:14px;background:var(--stone-3)}
+.lane .bindu{--s:28px;position:absolute;left:0;top:0}
+@media (max-width:980px){.motion{grid-template-columns:1fr}}
+.play{margin-top:24px;display:inline-flex;align-items:center;gap:12px;border:0;cursor:pointer;font:600 16px var(--sans);padding:7px 20px 7px 7px;border-radius:999px;background:var(--gold);color:var(--stone-1);transition:transform .42s var(--ease-press)}
+.play .bindu{--s:30px;background:var(--stone-1);box-shadow:none}
+.play:hover{transform:translateY(-2px)}
+.play:active{transform:scale(.97)}
+
+/* components */
+.comps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.comp{background:var(--stone-2);border-radius:24px;padding:28px;display:grid;gap:18px;align-content:start}
+.comp h4{font-weight:600;font-size:17px}
+.comp .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:12px;border:0;cursor:pointer;font:600 16px var(--sans);padding:7px 20px 7px 7px;border-radius:999px;background:var(--gold);color:var(--stone-1);transition:transform .42s var(--ease-press),background .18s}
+.btn .bindu{--s:30px;background:var(--stone-1);box-shadow:none}
+.btn:hover{transform:translateY(-2px);background:var(--gold-hi)}
+.btn.quiet{background:transparent;color:var(--mist);box-shadow:inset 0 0 0 1.5px var(--stone-4)}
+.btn.quiet .bindu{background:var(--stone-3)}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;border:0;background:var(--stone-1);box-shadow:inset 0 0 0 1px var(--stone-4);color:var(--mist);font:500 16px var(--sans);cursor:pointer}
+.chip.on{background:var(--gold);color:var(--stone-1)}
+.chip.on .bindu{background:var(--stone-1);box-shadow:none}
+.slab{border-radius:28px;padding:24px;background:linear-gradient(160deg,var(--stone-3),var(--stone-2) 60%);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 30px 60px -30px rgba(0,0,0,.8);position:relative}
+.slab::before{content:'';position:absolute;inset:10px;border-radius:20px;box-shadow:inset 0 0 0 1px rgba(216,172,71,.2)}
+.slab b{font-family:var(--serif);font-weight:400;font-size:28px;display:block}
+.slab span{color:var(--soap);font-size:14.5px}
+@media (max-width:860px){.comps{grid-template-columns:1fr}}
+
+/* spacing */
+.space{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap}
+.space div{display:grid;justify-items:center;gap:10px;font-size:13px;color:var(--soap)}
+.space i{display:block;border-radius:50%;background:var(--stone-4)}
+
+/* voice */
+.voice{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.do,.dont{border-radius:24px;padding:28px;background:var(--stone-2)}
+.do h4,.dont h4{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:14px}
+.do ul,.dont ul{list-style:none;display:grid;gap:12px}
+.do li,.dont li{font-size:16px;padding-left:18px;position:relative}
+.do li::before,.dont li::before{content:'';position:absolute;left:0;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.dont li::before{background:none;box-shadow:inset 0 0 0 1.5px var(--kumkum)}
+@media (max-width:860px){.voice{grid-template-columns:1fr}}
+footer{padding:48px 0 72px;color:var(--soap);font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.001ms!important;animation-duration:.001ms!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Bindu<span>.</span></h1>
+  <p>The design system for Geluvu. It is built from two things the exam already has: the answer bubble that every candidate shades, and the carved stone of Karnataka's temples. Every screen in the app is made from the pieces on this page.</p>
+</div></header>
+
+<section><div class="wrap">
+  <div class="head"><h2>Principles</h2><p>Three rules decide every design choice. When two options look equally good, pick the one that follows these more closely.</p></div>
+  <div class="body principles">
+    <div><span class="bindu fill"></span><h3>The bubble is the unit</h3><p>Marks, days, topics and progress are all counted in bubbles. One dot always means one mark, one question or one day, never decoration.</p></div>
+    <div><span class="bindu"></span><h3>Gold is earned</h3><p>Gold only appears where something has been achieved: a right answer, a finished day, a reached target. Everything else stays in stone.</p></div>
+    <div><span class="bindu skip"></span><h3>Calm, then precise</h3><p>Motion settles slowly and never bounces twice. The screen stays quiet so the student's attention stays on the question.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>Colour</h2><p>Stone for surfaces, soapstone and mist for words, gold for achievement, kumkum only for marks lost. Each colour is shown as a bubble, its role and its hex value.</p></div>
+  <div class="body">
+    <div class="swatches">
+      <div class="sw"><span class="dot" style="background:#151D19"></span><b>Stone 1</b><span>Page background<br>#151D19</span></div>
+      <div class="sw"><span class="dot" style="background:#1C2622"></span><b>Stone 2</b><span>Slabs and panels<br>#1C2622</span></div>
+      <div class="sw"><span class="dot" style="background:#26332D"></span><b>Stone 3</b><span>Raised slabs, dividers<br>#26332D</span></div>
+      <div class="sw"><span class="dot" style="background:#34433C"></span><b>Stone 4</b><span>Empty bubble rims<br>#34433C</span></div>
+      <div class="sw"><span class="dot" style="background:#9DAEA4"></span><b>Soapstone</b><span>Secondary text<br>#9DAEA4</span></div>
+      <div class="sw"><span class="dot" style="background:#E6ECE8"></span><b>Mist</b><span>Primary text<br>#E6ECE8</span></div>
+      <div class="sw"><span class="dot" style="background:radial-gradient(circle at 35% 30%,#F4D98C,#D8AC47 45%,#8C6B23)"></span><b>Gold leaf</b><span>Achievement only<br>#D8AC47</span></div>
+      <div class="sw"><span class="dot" style="background:#C9452F"></span><b>Kumkum</b><span>Marks lost only<br>#C9452F</span></div>
+    </div>
+    <div class="ratio" aria-label="Colour proportion on a typical screen"><i style="flex:70;background:#151D19;box-shadow:inset 0 0 0 1px #26332D"></i><i style="flex:16;background:#1C2622"></i><i style="flex:8;background:#9DAEA4"></i><i style="flex:5;background:#D8AC47"></i><i style="flex:1;background:#C9452F"></i></div>
+    <p class="ratio-note">On a typical screen: about 86% stone, 8% text, 5% gold, 1% kumkum. If gold covers more than that, it has stopped meaning anything.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>Type</h2><p>Tiro Kannada for headlines and numbers, because it was drawn for Kannada and sets Latin with the same voice. Anek Kannada for everything you read and tap, with a width axis that tightens on small screens.</p></div>
+  <div class="body type">
+    <div class="ts"><div class="meta"><b>Display</b>Tiro Kannada, 48 to 112 px</div><div style="font-family:var(--serif);font-size:clamp(48px,7vw,96px);line-height:.95">Fill 160. ಗೆಲುವು</div></div>
+    <div class="ts"><div class="meta"><b>Heading</b>Tiro Kannada, 34 to 64 px</div><div style="font-family:var(--serif);font-size:clamp(32px,4.4vw,56px);line-height:1.04">Where in the mouth is ವ made?</div></div>
+    <div class="ts"><div class="meta"><b>Number</b>Tiro Kannada, any size</div><div style="font-family:var(--serif);font-size:56px;line-height:1;color:var(--gold)">−0.25 &nbsp;74/100 &nbsp;39</div></div>
+    <div class="ts"><div class="meta"><b>Body</b>Anek Kannada, 18 px, 1.6 line height</div><div style="max-width:60ch">Each row is 35 bubbles. Ringed bubbles span the lowest and highest count in past papers. ಪ್ರತಿ ಸಾಲಿನಲ್ಲಿ 35 ಬಿಂದುಗಳಿವೆ.</div></div>
+    <div class="ts"><div class="meta"><b>Small</b>Anek Kannada, 15 px</div><div style="font-size:15px;color:var(--soap)">Asked in 2018 and 2023</div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>The bindu</h2><p>The one component everything else is built from. Its five states match the KEA answer sheet exactly, so a student who learns the app has also learned the marking.</p></div>
+  <div class="body">
+    <div class="states">
+      <div class="st"><span class="bindu fill"></span><h4>Filled</h4><p>Right answer, finished day, mark earned. +1</p><code>.bindu.fill</code></div>
+      <div class="st"><span class="bindu loss"></span><h4>Lost</h4><p>Wrong answer. Minus 0.25.</p><code>.bindu.loss</code></div>
+      <div class="st"><span class="bindu"></span><h4>Empty</h4><p>Not yet answered. On a submitted sheet, minus 0.25.</p><code>.bindu</code></div>
+      <div class="st"><span class="bindu skip"></span><h4>Skipped</h4><p>The 5th bubble. Zero, no penalty.</p><code>.bindu.skip</code></div>
+      <div class="st"><span class="bindu focus"></span><h4>Focused</h4><p>Keyboard focus. A gold ring outside, never inside.</p><code>.bindu:focus-visible</code></div>
+    </div>
+    <div class="playground"><span class="bindu" id="pg" role="button" tabindex="0" aria-label="Tap to cycle through bubble states"></span><p id="pgt">Tap the bubble to cycle through its states: empty, filled, lost, skipped.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>Data in bubbles</h2><p>Charts in Geluvu are drawn with the same bubble, so a forecast, a score and a countdown all read the same way.</p></div>
+  <div class="body encode">
+    <div class="enc"><h4>Range and best guess</h4><p>Science: 10 to 32 questions in past papers, best guess 20.</p><div class="row35"></div></div>
+    <div class="enc"><h4>Progress toward a target</h4><p>The ring fills in gold. The number is the mark, never a percentage.</p><div class="ringbar"><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="34" fill="none" stroke="#26332D" stroke-width="9"/><circle cx="42" cy="42" r="34" fill="none" stroke="#D8AC47" stroke-width="9" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="56" transform="rotate(-90 42 42)"/></svg><div><b>118</b><span style="color:var(--soap);font-size:14.5px;display:block">of 160 in your last mock</span></div></div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>Motion</h2><p>Two curves do almost everything. Glide for anything that moves through space. Press for anything a finger touches, with a single soft overshoot. Durations are 180, 420 and 900 ms.</p></div>
+  <div class="body">
+    <div class="motion">
+      <div class="mv"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100 C16 0 30 0 100 0" fill="none" stroke="#D8AC47" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><h4>Glide, 900 ms</h4><p>Page reveals, the scroll-filled star, cards flipping. Fast start, long settle.</p><code>cubic-bezier(.16, 1, .3, 1)</code><div class="lane"><span class="bindu fill" data-ease="glide"></span></div></div>
+      <div class="mv"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100 C34 -56 64 0 100 0" fill="none" stroke="#D8AC47" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><h4>Press, 420 ms</h4><p>Bubbles being shaded, buttons, chips. One small overshoot, like a pen tip landing.</p><code>cubic-bezier(.34, 1.56, .64, 1)</code><div class="lane"><span class="bindu fill" data-ease="press"></span></div></div>
+      <div class="mv"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0 100 L100 0" fill="none" stroke="#9DAEA4" stroke-width="2" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/></svg><h4>Follow, every frame</h4><p>Anything tied to the pointer or scroll moves 8% of the remaining distance each frame, so it never jumps.</p><code>value += (target − value) × 0.08</code><div class="lane"><span class="bindu fill" data-ease="follow"></span></div></div>
+    </div>
+    <button class="play" id="play"><span class="bindu"></span>Play all three</button>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>Components</h2><p>Every control carries a bubble, so a button looks like something you shade, and a chip looks like an answer option.</p></div>
+  <div class="body comps">
+    <div class="comp"><h4>Buttons</h4><div class="row"><button class="btn"><span class="bindu"></span>Start the mock</button><button class="btn quiet"><span class="bindu"></span>Clear sheet</button></div><p style="color:var(--soap);font-size:14.5px">One gold button per screen, for the main action. Its label says exactly what will happen.</p></div>
+    <div class="comp"><h4>Answer chips</h4><div class="row"><button class="chip"><span class="bindu"></span>ಓಷ್ಠ್ಯ</button><button class="chip on"><span class="bindu"></span>ದಂತೋಷ್ಠ್ಯ</button><button class="chip"><span class="bindu"></span>ತಾಲವ್ಯ</button></div></div>
+    <div class="comp"><h4>Slab</h4><div class="slab"><b>74 of 100</b><span>General Knowledge, target for 10 January</span></div><p style="color:var(--soap);font-size:14.5px">A raised stone panel with an inset gold hairline. Used for anything the student works on, never for plain information.</p></div>
+    <div class="comp"><h4>Spacing</h4><div class="space"><div><i style="width:8px;height:8px"></i>8</div><div><i style="width:16px;height:16px"></i>16</div><div><i style="width:24px;height:24px"></i>24</div><div><i style="width:32px;height:32px"></i>32</div><div><i style="width:48px;height:48px"></i>48</div><div><i style="width:64px;height:64px"></i>64</div><div><i style="width:128px;height:128px"></i>128</div></div><p style="color:var(--soap);font-size:14.5px">Every gap is a multiple of 8 px, one bindu.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><h2>Voice</h2><p>Words in Geluvu talk to one student preparing alone, often late at night. They are plain, specific and honest about the odds.</p></div>
+  <div class="body voice">
+    <div class="do"><h4><span class="bindu fill" style="--s:18px"></span>Write like this</h4><ul><li>“Science is 20 likely questions and you are at 58%.”</li><li>“Five empty rows cost 1.25 marks.”</li><li>“The forecast predicts topics, not exact questions.”</li><li>Kannada terms in Kannada script: ವಿಭಕ್ತಿ, not vibhakti.</li></ul></div>
+    <div class="dont"><h4><span class="bindu loss" style="--s:18px"></span>Never like this</h4><ul><li>“Guaranteed 160 marks!”</li><li>“You’re crushing it!” when the mock says otherwise.</li><li>“These questions will come in the exam.”</li><li>Percentages where a mark count would be clearer.</li></ul></div>
+  </div>
+</div></section>
+<footer><div class="wrap">Bindu, version 0.1. Used by Geluvu direction 4, Shila Bindu.</div></footer>
+
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// range row
+(() => { const lo=10,hi=32,g=20; document.querySelector('.row35').innerHTML = Array.from({length:35},(_,k)=>`<i class="${k<g?'g':(k>=lo&&k<hi?'r':'')}"></i>`).join(''); })();
+// playground
+(() => { const el=document.getElementById('pg'), t=document.getElementById('pgt'); const S=[['','Empty: not answered yet.'],['fill','Filled: right answer, plus 1.'],['loss','Lost: wrong answer, minus 0.25.'],['skip','Skipped: the 5th bubble, zero.']]; let i=0;
+  const go=()=>{ i=(i+1)%S.length; el.className='bindu '+S[i][0]; t.textContent=S[i][1]; el.animate([{transform:'scale(.82)'},{transform:'scale(1)'}],{duration:reduce?1:420,easing:'cubic-bezier(.34,1.56,.64,1)'}); };
+  el.addEventListener('click',go); el.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } }); })();
+// motion lanes
+(() => { const btn=document.getElementById('play'); const dots=[...document.querySelectorAll('.lane .bindu')];
+  function run(){ dots.forEach(d=>{ const lane=d.parentElement, dist=lane.clientWidth-d.clientWidth; d.style.transform='translateX(0)';
+    if(d.dataset.ease==='follow'){ let x=0; const tgt=dist; (function f(){ x+=(tgt-x)*.08; d.style.transform=`translateX(${x}px)`; if(tgt-x>.5) requestAnimationFrame(f); })(); return; }
+    d.animate([{transform:'translateX(0)'},{transform:`translateX(${dist}px)`}],{duration:reduce?1:(d.dataset.ease==='glide'?900:420),easing:d.dataset.ease==='glide'?'cubic-bezier(.16,1,.3,1)':'cubic-bezier(.34,1.56,.64,1)',fill:'forwards'}); }); }
+  btn.addEventListener('click',run); })();
+</script>
+</body>
+</html>

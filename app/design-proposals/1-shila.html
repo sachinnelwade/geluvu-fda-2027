@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geluvu, proposal 1: Shila</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Kannada&family=Anek+Kannada:wdth,wght@75..125,300..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --stone:#1F2925;      /* chlorite schist, the Hoysala carving stone */
+  --stone-2:#2A3631;
+  --stone-3:#3A4842;
+  --soap:#A7B4AC;       /* weathered soapstone */
+  --mist:#DCE3DE;
+  --gold:#D4A73A;       /* temple gold leaf */
+  --gold-dim:#8E7228;
+  --vermilion:#C8442F;  /* kumkum, used only for warnings */
+  --display:'Tiro Kannada', serif;
+  --ui:'Anek Kannada', system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--stone);color:var(--mist);font-family:var(--ui);font-size:17px;line-height:1.55;font-variation-settings:'wdth' 100;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* carved band pattern, a repeating Hoysala frieze made from CSS */
+.frieze{height:22px;background:
+  radial-gradient(circle at 11px 11px,var(--gold-dim) 3px,transparent 4px) 0 0/22px 22px,
+  linear-gradient(90deg,transparent 10px,rgba(212,167,58,.18) 10px 12px,transparent 12px) 0 0/22px 22px;
+  opacity:.55}
+
+header{position:sticky;top:0;z-index:20;background:rgba(31,41,37,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(167,180,172,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.brand b{font-family:var(--display);font-size:28px;font-weight:400;color:var(--gold)}
+.brand span{font-size:15px;color:var(--soap);font-variation-settings:'wdth' 85}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--soap)}
+.nav ul a:hover{color:var(--mist)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--stone);border:0;padding:12px 20px;border-radius:999px;font:600 16px var(--ui);cursor:pointer;text-decoration:none;transition:transform .2s, background .2s}
+.btn:hover{background:#E6BA4E;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--mist);box-shadow:inset 0 0 0 1px rgba(220,227,222,.3)}
+@media (max-width:820px){.nav ul{display:none}.brand span{display:none}.nav .btn{padding:10px 14px;font-size:14px}}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:center;min-height:calc(100vh - 64px);padding-top:40px;padding-bottom:20px}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(44px,6.2vw,84px);line-height:1.02;letter-spacing:-.01em;color:var(--mist)}
+.hero h1 .kn{display:block;font-size:.62em;color:var(--gold);margin-top:14px}
+.hero p.lede{max-width:46ch;margin:26px 0 30px;color:var(--soap);font-size:19px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.stage{position:relative;aspect-ratio:1/1;width:100%;max-width:620px;justify-self:center;cursor:grab}
+.stage:active{cursor:grabbing}
+#star{width:100%;height:100%;display:block}
+.tip{position:absolute;pointer-events:none;background:var(--stone-2);border:1px solid var(--gold-dim);padding:10px 14px;border-radius:10px;font-size:15px;opacity:0;transform:translate(-50%,-120%);transition:opacity .15s;white-space:nowrap}
+.tip b{display:block;font-family:var(--display);font-weight:400;font-size:20px;color:var(--gold)}
+.stage-note{position:absolute;bottom:4px;left:0;right:0;text-align:center;font-size:14px;color:var(--soap);opacity:.7}
+@media (max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:30px}.stage{max-width:460px}}
+
+/* COUNTDOWN */
+.count{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(167,180,172,.16);border-bottom:1px solid rgba(167,180,172,.16)}
+.count div{padding:26px 22px;border-right:1px solid rgba(167,180,172,.16)}
+.count div:last-child{border-right:0}
+.count strong{display:block;font-family:var(--display);font-weight:400;font-size:44px;color:var(--mist);line-height:1}
+.count small{color:var(--soap);font-size:15px}
+.count .warn strong{color:var(--gold)}
+@media (max-width:700px){.count{grid-template-columns:1fr 1fr}.count div:nth-child(2){border-right:0}.count div:nth-child(-n+2){border-bottom:1px solid rgba(167,180,172,.16)}}
+
+section{padding:96px 0}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(32px,4vw,50px);line-height:1.1;max-width:20ch}
+.sub{color:var(--soap);max-width:60ch;margin-top:14px}
+
+/* SCORE TARGET */
+.target{display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:center}
+.paths{display:grid;gap:18px}
+.path{display:grid;grid-template-columns:130px 1fr 72px;align-items:center;gap:16px}
+.path label{font-size:16px}
+.bar{height:14px;border-radius:7px;background:var(--stone-3);position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,var(--gold-dim),var(--gold));border-radius:7px;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.bar em{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--mist);opacity:.5}
+.path output{font-family:var(--display);font-size:22px;text-align:right}
+.total{margin-top:28px;padding-top:22px;border-top:1px solid rgba(167,180,172,.2);display:flex;justify-content:space-between;align-items:baseline}
+.total strong{font-family:var(--display);font-weight:400;font-size:64px;color:var(--gold);line-height:1}
+@media (max-width:900px){.target{grid-template-columns:1fr;gap:30px}.path{grid-template-columns:100px 1fr 56px}}
+
+/* TODAY */
+.today{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:44px;counter-reset:step;position:relative}
+.today li{list-style:none;padding:0 18px 0 0;position:relative}
+.today li::before{counter-increment:step;content:counter(step);display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold-dim);font-family:var(--display);color:var(--gold);margin-bottom:18px;background:var(--stone)}
+.today li.done::before{background:var(--gold);color:var(--stone);content:'✓'}
+.today::before{content:'';position:absolute;top:21px;left:0;right:0;height:1px;background:var(--gold-dim);opacity:.5}
+.today h3{font-weight:600;font-size:18px}
+.today p{color:var(--soap);font-size:15px;margin-top:4px}
+.today time{display:block;font-size:14px;color:var(--gold);margin-top:8px}
+@media (max-width:900px){.today{grid-template-columns:1fr;gap:26px}.today::before{left:21px;right:auto;top:0;bottom:0;width:1px;height:auto}.today li{display:grid;grid-template-columns:42px 1fr;column-gap:16px}.today li::before{grid-row:span 3;margin:0}}
+
+/* FORECAST */
+.forecast{margin-top:40px;border-top:1px solid rgba(167,180,172,.2)}
+.frow{display:grid;grid-template-columns:1.3fr 2fr 110px 120px;gap:20px;align-items:center;padding:18px 0;border-bottom:1px solid rgba(167,180,172,.12)}
+.frow.head{color:var(--soap);font-size:14px;padding:12px 0}
+.frow h4{font-weight:600;font-size:18px}
+.frow h4 small{display:block;font-weight:400;color:var(--soap);font-size:14px}
+.range{position:relative;height:28px}
+.range::before{content:'';position:absolute;left:0;right:0;top:13px;height:2px;background:var(--stone-3)}
+.range span{position:absolute;top:9px;height:10px;border-radius:5px;background:var(--gold-dim)}
+.range b{position:absolute;top:6px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(212,167,58,.18)}
+.conf{display:flex;gap:4px}
+.conf i{width:14px;height:14px;border-radius:3px;background:var(--stone-3)}
+.conf i.on{background:var(--mist)}
+.frow .qs{font-family:var(--display);font-size:24px;text-align:right}
+@media (max-width:760px){.frow{grid-template-columns:1fr 80px}.frow .range,.frow .conf,.frow.head{display:none}}
+
+/* LESSON FLASHCARD */
+.lesson{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.cardstack{perspective:1400px;display:grid;place-items:center}
+.flip{width:min(380px,100%);aspect-ratio:3/4;position:relative;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,.7,.2,1);cursor:pointer;border:0;background:none;color:inherit;font:inherit}
+.flip.on{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:22px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:30px;background:linear-gradient(160deg,var(--stone-3),var(--stone-2));box-shadow:0 30px 60px -20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.06);text-align:left}
+.face.back{transform:rotateY(180deg);background:linear-gradient(160deg,#2F3B35,#25302B)}
+.face .glyph{font-family:var(--display);font-size:180px;line-height:1;color:var(--gold);text-align:center;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+.face .q{font-size:20px}
+.face .hint{color:var(--soap);font-size:14px}
+.face .ans{font-family:var(--display);font-size:46px;color:var(--gold);line-height:1.1}
+.face ul{list-style:none;display:grid;gap:10px;color:var(--mist)}
+.face li{display:flex;gap:10px}
+.face li b{color:var(--gold);font-weight:600;min-width:84px}
+.choices{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.chip{padding:10px 16px;border-radius:999px;background:var(--stone-2);border:1px solid var(--stone-3);color:var(--mist);font:500 16px var(--ui);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);color:var(--stone);border-color:var(--gold)}
+.chip.wrong{background:var(--vermilion);border-color:var(--vermilion);color:#fff}
+@media (max-width:900px){.lesson{grid-template-columns:1fr;gap:40px}}
+
+/* CURRENT AFFAIRS */
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:40px;border-top:1px solid rgba(167,180,172,.2)}
+.news article{padding:26px 26px 26px 0;border-right:1px solid rgba(167,180,172,.12)}
+.news article+article{padding-left:26px}
+.news article:last-child{border-right:0}
+.news time{color:var(--gold);font-size:14px}
+.news h3{font-family:var(--display);font-weight:400;font-size:24px;line-height:1.2;margin:8px 0 10px}
+.news p{color:var(--soap);font-size:15px}
+.news .link{display:inline-block;margin-top:14px;font-size:15px;color:var(--mist)}
+@media (max-width:860px){.news{grid-template-columns:1fr}.news article{border-right:0;border-bottom:1px solid rgba(167,180,172,.12);padding:22px 0!important}}
+
+footer{padding:60px 0 80px;color:var(--soap);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><b>ಗೆಲುವು</b><span>Geluvu, FDA 2027</span></a>
+    <ul>
+      <li><a href="#target">Score plan</a></li>
+      <li><a href="#today">Today</a></li>
+      <li><a href="#forecast">Forecast</a></li>
+      <li><a href="#lesson">Kannada</a></li>
+      <li><a href="#news">Current affairs</a></li>
+    </ul>
+    <a class="btn" href="#today">Start today's session</a>
+  </div>
+</header>
+<div class="frieze" aria-hidden="true"></div>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>The whole FDA syllabus, carved into one map.<span class="kn">ಒಂದು ನಕ್ಷೆ, ಒಂದು ಗುರಿ: 160</span></h1>
+      <p class="lede">Each point of the star is a subject. Its height is how many questions it has carried across 18 past papers. Turn it, find your weakest point, and start there.</p>
+      <div class="cta-row">
+        <a class="btn" href="#today">Start today's session</a>
+        <a class="btn ghost" href="#forecast">See the topic forecast</a>
+      </div>
+    </div>
+    <div class="stage" id="stage" aria-label="3D syllabus star. Drag to rotate. Each point is a GK subject sized by average questions per paper." role="img">
+      <canvas id="star"></canvas>
+      <div class="tip" id="tip"></div>
+      <div class="stage-note">Drag to turn the star</div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="count" aria-label="Exam countdown">
+      <div class="warn"><strong id="days">39</strong><small>days to Paper 1, 10 Jan 2027</small></div>
+      <div><strong>160</strong><small>your target out of 200</small></div>
+      <div><strong>828</strong><small>seats open to a BCA graduate</small></div>
+      <div><strong>−0.25</strong><small>per wrong or unshaded answer</small></div>
+    </div>
+  </div>
+
+  <section id="target">
+    <div class="wrap target">
+      <div class="reveal">
+        <h2>Where your 160 marks come from</h2>
+        <p class="sub">Paper 2 is where marks are cheapest for you. The pale line on each bar marks last week's mock. The gold fill is the target the plan is built to reach.</p>
+      </div>
+      <div class="reveal">
+        <div class="paths" id="paths"></div>
+        <div class="total"><span>Planned total</span><strong id="tot">0</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="today" style="background:var(--stone-2)">
+    <div class="wrap">
+      <h2 class="reveal">Today, day 3 of 32</h2>
+      <p class="sub reveal">Five blocks, about five hours. The plan reshuffles itself when a mock shows a weak topic.</p>
+      <ol class="today reveal">
+        <li class="done"><h3>ವಿಭಕ್ತಿ ಪ್ರತ್ಯಯ</h3><p>Lesson and 30 drill questions</p><time>6:30 am, 90 min</time></li>
+        <li class="done"><h3>Science: human body</h3><p>Hormones, blood, vitamins</p><time>8:15 am, 2 h</time></li>
+        <li><h3>Current affairs</h3><p>Karnataka, November 2026</p><time>1:00 pm, 45 min</time></li>
+        <li><h3>Computer basics</h3><p>MS Excel and networking terms</p><time>6:00 pm, 30 min</time></li>
+        <li><h3>Error notebook</h3><p>Redo yesterday's 11 misses</p><time>9:30 pm, 15 min</time></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="forecast">
+    <div class="wrap">
+      <h2 class="reveal">What the January paper will most likely ask</h2>
+      <p class="sub reveal">A forecast built from 18 KPSC papers from 2011 to 2023, weighted toward the latest ones. It predicts topics and question counts, not exact questions: only 4 questions ever repeated word for word.</p>
+      <div class="forecast reveal" id="forecastRows">
+        <div class="frow head"><span>Topic</span><span>Likely range of questions (dot = best guess)</span><span>Confidence</span><span style="text-align:right">Best guess</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lesson" style="background:var(--stone-2)">
+    <div class="wrap lesson">
+      <div class="reveal">
+        <h2>Kannada, one sound at a time</h2>
+        <p class="sub">Lesson 1, ವರ್ಣಮಾಲೆ. Tap the card to see the answer. Pick where the sound is made in your mouth before you flip.</p>
+        <div class="choices" role="group" aria-label="Where is ವ pronounced?">
+          <button class="chip" data-a="0">ಓಷ್ಠ್ಯ</button>
+          <button class="chip" data-a="1">ದಂತೋಷ್ಠ್ಯ</button>
+          <button class="chip" data-a="0">ಕಂಠೋಷ್ಠ್ಯ</button>
+          <button class="chip" data-a="0">ತಾಲವ್ಯ</button>
+        </div>
+      </div>
+      <div class="cardstack">
+        <button class="flip" id="flip" aria-label="Flashcard for the letter ವ. Press to flip.">
+          <div class="face front">
+            <span class="hint">Card 7 of 49</span>
+            <div class="glyph">ವ</div>
+            <div><div class="q">Where in the mouth is ವ made?</div><span class="hint">Asked in 2018 and 2023</span></div>
+          </div>
+          <div class="face back">
+            <span class="hint">Answer</span>
+            <div class="ans">ದಂತೋಷ್ಠ್ಯ</div>
+            <ul>
+              <li><b>Why</b>Upper teeth touch the lower lip</li>
+              <li><b>Unique</b>The only letter in this group</li>
+              <li><b>Trap</b>ಉ ಊ and the ಪ ವರ್ಗ are ಓಷ್ಠ್ಯ</li>
+            </ul>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <h2 class="reveal">Current affairs, filtered for this exam</h2>
+      <p class="sub reveal">Each story is tagged with the subject it feeds and turned into three practice questions. Papers ask about the 12 months before the exam, so this covers January to December 2026.</p>
+      <div class="news reveal">
+        <article><time>Sample: Karnataka</time><h3>State schemes and who runs them</h3><p>Feeds Polity and Economy. The 2019 paper asked about a state scheme for SC/ST households.</p><a class="link" href="#">Practise 3 questions</a></article>
+        <article><time>Sample: Awards</time><h3>Jnanpith and Kannada literary prizes</h3><p>Feeds GK and General Kannada. Asked in 2018, 2019 and 2023.</p><a class="link" href="#">Practise 3 questions</a></article>
+        <article><time>Sample: Science and tech</time><h3>ISRO launches and their purpose</h3><p>Feeds Science. GSAT-29's purpose was a 2019 question.</p><a class="link" href="#">Practise 3 questions</a></article>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="frieze" aria-hidden="true"></div>
+<footer><div class="wrap"><span>Proposal 1 of 3: Shila. Hoysala soapstone and gold.</span><span>Numbers from the analysis of 18 papers, 2011 to 2023.</span></div></footer>
+
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* countdown */
+(() => {
+  const exam = new Date('2027-01-10T10:30:00+05:30');
+  const d = Math.max(0, Math.ceil((exam - new Date()) / 864e5));
+  document.getElementById('days').textContent = d;
+})();
+
+/* GK subjects: average questions per paper from the analysis */
+const topics = [
+  {n:'Science & environment', kn:'ವಿಜ್ಞಾನ', q:19},
+  {n:'Current affairs', kn:'ಪ್ರಚಲಿತ', q:17},
+  {n:'History & culture', kn:'ಇತಿಹಾಸ', q:15},
+  {n:'Geography', kn:'ಭೂಗೋಳ', q:14},
+  {n:'Polity', kn:'ರಾಜ್ಯಶಾಸ್ತ್ರ', q:11},
+  {n:'Economy', kn:'ಅರ್ಥಶಾಸ್ತ್ರ', q:8},
+  {n:'Mental ability', kn:'ಮಾನಸಿಕ ಸಾಮರ್ಥ್ಯ', q:6},
+  {n:'Karnataka (all subjects)', kn:'ಕರ್ನಾಟಕ', q:11},
+];
+
+/* 3D stellate star: Hoysala temples stand on star-shaped plans */
+(() => {
+  const cv = document.getElementById('star'), ctx = cv.getContext('2d');
+  const stage = document.getElementById('stage'), tip = document.getElementById('tip');
+  let W, H, dpr;
+  function size(){ dpr = Math.min(2, devicePixelRatio||1); const r = stage.getBoundingClientRect(); W = r.width; H = r.height; cv.width = W*dpr; cv.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+  size(); addEventListener('resize', size);
+  const N = topics.length, max = Math.max(...topics.map(t=>t.q));
+  // build prisms: each point is a triangular wedge extruded to height ~ q
+  const R0 = 0.42, R1 = 1.0;
+  let yaw = 0.6, pitch = 0.82, vy = reduce ? 0 : 0.0025, drag = null, hover = -1;
+  function proj(x,y,z){
+    const cy=Math.cos(yaw), sy=Math.sin(yaw), cp=Math.cos(pitch), sp=Math.sin(pitch);
+    let X = x*cy - z*sy, Z = x*sy + z*cy;
+    let Y = y*cp - Z*sp; Z = y*sp + Z*cp;
+    const s = Math.min(W,H)*0.38, f = 3.2/(3.2+Z);
+    return [W/2 + X*s*f, H*0.52 + Y*s*f, Z];
+  }
+  function faces(){
+    const out = [];
+    for(let i=0;i<N;i++){
+      const a0 = (i/N)*Math.PI*2, a1 = ((i+0.5)/N)*Math.PI*2, a2 = ((i+1)/N)*Math.PI*2;
+      const h = 0.1 + 0.42*(topics[i].q/max);
+      const P = [[Math.cos(a0)*R0,0,Math.sin(a0)*R0],[Math.cos(a1)*R1*(0.55+0.45*topics[i].q/max),0,Math.sin(a1)*R1*(0.55+0.45*topics[i].q/max)],[Math.cos(a2)*R0,0,Math.sin(a2)*R0]];
+      const T = P.map(p=>[p[0],-h,p[2]]);
+      out.push({i, pts:[T[0],T[1],T[2],[0,-h,0]], top:true, shade:1});
+      out.push({i, pts:[P[0],P[1],T[1],T[0]], shade:0.62});
+      out.push({i, pts:[P[1],P[2],T[2],T[1]], shade:0.46});
+      // stepped plinth ring, like a temple jagati
+      out.push({i, pts:[[Math.cos(a0)*1.08,0.04,Math.sin(a0)*1.08],[Math.cos(a2)*1.08,0.04,Math.sin(a2)*1.08],[Math.cos(a2)*1.08,0.1,Math.sin(a2)*1.08],[Math.cos(a0)*1.08,0.1,Math.sin(a0)*1.08]], shade:0.3, plinth:true});
+    }
+    return out;
+  }
+  const F = faces();
+  let polys = [];
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    // ground glow
+    const g = ctx.createRadialGradient(W/2,H*0.6,10,W/2,H*0.6,W*0.5);
+    g.addColorStop(0,'rgba(212,167,58,0.16)'); g.addColorStop(1,'rgba(212,167,58,0)');
+    ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+    polys = F.map(f => { const p = f.pts.map(v=>proj(...v)); return {...f, p, z: p.reduce((s,v)=>s+v[2],0)/p.length}; }).sort((a,b)=>b.z-a.z);
+    for(const f of polys){
+      ctx.beginPath(); f.p.forEach((v,k)=> k?ctx.lineTo(v[0],v[1]):ctx.moveTo(v[0],v[1])); ctx.closePath();
+      const hot = f.i===hover && !f.plinth;
+      if(f.plinth){ ctx.fillStyle = 'rgba(167,180,172,0.10)'; }
+      else if(f.top){ ctx.fillStyle = hot ? '#F0C95E' : `rgba(212,167,58,${0.78})`; }
+      else { const l = Math.round(42 + 60*f.shade); ctx.fillStyle = hot ? `rgb(${120+l},${100+l*0.7},${40})` : `rgb(${l*0.62},${l*0.75},${l*0.68})`; }
+      ctx.fill();
+      ctx.strokeStyle = f.top ? 'rgba(255,230,160,0.55)' : 'rgba(10,16,14,0.45)'; ctx.lineWidth = 1; ctx.stroke();
+    }
+    // labels on tips
+    ctx.font = '500 13px "Anek Kannada", sans-serif'; ctx.textAlign='center';
+    for(let i=0;i<N;i++){
+      const a1 = ((i+0.5)/N)*Math.PI*2, rr = (0.55+0.45*topics[i].q/max)*1.18, h = 0.1+0.42*(topics[i].q/max);
+      const p = proj(Math.cos(a1)*rr, -h-0.06, Math.sin(a1)*rr);
+      ctx.fillStyle = i===hover ? '#F0C95E' : 'rgba(220,227,222,0.78)';
+      ctx.fillText(topics[i].kn, p[0], p[1]);
+    }
+  }
+  function loop(){ if(!drag) yaw += vy; draw(); requestAnimationFrame(loop); }
+  function pick(x,y){
+    for(let k=polys.length-1;k>=0;k--){ const f=polys[k]; if(f.plinth) continue; ctx.beginPath(); f.p.forEach((v,j)=> j?ctx.lineTo(v[0],v[1]):ctx.moveTo(v[0],v[1])); ctx.closePath(); if(ctx.isPointInPath(x*dpr,y*dpr)) return f.i; }
+    return -1;
+  }
+  stage.addEventListener('pointerdown', e=>{ drag={x:e.clientX,y:e.clientY,yaw,pitch}; stage.setPointerCapture(e.pointerId); });
+  stage.addEventListener('pointerup', ()=> drag=null);
+  stage.addEventListener('pointermove', e=>{
+    const r = stage.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+    if(drag){ yaw = drag.yaw + (e.clientX-drag.x)*0.01; pitch = Math.max(0.15, Math.min(1.2, drag.pitch + (e.clientY-drag.y)*0.006)); }
+    hover = pick(x,y);
+    if(hover>=0){ const t=topics[hover]; tip.innerHTML = `<b>${t.kn}</b>${t.n}: about ${t.q} questions a paper`; tip.style.left=x+'px'; tip.style.top=y+'px'; tip.style.opacity=1; }
+    else tip.style.opacity=0;
+  });
+  stage.addEventListener('pointerleave', ()=>{ hover=-1; tip.style.opacity=0; });
+  loop();
+})();
+
+/* score paths */
+(() => {
+  const rows = [
+    {n:'GK, Paper 1', max:100, target:74, mock:51},
+    {n:'Kannada', max:35, target:26, mock:14},
+    {n:'English', max:35, target:31, mock:27},
+    {n:'Computer', max:30, target:29, mock:26},
+  ];
+  const box = document.getElementById('paths');
+  box.innerHTML = rows.map(r=>`<div class="path"><label>${r.n}</label><div class="bar"><i data-w="${r.target/r.max*100}"></i><em style="left:${r.mock/r.max*100}%" title="Last mock: ${r.mock}"></em></div><output>${r.target}/${r.max}</output></div>`).join('');
+  const total = rows.reduce((s,r)=>s+r.target,0);
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return;
+    box.querySelectorAll('i').forEach(i=> i.style.width=i.dataset.w+'%');
+    let t=0; const el=document.getElementById('tot'); const step=()=>{ t=Math.min(total,t+4); el.textContent=t; if(t<total) requestAnimationFrame(step); }; reduce? el.textContent=total : step();
+    io.disconnect(); }), {threshold:.4});
+  io.observe(box);
+})();
+
+/* forecast rows: range from the 4 hand-checked FDA papers, best guess weighted to recent */
+(() => {
+  const f = [
+    {n:'Science & environment', kn:'Daily-life biology and chemistry', lo:10, hi:32, g:20, c:4},
+    {n:'Current affairs', kn:'Jan to Dec 2026, Karnataka heavy', lo:11, hi:27, g:16, c:3},
+    {n:'History & culture', kn:'Chalukyas to Anglo-Mysore wars', lo:12, hi:20, g:14, c:4},
+    {n:'Geography', kn:'Rivers, soils, Census 2011 ranks', lo:9, hi:17, g:13, c:3},
+    {n:'Polity', kn:'Articles, Parliament, Governor', lo:8, hi:14, g:10, c:5},
+    {n:'Economy', kn:'RBI, GST, schemes', lo:5, hi:15, g:8, c:2},
+    {n:'Mental ability', kn:'Percentages, coding, series', lo:0, hi:15, g:8, c:2},
+  ];
+  const box = document.getElementById('forecastRows'), M=35;
+  box.insertAdjacentHTML('beforeend', f.map(r=>`<div class="frow"><h4>${r.n}<small>${r.kn}</small></h4><div class="range" title="${r.lo} to ${r.hi} questions"><span style="left:${r.lo/M*100}%;width:${(r.hi-r.lo)/M*100}%"></span><b style="left:${r.g/M*100}%"></b></div><div class="conf" aria-label="Confidence ${r.c} of 5">${[1,2,3,4,5].map(k=>`<i class="${k<=r.c?'on':''}"></i>`).join('')}</div><div class="qs">${r.g}</div></div>`).join(''));
+})();
+
+/* flashcard */
+(() => {
+  const flip = document.getElementById('flip');
+  flip.addEventListener('click', ()=> flip.classList.toggle('on'));
+  document.querySelectorAll('.chip').forEach(c=> c.addEventListener('click', ()=>{
+    document.querySelectorAll('.chip').forEach(x=>{x.classList.remove('wrong');x.setAttribute('aria-pressed','false')});
+    if(c.dataset.a==='1'){ c.setAttribute('aria-pressed','true'); flip.classList.add('on'); }
+    else c.classList.add('wrong');
+  }));
+})();
+
+/* reveal on scroll */
+(() => {
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+})();
+</script>
+</body>
+</html>
