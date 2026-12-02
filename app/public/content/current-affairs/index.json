@@ -2,5 +2,12 @@
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
   "schedule": "09:00 daily",
-  "packs": []
+  "packs": [
+    {
+      "date": "2026-12-02",
+      "path": "/content/current-affairs/2026-12-02.json",
+      "itemCount": 5,
+      "reviewStatus": "automated-source-backed"
+    }
+  ]
 }

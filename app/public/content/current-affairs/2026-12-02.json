@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-02T15:04:12.428289+00:00",
+  "coverageStart": "2026-12-01T09:00:00+05:30",
+  "coverageEnd": "2026-12-02T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_07cf36b164b353c3016b1033103de887d0866c1e1810f62b07",
+  "usage": {
+    "input_tokens": 33433,
+    "input_tokens_details": {
+      "cache_write_tokens": 303,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 303
+      },
+      "cached_tokens": 4665
+    },
+    "output_tokens": 2409,
+    "output_tokens_details": {
+      "reasoning_tokens": 453
+    },
+    "total_tokens": 35842
+  },
+  "editorNote": "Coverage window: 2026-12-01 09:00 to 2026-12-02 09:00 IST. The Karnataka connection below comes from a national release; no separate Karnataka government article was included. The pack is selective, not exhaustive. Publication times are those stated by the sources; MCQs and answers are drafts, not verified answer keys.",
+  "items": [
+    {
+      "title": "Digital life certificate campaign reports Karnataka figures",
+      "category": "Karnataka",
+      "eventDate": "2026-11-30",
+      "sourcePublishedDate": "2026-12-01T15:18:00+05:30",
+      "summary": "The fifth nationwide Digital Life Certificate campaign concluded on 30 November. The government reported 1.94 crore certificates generated nationwide from April to November 2026, including 5.64 lakh for Karnataka state government pensioners. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344247&lang=1&reg=48&utm_source=openai))",
+      "examConnection": "Revise digital governance and pensioner welfare initiatives.",
+      "keyFacts": [
+        "The nationwide total for April–November 2026 was 1.94 crore.",
+        "Karnataka accounted for 5.64 lakh certificates for state government pensioners.",
+        "Nationwide, 1.49 crore certificates were generated through face authentication."
+      ],
+      "sources": [
+        {
+          "title": "Nationwide Digital Life Certificate Campaign 5 concludes",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344247&lang=1&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "How many digital life certificates were reported for Karnataka state government pensioners during April–November 2026?",
+        "options": [
+          "5.64 lakh",
+          "1.49 crore",
+          "14.06 lakh",
+          "5.95 lakh"
+        ],
+        "correctIndex": 0,
+        "explanation": "The PIB release reports 5.64 lakh for Karnataka state government pensioners.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-6f970f665d499f00",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Census population enumeration begins in selected states",
+      "category": "Polity",
+      "eventDate": "2026-12-01",
+      "sourcePublishedDate": "2026-12-01T19:56:00+05:30",
+      "summary": "Phase II population-enumeration field operations for Census 2027 began in Goa, Punjab, Uttar Pradesh and non-snow-bound areas of Uttarakhand, after a 15-day self-enumeration period. Enumerators use a mobile application for house-to-house data collection. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344487&lang=1&reg=3&utm_source=openai))",
+      "examConnection": "Revise census administration, data collection and the Census Act, 1948.",
+      "keyFacts": [
+        "The questionnaire contains 40 notified questions.",
+        "The exercise uses digital tools alongside door-to-door enumeration.",
+        "The release says information collected under the Census Act, 1948, is confidential."
+      ],
+      "sources": [
+        {
+          "title": "Field operation for population enumeration under Phase II of Census 2027",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344487&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which state was among those where Census 2027 population-enumeration field operations began on 1 December 2026?",
+        "options": [
+          "Karnataka",
+          "Goa",
+          "Kerala",
+          "Tamil Nadu"
+        ],
+        "correctIndex": 1,
+        "explanation": "The release lists Goa, Punjab, Uttar Pradesh and non-snow-bound areas of Uttarakhand.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-05d184a2ffd3002c",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Paddy farm fires fell against 2021 but rose against 2025",
+      "category": "Environment",
+      "eventDate": "2026-11-30",
+      "sourcePublishedDate": "2026-12-01T19:20:00+05:30",
+      "summary": "The official monitoring period for the 2026 paddy harvesting season ended on 30 November. Across Punjab, Haryana, Delhi and the NCR areas of Uttar Pradesh and Rajasthan, 7,682 farm fires were recorded: 90.2% fewer than in 2021, but 26.3% more than in 2025. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344468&lang=1&reg=21&utm_source=openai))",
+      "examConnection": "Connect crop-residue burning with air-quality management and environmental monitoring.",
+      "keyFacts": [
+        "The annual monitoring period runs from 15 September to 30 November under an ISRO-developed protocol.",
+        "Punjab recorded 7,206 incidents in 2026.",
+        "Haryana recorded 362 incidents in 2026."
+      ],
+      "sources": [
+        {
+          "title": "Paddy Harvesting Season 2026 ends",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344468&lang=1&reg=21"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Compared with 2025, the cumulative number of recorded paddy farm fires in the specified region in 2026:",
+        "options": [
+          "Fell by 90.2%",
+          "Rose by 26.3%",
+          "Fell by 26.3%",
+          "Remained unchanged"
+        ],
+        "correctIndex": 1,
+        "explanation": "The release reports 7,682 incidents in 2026 versus 6,082 in 2025, an increase of 26.3%.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-b275c07153f40f4d",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "MAHARISHI millet research fellowship inaugurated",
+      "category": "Science",
+      "eventDate": "2026-12-01",
+      "sourcePublishedDate": "2026-12-01T16:03:00+05:30",
+      "summary": "ICAR inaugurated the MAHARISHI Research Fellowship 2026 at the Global Centre of Excellence on Millets, ICAR–IIMR, Hyderabad. The fully funded three-month programme brings together 10 researchers from seven African countries. ([pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344291&lang=1&reg=48&utm_source=openai))",
+      "examConnection": "Revise millet research, climate-resilient agriculture and India–Africa scientific cooperation.",
+      "keyFacts": [
+        "MAHARISHI emerged during India’s 2023 G20 presidency.",
+        "The fellowship is implemented through the MAHARISHI Secretariat at ICAR–IIMR.",
+        "Its participants were selected from 201 applicants across 28 African countries."
+      ],
+      "sources": [
+        {
+          "title": "MAHARISHI Research Fellowship 2026 inaugurated",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344291&lang=1&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Where was the MAHARISHI Research Fellowship 2026 inaugurated?",
+        "options": [
+          "ICAR–IIMR, Hyderabad",
+          "ISRO, Bengaluru",
+          "RBI, Mumbai",
+          "ICAR–IIMR, Chennai"
+        ],
+        "correctIndex": 0,
+        "explanation": "The inauguration took place at the Global Centre of Excellence on Millets at ICAR–IIMR, Hyderabad.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-dc7a5fd65cb78259",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Lok Sabha passes two bills",
+      "category": "Polity",
+      "eventDate": "2026-12-01",
+      "sourcePublishedDate": "2026-12-01",
+      "summary": "A PIB photo album dated 1 December records the Prime Minister meeting women MPs following Lok Sabha passage of the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026. The album establishes Lok Sabha passage, not enactment. ([pib.gov.in](https://www.pib.gov.in/ShowAlbum.aspx?albumid=235380&lang=1&reg=1&utm_source=openai))",
+      "examConnection": "Distinguish passage by one House from completion of the legislative process.",
+      "keyFacts": [
+        "The two bills are the Constitution (132nd Amendment) Bill, 2026 and the Delimitation (Second) Bill, 2026.",
+        "The cited source records passage in the Lok Sabha."
+      ],
+      "sources": [
+        {
+          "title": "PM meets women MPs following passage of bills in Lok Sabha",
+          "url": "https://www.pib.gov.in/ShowAlbum.aspx?albumid=235380&lang=1&reg=1"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which House’s passage of the two bills is recorded in the PIB photo album?",
+        "options": [
+          "Lok Sabha",
+          "Rajya Sabha",
+          "Karnataka Legislative Assembly",
+          "Karnataka Legislative Council"
+        ],
+        "correctIndex": 0,
+        "explanation": "The album specifically records passage in the Lok Sabha.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-ce245cd49f3d8fa2",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "date-only"
+    }
+  ]
+}
