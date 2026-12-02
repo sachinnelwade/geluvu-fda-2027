@@ -16,10 +16,10 @@ jobs:
     outputs:
       committed: ${{ steps.save.outputs.committed }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Check agent validation
@@ -47,7 +47,7 @@ jobs:
 
       - name: Keep research evidence if validation fails
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: research-evidence-${{ github.run_id }}
           path: output/research-response-*.json
