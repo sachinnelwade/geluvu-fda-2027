@@ -39,6 +39,19 @@ class ContentChecks(unittest.TestCase):
         d = fixture(); d['items'][0]['eventDate'] = '2026-12-03'
         with self.assertRaises(ValueError): ca.validate(d, {ca.canonical(URL)}, DAY)
 
+    def test_full_publication_timestamp_accepted(self):
+        d = fixture(); d['items'][0]['sourcePublishedDate'] = '2026-12-01T19:56:00+05:30'
+        result = ca.validate(d, {ca.canonical(URL)}, DAY)
+        self.assertEqual(result[0]['sourceDatePrecision'], 'timestamp')
+
+    def test_exact_post_cutoff_timestamp_rejected(self):
+        d = fixture(); d['items'][0]['sourcePublishedDate'] = '2026-12-02T12:00:00+05:30'
+        with self.assertRaises(ValueError): ca.validate(d, {ca.canonical(URL)}, DAY)
+
+    def test_timestamp_requires_zone(self):
+        d = fixture(); d['items'][0]['sourcePublishedDate'] = '2026-12-01T19:56:00'
+        with self.assertRaises(ValueError): ca.validate(d, {ca.canonical(URL)}, DAY)
+
     def test_stale_release_rejected(self):
         d = fixture(); d['items'][0]['sourcePublishedDate'] = '2026-11-20'
         with self.assertRaises(ValueError): ca.validate(d, {ca.canonical(URL)}, DAY)
@@ -75,7 +88,8 @@ class ContentChecks(unittest.TestCase):
 
     def test_existing_pack_makes_no_network_call(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(ca, 'OUT', Path(tmp)), patch.object(ca.sys, 'argv', ['current_affairs.py']), patch.object(ca, 'urlopen') as network:
-            today = ca.datetime.now(ca.IST).date()
+            now = ca.datetime.now(ca.IST)
+            today = now.date() - ca.timedelta(days=int(now.hour < 9))
             (Path(tmp) / f'{today}.json').write_text('{}')
             ca.main()
             network.assert_not_called()
