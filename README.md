@@ -49,3 +49,25 @@ GitHub operations use `sachinnelwade` without changing the global active account
 Firebase administration uses `nelwadesachin4@gmail.com`.
 Firebase client configuration targets `airbnbtest-fd0d3`; see `app/README.md`
 for Firebase administration account instructions and the remaining service setup.
+
+## Content and daily current affairs
+
+The content catalog inventories 1,221 raw OCR records separately from reviewed
+material. The Kannada experience now loads its lesson and recall questions from
+`app/public/content/lessons/kannada/varnamale.json`, outside the JavaScript bundle.
+
+The cloud workflow **Daily current affairs** is scheduled for 09:00 IST every day
+on GitHub Actions, independently of this Mac. It researches official sources
+through the OpenAI Responses API, checks source provenance, dates, duplicates, and
+question structure, then commits a dated JSON pack and updates the content index.
+Exact publication timestamps are checked against the cutoff; date-only sources
+retain their lower precision. Generated questions stay in draft review status.
+
+The API key is a GitHub Actions secret (`OPENAI_API_KEY`, or the configured
+`GELUVU` secret), never browser code. Open the Daily current affairs workflow in
+GitHub Actions to inspect runs or run a manual test. GitHub may delay scheduled
+starts. One pack per IST date is published; repeated successful runs skip the API.
+
+See `data/content/README.md` for sources, formats, review stages, checks, and the
+proposed Firebase Storage/Firestore production layout. Pull new content into the
+local checkout with `git pull --ff-only`; hosting/deployment is not configured yet.

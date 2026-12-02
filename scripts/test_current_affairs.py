@@ -26,6 +26,12 @@ class ContentChecks(unittest.TestCase):
         self.assertEqual(result[0]['reviewStatus'], 'automated-source-backed')
         self.assertEqual(result[0]['draftQuestion']['reviewStatus'], 'needs-review')
 
+    def test_inline_citations_are_plain_text(self):
+        d = fixture(); d['items'][0]['summary'] += ' ([pib.gov.in](https://pib.gov.in/release))'
+        result = ca.validate(d, {ca.canonical(URL)}, DAY)
+        self.assertNotIn('](', result[0]['summary'])
+        self.assertEqual(result[0]['summary'], 'A synthetic note used only for offline validation.')
+
     def test_lookalike_domain_rejected(self):
         self.assertFalse(ca.official('https://pib.gov.in.evil.example/release'))
         self.assertFalse(ca.official('https://evil.example/pib.gov.in/release'))

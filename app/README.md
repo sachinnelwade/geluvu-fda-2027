@@ -84,3 +84,12 @@ all evidence resets on refresh. Nothing is saved to Firebase.
 Browser QA covered a swapped-count correction, both recall outcomes, confidence
 gating, completion totals, return-to-field evidence, exit cancellation, and phone
 layout without horizontal overflow.
+
+## Loading content
+
+The Kannada journey fetches its lesson and questions from
+`/content/lessons/kannada/varnamale.json`. The daily brief panel fetches the newest
+entry in `/content/current-affairs/index.json`, then only that dated pack.
+`/content/catalog.json` indexes subjects, topics, raw input counts, lesson paths,
+and future approved question bundles. See `../data/content/README.md` for the
+cloud agent and publication policy. No API key is available to the React app.
