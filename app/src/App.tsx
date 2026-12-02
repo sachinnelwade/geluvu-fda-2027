@@ -9,6 +9,7 @@ import { subjects } from "./data";
 import { Icon } from "./components/Icon";
 import { LivingField } from "./components/LivingField";
 import { RecallRoom } from "./components/RecallRoom";
+import { CurrentAffairs } from "./components/CurrentAffairs";
 import { StudyJourney } from "./components/StudyJourney";
 import { FocusTimer } from "./components/FocusTimer";
 
@@ -358,6 +359,7 @@ export default function App() {
                 />
               )}
             </AnimatePresence>
+            <CurrentAffairs />
             <footer>
               <span className="footer-note">
                 A little less unfamiliar. Every day.

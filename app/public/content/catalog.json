@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "subjects": [
+    {
+      "id": "gk",
+      "topics": [
+        "polity",
+        "history",
+        "geography",
+        "economy",
+        "science",
+        "environment",
+        "Karnataka",
+        "current-affairs"
+      ]
+    },
+    {
+      "id": "kannada",
+      "topics": [
+        "varnamale",
+        "sandhi",
+        "samasa",
+        "grammar",
+        "vocabulary",
+        "literature"
+      ]
+    },
+    {
+      "id": "english",
+      "topics": [
+        "grammar",
+        "vocabulary",
+        "comprehension"
+      ]
+    },
+    {
+      "id": "computer",
+      "topics": [
+        "fundamentals",
+        "office",
+        "internet",
+        "security"
+      ]
+    }
+  ],
+  "rawRecordCount": 1221,
+  "verifiedQuestionCount": 0,
+  "rawPapers": [
+    {
+      "id": "2011_FDA_GK",
+      "rawPath": "data/analysis/gk_questions_by_topic.json",
+      "recordCount": 97,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2011_FDA_GK.pdf"
+    },
+    {
+      "id": "2011_SDA_GK",
+      "rawPath": "data/analysis/gk_questions_by_topic.json",
+      "recordCount": 76,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2011_SDA_GK.pdf"
+    },
+    {
+      "id": "2018_FDA_GK",
+      "rawPath": "data/analysis/gk_questions_by_topic.json",
+      "recordCount": 99,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2018_FDA_GK.pdf"
+    },
+    {
+      "id": "2018_SDA_GK",
+      "rawPath": "data/analysis/gk_questions_by_topic.json",
+      "recordCount": 100,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2018_SDA_GK.pdf"
+    },
+    {
+      "id": "2019_FDA_GK",
+      "rawPath": "data/analysis/gk_questions_by_topic.json",
+      "recordCount": 100,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2019_FDA_GK.pdf"
+    },
+    {
+      "id": "2019_SDA_GK",
+      "rawPath": "data/analysis/gk_questions_by_topic.json",
+      "recordCount": 99,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2019_SDA_GK.pdf"
+    },
+    {
+      "id": "2021_FDA_GK_English",
+      "rawPath": "data/analysis/gk_questions_by_topic.json",
+      "recordCount": 81,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2021_FDA_GK_English.pdf"
+    },
+    {
+      "id": "2023_SDA_Paper1_GK",
+      "rawPath": "data/analysis/gk_questions_by_topic.json",
+      "recordCount": 60,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2023_SDA_Paper1_GK.pdf"
+    },
+    {
+      "id": "2011_FDA_Kannada_Language",
+      "rawPath": "data/analysis/kannada_questions_by_topic.json",
+      "recordCount": 83,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2011_FDA_Kannada_Language.pdf"
+    },
+    {
+      "id": "2011_SDA_Kannada_Language",
+      "rawPath": "data/analysis/kannada_questions_by_topic.json",
+      "recordCount": 100,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2011_SDA_Kannada_Language.pdf"
+    },
+    {
+      "id": "2018_FDA_Languages",
+      "rawPath": "data/analysis/kannada_questions_by_topic.json",
+      "recordCount": 97,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2018_FDA_Languages.pdf"
+    },
+    {
+      "id": "2019_FDA_Kannada_English",
+      "rawPath": "data/analysis/kannada_questions_by_topic.json",
+      "recordCount": 85,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2019_FDA_Kannada_English.pdf"
+    },
+    {
+      "id": "2019_SDA_Kannada_English",
+      "rawPath": "data/analysis/kannada_questions_by_topic.json",
+      "recordCount": 85,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2019_SDA_Kannada_English.pdf"
+    },
+    {
+      "id": "2021_FDA_General_Kannada",
+      "rawPath": "data/analysis/kannada_questions_by_topic.json",
+      "recordCount": 56,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2021_FDA_General_Kannada.pdf"
+    },
+    {
+      "id": "2023_SDA_Paper2_Languages",
+      "rawPath": "data/analysis/kannada_questions_by_topic.json",
+      "recordCount": 3,
+      "status": "needs-ocr-and-answer-review",
+      "sourcePdf": "papers/2023_SDA_Paper2_Languages.pdf"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "kannada-varnamale",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "title": "ವರ್ಣಮಾಲೆ: three alphabet families",
+      "path": "/content/lessons/kannada/varnamale.json",
+      "status": "authored-from-user-notes"
+    }
+  ],
+  "questionBundles": [],
+  "currentAffairsIndex": "/content/current-affairs/index.json"
+}

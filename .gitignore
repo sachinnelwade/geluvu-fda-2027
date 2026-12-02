@@ -7,3 +7,5 @@ dist/
 .firebase/
 *-debug.log*
 output/
+__pycache__/
+*.pyc

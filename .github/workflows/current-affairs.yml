@@ -1,0 +1,40 @@
+name: Daily current affairs
+on:
+  schedule:
+    # 03:30 UTC = 09:00 Asia/Kolkata. GitHub can delay scheduled starts.
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: geluvu-daily-current-affairs
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check agent validation
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Research and validate the daily brief
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.GELUVU }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6.1-terra' }}
+        run: python scripts/current_affairs.py
+      - name: Save content only
+        run: |
+          git add app/public/content/current-affairs/
+          if git diff --cached --quiet; then
+            echo 'No new daily pack to commit.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'content: add daily current affairs brief'
+          git push origin HEAD:main

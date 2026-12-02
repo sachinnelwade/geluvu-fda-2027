@@ -2,66 +2,102 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { Icon } from "./Icon";
 
-const groups = [
-  {
-    name: "ಸ್ವರ",
-    english: "Vowels",
-    count: 13,
-    example: "ಅ ಆ ಇ ಈ ಉ ಊ ಋ ಎ ಏ ಐ ಒ ಓ ಔ",
-    color: "#ffac87",
-  },
-  {
-    name: "ಯೋಗವಾಹ",
-    english: "Yogavaha",
-    count: 2,
-    example: "ಂ  ಃ",
-    color: "#c3b7f2",
-  },
-  {
-    name: "ವ್ಯಂಜನ",
-    english: "Consonants",
-    count: 34,
-    example: "ಕ ಖ ಗ ಘ ಙ · ಚ ಛ ಜ ಝ ಞ · …",
-    color: "#bfd49d",
-  },
-];
 const stages = ["Notice", "Rebuild", "Recall", "Reconnect"];
-const questions = [
-  {
-    stem: "13 vowels. 34 consonants. What completes the 49-letter alphabet?",
-    options: [
-      "Two more vowels",
-      "Two yogavaha",
-      "Two more consonants",
-      "Two compound letters",
-    ],
-    answer: 1,
-    why: "13 + 34 = 47. The remaining two are ಯೋಗವಾಹ: ಂ and ಃ. They form their own group in this 49-letter classification.",
-    wrong: [
-      "Adding them to the vowels would make 15. In this classification, vowels remain 13.",
-      "",
-      "Consonants remain 34. The two missing signs belong to a separate group.",
-      "Compound letters combine consonants; they are not the two signs counted here.",
-    ],
-  },
-  {
-    stem: "A learner counts only ಸ್ವರ and ವ್ಯಂಜನ and gets 47. Which group did they leave out?",
-    options: [
-      "The 13 vowels",
-      "The 34 consonants",
-      "The 2 yogavaha",
-      "The compound letters",
-    ],
-    answer: 2,
-    why: "They counted 13 ಸ್ವರ + 34 ವ್ಯಂಜನ = 47, leaving out the 2 ಯೋಗವಾಹ. The complete structure is 13 + 2 + 34 = 49.",
-    wrong: [
-      "The learner already counted the vowels. Look for the group outside vowels and consonants.",
-      "The learner already counted the consonants. Look for the third group.",
-      "",
-      "Compound letters do not account for the missing two in this classification.",
-    ],
-  },
-];
+type Group = {
+  name: string;
+  english: string;
+  count: number;
+  example: string;
+  color: string;
+};
+type Question = {
+  stem: string;
+  options: string[];
+  answer: number;
+  why: string;
+  wrong: string[];
+};
+type Lesson = { id: string; groups: Group[]; questions: Question[] };
+type JourneyProps = {
+  paused: boolean;
+  onClose: (evidence?: {
+    correct: number;
+    total: number;
+    confidentErrors: number;
+  }) => void;
+};
+
+export function StudyJourney(props: JourneyProps) {
+  const [lesson, setLesson] = useState<Lesson | null>(null),
+    [failed, setFailed] = useState(false);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/content/lessons/kannada/varnamale.json", {
+      signal: controller.signal,
+    })
+      .then((r) => {
+        if (!r.ok) throw new Error("Lesson unavailable");
+        return r.json();
+      })
+      .then((data) => {
+        if (
+          data.id !== "kannada-varnamale" ||
+          !Array.isArray(data.groups) ||
+          data.groups.length !== 3 ||
+          !data.groups.every(
+            (g: Group, i: number) =>
+              g.count === [13, 2, 34][i] &&
+              typeof g.name === "string" &&
+              typeof g.english === "string" &&
+              typeof g.example === "string" &&
+              /^#[a-f0-9]{6}$/i.test(g.color),
+          ) ||
+          !Array.isArray(data.questions) ||
+          data.questions.length !== 2 ||
+          !data.questions.every(
+            (q: Question) =>
+              typeof q.stem === "string" &&
+              Array.isArray(q.options) &&
+              q.options.length === 4 &&
+              q.options.every((o) => typeof o === "string") &&
+              Number.isInteger(q.answer) &&
+              q.answer >= 0 &&
+              q.answer < 4 &&
+              typeof q.why === "string" &&
+              Array.isArray(q.wrong) &&
+              q.wrong.length === 4 &&
+              q.wrong.every((w) => typeof w === "string"),
+          )
+        )
+          throw new Error("Invalid lesson data");
+        setLesson(data);
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setFailed(true);
+      });
+    return () => controller.abort();
+  }, []);
+  if (!lesson)
+    return (
+      <div
+        className="study-journey lesson-loading"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Loading Kannada lesson"
+      >
+        <p role="status">
+          {failed
+            ? "The lesson could not be loaded. Return to the field and try again."
+            : "Opening your Kannada lesson…"}
+        </p>
+        <button className="text-button" onClick={() => props.onClose()}>
+          Back to the field
+        </button>
+      </div>
+    );
+  return <LearningSession {...props} lesson={lesson} />;
+}
+
 type Attempt = { correct: boolean; confidence: number };
 
 function ConfidenceDial({
@@ -140,10 +176,12 @@ function ConfidenceDial({
   );
 }
 
-export function StudyJourney({
+function LearningSession({
   onClose,
   paused,
+  lesson,
 }: {
+  lesson: Lesson;
   onClose: (evidence?: {
     correct: number;
     total: number;
@@ -151,6 +189,7 @@ export function StudyJourney({
   }) => void;
   paused: boolean;
 }) {
+  const { groups, questions } = lesson;
   const [stage, setStage] = useState(0),
     [slot, setSlot] = useState(0),
     [placed, setPlaced] = useState<(number | null)[]>([null, null, null]),

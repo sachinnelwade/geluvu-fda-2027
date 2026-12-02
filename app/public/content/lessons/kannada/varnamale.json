@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "kannada-varnamale",
+  "title": "ವರ್ಣಮಾಲೆ: three alphabet families",
+  "subject": "kannada",
+  "topic": "varnamale",
+  "language": "en-kn",
+  "status": "authored-from-user-notes",
+  "source": "notes/kannada-01-varnamale.md",
+  "scope": "The 49-letter classification in the supplied lesson. Historical classifications differ.",
+  "groups": [
+    {
+      "name": "ಸ್ವರ",
+      "english": "Vowels",
+      "count": 13,
+      "example": "ಅ ಆ ಇ ಈ ಉ ಊ ಋ ಎ ಏ ಐ ಒ ಓ ಔ",
+      "color": "#ffac87"
+    },
+    {
+      "name": "ಯೋಗವಾಹ",
+      "english": "Yogavaha",
+      "count": 2,
+      "example": "ಂ  ಃ",
+      "color": "#c3b7f2"
+    },
+    {
+      "name": "ವ್ಯಂಜನ",
+      "english": "Consonants",
+      "count": 34,
+      "example": "ಕ ಖ ಗ ಘ ಙ · ಚ ಛ ಜ ಝ ಞ · …",
+      "color": "#bfd49d"
+    }
+  ],
+  "questions": [
+    {
+      "stem": "13 vowels. 34 consonants. What completes the 49-letter alphabet?",
+      "options": [
+        "Two more vowels",
+        "Two yogavaha",
+        "Two more consonants",
+        "Two compound letters"
+      ],
+      "answer": 1,
+      "why": "13 + 34 = 47. The remaining two are ಯೋಗವಾಹ: ಂ and ಃ. They form their own group in this 49-letter classification.",
+      "wrong": [
+        "Adding them to the vowels would make 15. In this classification, vowels remain 13.",
+        "",
+        "Consonants remain 34. The two missing signs belong to a separate group.",
+        "Compound letters combine consonants; they are not the two signs counted here."
+      ]
+    },
+    {
+      "stem": "A learner counts only ಸ್ವರ and ವ್ಯಂಜನ and gets 47. Which group did they leave out?",
+      "options": [
+        "The 13 vowels",
+        "The 34 consonants",
+        "The 2 yogavaha",
+        "The compound letters"
+      ],
+      "answer": 2,
+      "why": "They counted 13 ಸ್ವರ + 34 ವ್ಯಂಜನ = 47, leaving out the 2 ಯೋಗವಾಹ. The complete structure is 13 + 2 + 34 = 49.",
+      "wrong": [
+        "The learner already counted the vowels. Look for the group outside vowels and consonants.",
+        "The learner already counted the consonants. Look for the third group.",
+        "",
+        "Compound letters do not account for the missing two in this classification."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+"""Inventory raw OCR separately from material ready for learners; never invent answer keys."""
+import json
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+raw = []
+for path in sorted((ROOT/'data/analysis').glob('*.json')):
+    papers = json.loads(path.read_text())
+    for paper, questions in papers.items():
+        raw.append({'id': paper, 'rawPath': str(path.relative_to(ROOT)), 'recordCount': len(questions), 'status': 'needs-ocr-and-answer-review', 'sourcePdf': f'papers/{paper}.pdf'})
+catalog = {
+    'schemaVersion': 1,
+    'subjects': [
+        {'id':'gk', 'topics':['polity','history','geography','economy','science','environment','Karnataka','current-affairs']},
+        {'id':'kannada', 'topics':['varnamale','sandhi','samasa','grammar','vocabulary','literature']},
+        {'id':'english', 'topics':['grammar','vocabulary','comprehension']},
+        {'id':'computer', 'topics':['fundamentals','office','internet','security']},
+    ],
+    'rawRecordCount': sum(p['recordCount'] for p in raw),
+    'verifiedQuestionCount': 0,
+    'rawPapers': raw,
+    'lessons': [{'id':'kannada-varnamale', 'subject':'kannada', 'topic':'varnamale', 'title':'ವರ್ಣಮಾಲೆ: three alphabet families', 'path':'/content/lessons/kannada/varnamale.json', 'status':'authored-from-user-notes'}],
+    'questionBundles': [],
+    'currentAffairsIndex': '/content/current-affairs/index.json',
+}
+out=ROOT/'app/public/content/catalog.json'
+out.parent.mkdir(parents=True,exist_ok=True)
+out.write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n')
+print(f"Catalogued {catalog['rawRecordCount']} raw records; no unverified questions published.")

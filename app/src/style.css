@@ -2806,3 +2806,174 @@ footer > span:last-child {
     line-height: 1.8;
   }
 }
+.daily-brief {
+  border-top: 1px solid var(--line);
+  padding: 35px 0 45px;
+}
+.brief-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.brief-heading h2 {
+  font:
+    400 29px/1.3 Manrope,
+    sans-serif;
+  letter-spacing: -1px;
+  margin: 15px 0 0;
+}
+.brief-heading h2 em {
+  font-family: Georgia, serif;
+  color: #e2c09f;
+}
+.brief-schedule {
+  font:
+    italic 14px Georgia,
+    serif;
+  color: #b5bda9;
+  white-space: nowrap;
+}
+.brief-empty {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 30px 0 10px;
+}
+.brief-orbit {
+  font:
+    60px Georgia,
+    serif;
+  color: #a7ad89;
+}
+.brief-empty h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+.brief-empty p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #a2ad99;
+  max-width: 650px;
+  margin: 0;
+}
+.brief-note {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #a8b29e;
+}
+.brief-stories {
+  margin-top: 22px;
+}
+.brief-stories article {
+  border-top: 1px solid #3c4338;
+}
+.brief-story-toggle {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 22px;
+  text-align: left;
+  border: 0;
+  background: none;
+  padding: 20px 0;
+}
+.brief-story-toggle > span:first-child {
+  font-size: 12px;
+  color: #c2b59a;
+  min-width: 85px;
+}
+.brief-story-toggle strong {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.brief-story-toggle > span:last-child {
+  margin-left: auto;
+  font-size: 22px;
+  color: #dbb38e;
+}
+.brief-story-body {
+  padding: 0 0 25px 107px;
+  color: #c2ccba;
+  font-size: 15px;
+  line-height: 1.9;
+}
+.brief-story-body p {
+  margin: 0 0 14px;
+}
+.brief-story-body ul {
+  padding-left: 20px;
+}
+.brief-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.brief-sources a {
+  color: #eac2a0;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.quiet-mode .daily-brief {
+  display: none;
+}
+@media (max-width: 600px) {
+  .brief-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .brief-heading h2 {
+    font-size: 26px;
+  }
+  .brief-schedule {
+    font-size: 13px;
+  }
+  .brief-empty {
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .brief-orbit {
+    font-size: 42px;
+  }
+  .brief-empty p {
+    font-size: 13px;
+  }
+  .brief-story-toggle {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .brief-story-toggle strong {
+    font-size: 15px;
+    order: 2;
+    width: 90%;
+  }
+  .brief-story-body {
+    padding-left: 0;
+    font-size: 14px;
+  }
+  .brief-story-toggle > span:last-child {
+    order: 1;
+  }
+  .daily-brief {
+    padding-top: 28px;
+  }
+}
+.lesson-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  gap: 20px;
+}
+.lesson-loading p {
+  max-width: 480px;
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: center;
+  color: #bbc6af;
+}

@@ -1,0 +1,6 @@
+{
+  "officialDomains": ["pib.gov.in", "karnataka.gov.in", "rbi.org.in", "isro.gov.in", "eci.gov.in", "mospi.gov.in", "mea.gov.in", "presidentofindia.gov.in", "india.gov.in", "sansad.in", "indiacode.nic.in"],
+  "categories": ["Karnataka", "Polity", "Economy", "Science", "Environment", "History and culture", "International", "Awards and sports"],
+  "timezone": "Asia/Kolkata",
+  "maxDailyItems": 8
+}
