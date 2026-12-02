@@ -1784,3 +1784,1025 @@ footer > span:last-child {
     animation: none;
   }
 }
+/* The Kannada sequence opens out of the field, then settles around the work. */
+.study-journey {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #121615;
+  color: #eeeade;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  outline: none;
+  --orange: #f8b287;
+  background-image: radial-gradient(
+    ellipse at 80% 30%,
+    #9273560b,
+    transparent 55%
+  );
+}
+.journey-header {
+  max-width: 1440px;
+  margin: auto;
+  padding: 28px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #333b35;
+  gap: 20px;
+}
+.journey-brand {
+  background: none;
+  border: 0;
+  font:
+    800 26px Manrope,
+    sans-serif;
+  letter-spacing: -1px;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.journey-brand span {
+  font:
+    13px "Noto Sans Kannada",
+    sans-serif;
+  color: #b4b6a7;
+}
+.journey-edition {
+  font:
+    italic 16px Georgia,
+    serif;
+  color: #a8b19f;
+}
+.journey-close {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  border: 0;
+  color: #bbc1b2;
+  font-size: 13px;
+}
+.journey-close svg {
+  width: 17px;
+  height: 17px;
+}
+.journey-close:hover {
+  color: white;
+}
+.journey-progress {
+  max-width: 1020px;
+  margin: 28px auto 0;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  padding-top: 18px;
+  gap: 12px;
+  color: #838e7e;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.journey-progress > span > span {
+  margin-left: 9px;
+}
+.journey-progress > span.current {
+  color: #f5bb94;
+}
+.journey-progress > span.complete {
+  color: #b8cda4;
+}
+.journey-progress-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #3c473c;
+}
+.journey-progress-line > span {
+  display: block;
+  height: 2px;
+  background: #e5b38b;
+}
+.study-journey .journey-body {
+  max-width: 1020px;
+  padding: 55px 0 50px;
+  margin: auto;
+  min-height: calc(100dvh - 255px);
+}
+.journey-kicker {
+  font-size: 11px;
+  letter-spacing: 1.8px;
+  color: #b3bbab;
+  margin: 0 0 22px;
+}
+.study-journey h1 {
+  white-space: normal;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(42px, 4.8vw, 67px);
+  font-weight: 400;
+  letter-spacing: -2.7px;
+  line-height: 1.12;
+  margin: 0 0 26px;
+  outline: none;
+}
+.study-journey h1 em {
+  font-family: Georgia, serif;
+  color: #edb997;
+  letter-spacing: -2px;
+}
+.lesson-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+.lesson-intro > div > p:not(.journey-kicker) {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #abb4a4;
+  margin: 0 0 30px;
+}
+.letter-scene {
+  position: relative;
+  height: 365px;
+  display: grid;
+  place-items: center;
+}
+.letter-orbits {
+  position: absolute;
+  inset: 0;
+}
+.letter-orbits > span {
+  position: absolute;
+  border: 1px solid;
+  border-radius: 42% 58% 60% 40%/55% 47% 53% 45%;
+  transform: rotate(15deg);
+}
+.hero-letter {
+  font-family: "Noto Sans Kannada", sans-serif;
+  color: #f1c3a2;
+  font-size: 145px;
+  line-height: 1.6;
+  text-shadow: 0 0 80px #f4b89028;
+}
+.letter-caption {
+  position: absolute;
+  bottom: 65px;
+  font:
+    italic 13px Georgia,
+    serif;
+  color: #a6afa0;
+}
+.orbit-label {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #171d19;
+  padding: 9px 12px;
+  border: 1px solid #42473c;
+  border-radius: 2px;
+  font:
+    18px Georgia,
+    serif;
+  box-shadow: 0 6px 30px #0003;
+}
+.orbit-label > span {
+  font:
+    13px "Noto Sans Kannada",
+    sans-serif;
+}
+.label-vowel {
+  top: 38px;
+  left: 0;
+  color: #f4b191;
+}
+.label-yoga {
+  right: 0;
+  top: 140px;
+  color: #c3b7f2;
+}
+.label-consonant {
+  bottom: 35px;
+  left: 5px;
+  color: #bfd49d;
+}
+.letter-families {
+  margin-top: 38px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-block: 1px solid #354033;
+}
+.letter-families article {
+  position: relative;
+  padding: 25px 28px;
+  border-right: 1px solid #354033;
+}
+.letter-families article:first-child {
+  padding-left: 0;
+}
+.letter-families article:last-child {
+  border-right: 0;
+}
+.family-count {
+  font:
+    38px Manrope,
+    sans-serif;
+  position: absolute;
+  right: 25px;
+  top: 22px;
+  letter-spacing: -1px;
+}
+.letter-families h2 {
+  font:
+    20px "Noto Sans Kannada",
+    sans-serif;
+  margin: 0 0 4px;
+  color: #e1e8d8;
+}
+.letter-families article > span:not(.family-count) {
+  font-size: 13px;
+  color: #a3af9b;
+}
+.letter-families p {
+  font:
+    14px/2 "Noto Sans Kannada",
+    sans-serif;
+  color: #b5bea8;
+  margin: 20px 0 0;
+  max-width: 240px;
+}
+.lesson-source {
+  color: #939f8d;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 18px;
+}
+.journey-description {
+  color: #a8b59f;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 30px;
+}
+.rebuild-slots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 40px;
+}
+.rebuild-slot {
+  text-align: left;
+  padding: 24px;
+  background: #1a211b;
+  border: 1px solid #485241;
+  border-radius: 3px;
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+.rebuild-slot > span:first-child {
+  font:
+    21px "Noto Sans Kannada",
+    sans-serif;
+}
+.rebuild-slot > small {
+  color: #a4b29c;
+  font-size: 13px;
+  margin-top: 5px;
+}
+.rebuild-slot > strong {
+  font:
+    52px Manrope,
+    sans-serif;
+  line-height: 1.4;
+  margin-top: 20px;
+}
+.rebuild-slot.selected {
+  border-color: #e7b28d;
+  background: #2b2b22;
+}
+.slot-instruction {
+  font-size: 12px;
+  color: #a6b19c;
+  margin-top: auto;
+  padding-top: 8px;
+}
+.rebuild-slot.right {
+  border-color: #b7cc9e;
+}
+.rebuild-slot.wrong {
+  border-color: #d6907f;
+}
+.number-bank {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 32px 0;
+}
+.number-bank button {
+  font:
+    26px Manrope,
+    sans-serif;
+  min-width: 75px;
+  height: 65px;
+  border: 1px solid #847359;
+  background: #2a2a20;
+  color: #f1c8a5;
+  border-radius: 3px;
+}
+.number-bank button:hover {
+  background: #403c29;
+}
+.rebuild-response {
+  min-height: 50px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #c4c9ad;
+  padding: 0 10px;
+}
+.journey-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #354033;
+  padding-top: 27px;
+  margin-top: 15px;
+}
+.study-journey .primary-button:disabled {
+  opacity: 0.35;
+  transform: none;
+}
+.journey-footer {
+  max-width: 1020px;
+  margin: auto;
+  border-top: 1px solid #354033;
+  padding: 22px 0 28px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #9aa68f;
+}
+.journey-footer > span:first-child {
+  font:
+    italic 16px Georgia,
+    serif;
+}
+.journey-footer > span:last-child {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+.recall-stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.round-marker {
+  font:
+    15px Georgia,
+    serif;
+  color: #b2bca6;
+}
+.study-journey .recall-stem {
+  max-width: 850px;
+  font-size: clamp(30px, 3.5vw, 48px);
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+}
+.journey-question-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  margin-top: 38px;
+  align-items: start;
+}
+.journey-answers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.journey-answer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 67px;
+  padding: 18px 20px;
+  font-size: 16px;
+  text-align: left;
+  border: 1px solid #485341;
+  background: #1c231c;
+  border-radius: 3px;
+}
+.journey-answer > span:first-child {
+  color: #a4ad97;
+  font:
+    15px Georgia,
+    serif;
+}
+.journey-answer.selected {
+  border-color: #e6b086;
+  background: #382f24;
+}
+.journey-answer.right {
+  border-color: #b3ce97;
+  background: #283a27;
+}
+.journey-answer.wrong {
+  border-color: #d79b88;
+  background: #3b2b23;
+}
+.answer-result {
+  margin-left: auto;
+}
+.confidence-panel {
+  min-width: 0;
+}
+.certainty-instrument {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.dial {
+  width: 180px;
+  height: 145px;
+  position: relative;
+  margin-top: -12px;
+}
+.dial svg {
+  width: 180px;
+  height: 120px;
+  overflow: visible;
+}
+.dial > span {
+  position: absolute;
+  inset: 80px 0 auto;
+  text-align: center;
+  font:
+    27px Manrope,
+    sans-serif;
+  color: #edc9a3;
+}
+.dial small {
+  display: block;
+  font:
+    9px "DM Sans",
+    sans-serif;
+  letter-spacing: 1.8px;
+  color: #a6b29c;
+  margin-top: 4px;
+}
+.certainty-control {
+  width: 100%;
+  margin-top: 8px;
+}
+.certainty-control label {
+  font-size: 16px;
+  color: #e0e5d3;
+}
+.certainty-control p {
+  font-size: 13px;
+  color: #9eac94;
+  line-height: 1.7;
+  margin: 5px 0 18px;
+}
+.certainty-control input {
+  width: 100%;
+  accent-color: #efb98f;
+  cursor: pointer;
+  height: 25px;
+}
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.range-labels button {
+  background: none;
+  border: 0;
+  color: #a8b59b;
+  font-size: 12px;
+  padding: 8px 0;
+}
+.range-labels button:hover {
+  color: #f8c8a5;
+}
+.confidence-panel > .primary-button {
+  margin-top: 23px;
+  width: 100%;
+  justify-content: center;
+}
+.certainty-footnote {
+  font:
+    italic 13px/1.5 Georgia,
+    serif;
+  color: #a8b39b;
+  text-align: center;
+  margin: 15px 0;
+}
+.reasoning-panel {
+  border-left: 1px solid #9aad83;
+  padding-left: 26px;
+}
+.reasoning-panel.wrong {
+  border-color: #df9d7f;
+}
+.reasoning-panel h2 {
+  font:
+    30px/1.2 Georgia,
+    serif;
+  color: #e0d9bd;
+  margin: 15px 0;
+}
+.reasoning-panel > p:not(.journey-kicker) {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #c1cbb3;
+}
+.reasoning-panel .journey-kicker {
+  font-size: 10px;
+  line-height: 1.8;
+}
+.reasoning-symbol {
+  float: right;
+  font-size: 35px;
+  color: #e7bd90;
+}
+.reasoning-panel .divergence {
+  color: #edc2a3 !important;
+  border-bottom: 1px solid #4b4938;
+  padding-bottom: 16px;
+}
+.calibration-note {
+  margin: 23px 0;
+  padding: 15px;
+  background: #ffffff05;
+  border: 1px solid #424c39;
+}
+.calibration-note strong {
+  font-size: 13px;
+  color: #d6d9bb;
+}
+.calibration-note p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #a5b197;
+  margin: 8px 0 0;
+}
+.journey-complete {
+  text-align: center;
+}
+.study-journey .journey-complete {
+  max-width: 720px;
+}
+.journey-complete .primary-button {
+  margin: 25px auto 0;
+}
+.journey-complete > p:not(.journey-kicker) {
+  color: #afbda1;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.completed-glyph {
+  font:
+    75px/1.6 "Noto Sans Kannada",
+    sans-serif;
+  color: #f4c49b;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 18px;
+}
+.completed-glyph > span {
+  position: absolute;
+  right: -20px;
+  top: 0;
+  font-size: 29px;
+  color: #c1d69d;
+}
+.completion-equation {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 32px 0;
+}
+.completion-equation > span {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 85px;
+}
+.completion-equation strong {
+  font:
+    40px Manrope,
+    sans-serif;
+}
+.completion-equation small {
+  font:
+    12px "Noto Sans Kannada",
+    sans-serif;
+  color: #b4bea7;
+  margin-top: 8px;
+}
+.completion-equation i {
+  position: absolute;
+  left: -22px;
+  top: 14px;
+  font:
+    20px Georgia,
+    serif;
+  color: #818e78;
+}
+.session-evidence {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-block: 1px solid #3c4836;
+  padding: 23px 0;
+  margin-top: 35px;
+}
+.session-evidence > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.session-evidence > div:first-child {
+  border-right: 1px solid #3c4836;
+}
+.session-evidence strong {
+  font:
+    32px Manrope,
+    sans-serif;
+  color: #d3e2bd;
+}
+.session-evidence span {
+  font-size: 12px;
+  color: #aebba0;
+}
+.journey-complete .completion-note {
+  font-size: 13px !important;
+  max-width: 550px;
+  margin: 20px auto;
+}
+.exit-scrim {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  background: #080d0be8;
+  backdrop-filter: blur(8px);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.exit-card {
+  max-width: 440px;
+  padding: 32px;
+  border: 1px solid #6b725b;
+  background: #20291e;
+}
+.exit-card h2 {
+  font:
+    31px Georgia,
+    serif;
+  margin: 0 0 15px;
+}
+.exit-card p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #b3c1a5;
+}
+.exit-card > div {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  margin-top: 24px;
+}
+.study-journey ~ * {
+  pointer-events: none;
+}
+@media (max-width: 1150px) {
+  .study-journey .journey-body,
+  .journey-progress,
+  .journey-footer {
+    margin-left: 45px;
+    margin-right: 45px;
+  }
+  .lesson-intro {
+    gap: 20px;
+  }
+  .letter-scene {
+    height: 330px;
+  }
+  .journey-question-grid {
+    gap: 32px;
+  }
+}
+@media (max-width: 750px) {
+  .journey-header {
+    padding: 22px 24px;
+  }
+  .journey-edition {
+    display: none;
+  }
+  .study-journey .journey-body,
+  .journey-progress,
+  .journey-footer {
+    margin-left: 24px;
+    margin-right: 24px;
+  }
+  .study-journey .journey-body {
+    padding-top: 35px;
+  }
+  .lesson-intro {
+    grid-template-columns: 1fr 1fr;
+  }
+  .study-journey h1 {
+    font-size: 44px;
+    letter-spacing: -2px;
+  }
+  .lesson-intro > div > p:not(.journey-kicker) {
+    font-size: 14px;
+  }
+  .letter-scene {
+    height: 270px;
+  }
+  .hero-letter {
+    font-size: 100px;
+  }
+  .letter-caption {
+    bottom: 35px;
+  }
+  .orbit-label {
+    font-size: 14px;
+    padding: 7px 8px;
+  }
+  .orbit-label > span {
+    font-size: 10px;
+  }
+  .label-vowel {
+    left: -10px;
+    top: 20px;
+  }
+  .label-yoga {
+    top: 120px;
+    right: -10px;
+  }
+  .label-consonant {
+    bottom: 15px;
+    left: -10px;
+  }
+  .letter-families article {
+    padding: 22px 16px;
+  }
+  .family-count {
+    font-size: 30px;
+    position: static;
+    display: block;
+    margin-bottom: 18px;
+  }
+  .letter-families h2 {
+    font-size: 17px;
+  }
+  .journey-question-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .confidence-panel {
+    max-width: none;
+  }
+  .certainty-instrument {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 20px;
+  }
+  .certainty-control {
+    margin-top: 0;
+  }
+  .confidence-panel > .primary-button {
+    margin-top: 20px;
+  }
+  .journey-footer {
+    flex-direction: column;
+    gap: 14px;
+  }
+  .rebuild-slot {
+    padding: 18px;
+    min-height: 210px;
+  }
+  .rebuild-slot > span:first-child {
+    font-size: 17px;
+  }
+  .slot-instruction {
+    font-size: 11px;
+  }
+  .reasoning-panel {
+    margin-top: 0;
+  }
+  .journey-progress {
+    font-size: 11px;
+  }
+  .journey-kicker {
+    font-size: 10px;
+    line-height: 1.8;
+  }
+}
+@media (max-width: 500px) {
+  .journey-header {
+    padding: 19px 20px;
+  }
+  .journey-brand {
+    font-size: 23px;
+  }
+  .journey-brand span {
+    display: none;
+  }
+  .journey-close {
+    font-size: 12px;
+    gap: 8px;
+  }
+  .journey-progress,
+  .study-journey .journey-body,
+  .journey-footer {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .journey-progress > span > span {
+    margin-left: 3px;
+    font-size: 10px;
+  }
+  .journey-progress {
+    gap: 7px;
+    font-size: 10px;
+    margin-top: 22px;
+  }
+  .lesson-intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .study-journey h1 {
+    font-size: 44px;
+  }
+  .lesson-intro h1 br:first-of-type {
+    display: none;
+  }
+  .letter-scene {
+    height: 280px;
+    max-width: 330px;
+    width: 100%;
+    margin: auto;
+  }
+  .hero-letter {
+    font-size: 115px;
+  }
+  .label-vowel {
+    left: 0;
+  }
+  .label-yoga {
+    right: 0;
+  }
+  .label-consonant {
+    left: 0;
+  }
+  .letter-families {
+    margin-top: 25px;
+  }
+  .letter-families article {
+    padding: 17px 10px;
+  }
+  .letter-families h2 {
+    font-size: 14px;
+  }
+  .letter-families article > span:not(.family-count) {
+    font-size: 11px;
+  }
+  .letter-families p {
+    font-size: 12px;
+    line-height: 2.2;
+    margin-top: 13px;
+  }
+  .family-count {
+    font-size: 28px;
+    margin-bottom: 14px;
+  }
+  .lesson-source {
+    font-size: 11px;
+  }
+  .rebuild-slots {
+    gap: 8px;
+    margin-top: 25px;
+  }
+  .rebuild-slot {
+    padding: 15px 9px;
+    min-height: 190px;
+  }
+  .rebuild-slot > span:first-child {
+    font-size: 14px;
+  }
+  .rebuild-slot > small {
+    font-size: 10px;
+  }
+  .rebuild-slot > strong {
+    font-size: 38px;
+    margin-top: 17px;
+  }
+  .slot-instruction {
+    font-size: 10px;
+    line-height: 1.6;
+  }
+  .number-bank {
+    gap: 14px;
+    margin: 25px 0;
+  }
+  .number-bank button {
+    min-width: 68px;
+    height: 58px;
+  }
+  .journey-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 23px;
+  }
+  .journey-actions > .primary-button {
+    width: 100%;
+    justify-content: center;
+  }
+  .journey-description {
+    font-size: 14px;
+  }
+  .rebuild-response {
+    font-size: 13px;
+    text-align: left;
+  }
+  .study-journey .recall-stem {
+    font-size: 31px;
+    letter-spacing: -1px;
+    line-height: 1.3;
+  }
+  .journey-question-grid {
+    margin-top: 25px;
+  }
+  .journey-answer {
+    font-size: 14px;
+    padding: 16px;
+    min-height: 60px;
+    gap: 13px;
+  }
+  .certainty-instrument {
+    display: flex;
+    gap: 0;
+  }
+  .dial {
+    margin-top: 0;
+  }
+  .certainty-control {
+    margin-top: 10px;
+  }
+  .reasoning-panel {
+    padding-left: 18px;
+  }
+  .reasoning-panel h2 {
+    font-size: 28px;
+  }
+  .reasoning-panel > p:not(.journey-kicker) {
+    font-size: 14px;
+  }
+  .completion-equation {
+    gap: 22px;
+  }
+  .completion-equation > span {
+    min-width: 55px;
+  }
+  .completion-equation strong {
+    font-size: 32px;
+  }
+  .completion-equation small {
+    font-size: 10px;
+  }
+  .completion-equation i {
+    left: -15px;
+    font-size: 17px;
+  }
+  .session-evidence span {
+    font-size: 11px;
+    line-height: 1.6;
+    padding: 0 10px;
+  }
+  .session-evidence strong {
+    font-size: 28px;
+  }
+  .exit-card {
+    padding: 25px;
+  }
+  .exit-card > div {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .journey-footer > span:last-child {
+    font-size: 9px;
+    line-height: 1.8;
+  }
+}

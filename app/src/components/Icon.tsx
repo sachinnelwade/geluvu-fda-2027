@@ -1,5 +1,6 @@
 export function Icon({ name }: { name: string }) {
   const paths: Record<string, React.ReactNode> = {
+    close: <path d="m6 6 12 12M6 18 18 6" />,
     home: (
       <>
         <path d="M3 10 12 3l9 7v10H3Z" />

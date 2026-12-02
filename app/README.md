@@ -64,3 +64,23 @@ interval ticks. Motion handles entry, exit, selection, and feedback transitions.
 The header pauses ambient motion. System reduced-motion preferences disable
 continuous movement and parallax. The canvas skips drawing while offscreen or
 while the document is hidden, and React effects clean up observers and timers.
+
+## Kannada learning experience
+
+The hero button opens `components/StudyJourney.tsx`, a contained four-stage sequence
+based on `notes/kannada-01-varnamale.md` and its 49-letter classification:
+
+1. Notice the three families: 13 vowels, 2 yogavaha, 34 consonants.
+2. Reconstruct their counts with accessible family and number buttons.
+3. Answer a recall question and explicitly record confidence on a 0–100 dial.
+4. Apply the distinction to a new question, then review actual session evidence.
+
+Incorrect reconstructions must be corrected before advancing. Recall feedback
+explains the selected distractor and flags confident errors. Completion returns
+the two-question result to the dashboard and settles ambient motion; the 190/200
+target remains separate from these results. Lesson attempts reset on exit, and
+all evidence resets on refresh. Nothing is saved to Firebase.
+
+Browser QA covered a swapped-count correction, both recall outcomes, confidence
+gating, completion totals, return-to-field evidence, exit cancellation, and phone
+layout without horizontal overflow.

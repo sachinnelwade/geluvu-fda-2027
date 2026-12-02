@@ -9,6 +9,7 @@ import { subjects } from "./data";
 import { Icon } from "./components/Icon";
 import { LivingField } from "./components/LivingField";
 import { RecallRoom } from "./components/RecallRoom";
+import { StudyJourney } from "./components/StudyJourney";
 import { FocusTimer } from "./components/FocusTimer";
 
 function AnimatedTarget({ value }: { value: number }) {
@@ -27,10 +28,17 @@ function AnimatedTarget({ value }: { value: number }) {
   );
 }
 export default function App() {
+  const [learning, setLearning] = useState(false);
+  const [evidence, setEvidence] = useState<{
+    correct: number;
+    total: number;
+    confidentErrors: number;
+  } | null>(null);
+  const entryButton = useRef<HTMLButtonElement>(null);
   const [active, setActive] = useState(0),
     [quiet, setQuiet] = useState(false),
     [paused, setPaused] = useState(false),
-    [session, setSession] = useState(0),
+    [session] = useState(0),
     [pulse, setPulse] = useState(0);
   const reduced = useReducedMotion();
   const practice = useRef<HTMLElement>(null);
@@ -40,11 +48,8 @@ export default function App() {
     return () => document.body.classList.remove("quiet-mode");
   }, [quiet]);
   const start = () => {
-    setSession((s) => s + 1);
-    practice.current?.scrollIntoView({
-      behavior: still ? "instant" : "smooth",
-      block: "start",
-    });
+    setActive(0);
+    setLearning(true);
   };
   return (
     <MotionConfig reducedMotion={still ? "always" : "user"}>
@@ -52,7 +57,7 @@ export default function App() {
         className={still ? "motion-paused" : ""}
         style={{ "--accent": subjects[active].color } as CSSProperties}
       >
-        <aside className="rail" aria-label="Page sections">
+        <aside inert={learning} className="rail" aria-label="Page sections">
           <a className="brand-symbol" href="#top" aria-label="Geluvu home">
             <span />
             <span />
@@ -76,7 +81,7 @@ export default function App() {
             S
           </div>
         </aside>
-        <div className="workspace" id="top">
+        <div inert={learning} className="workspace" id="top">
           <motion.header
             className="header"
             initial={{ opacity: 0, y: -15 }}
@@ -194,13 +199,20 @@ export default function App() {
                       whileHover={{ scale: 1.025 }}
                       whileTap={{ scale: 0.96 }}
                       className="primary-button"
+                      ref={entryButton}
                       onClick={start}
                     >
                       <Icon name="spark" />
-                      Begin a focused session
+                      {evidence
+                        ? "Revisit the Kannada experience"
+                        : "Enter the Kannada experience"}
                       <span className="button-glint" />
                     </motion.button>
-                    <span>25 minutes. One meaningful step.</span>
+                    <span>
+                      {evidence
+                        ? `ವರ್ಣಮಾಲೆ explored · ${evidence.correct}/${evidence.total} recall answers correct this session`
+                        : "One concept. Four connected moments."}
+                    </span>
                   </div>
                   <div className="hero-footnote">
                     <span className="tiny-line" />
@@ -219,7 +231,7 @@ export default function App() {
                 animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
                 transition={{ duration: 1.5, delay: 0.15 }}
               >
-                <LivingField subject={active} paused={paused} />
+                <LivingField subject={active} paused={paused || learning} />
               </motion.div>
             </section>
             <section className="subjects" aria-label="Explore subject targets">
@@ -357,6 +369,23 @@ export default function App() {
             </footer>
           </main>
         </div>
+        <AnimatePresence>
+          {learning && (
+            <StudyJourney
+              onClose={(result) => {
+                if (result) {
+                  setEvidence(result);
+                  setPaused(true);
+                }
+                setLearning(false);
+                requestAnimationFrame(() =>
+                  entryButton.current?.focus({ preventScroll: true }),
+                );
+              }}
+              paused={still}
+            />
+          )}
+        </AnimatePresence>
       </div>
     </MotionConfig>
   );
