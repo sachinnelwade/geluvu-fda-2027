@@ -94,4 +94,5 @@ and desktop sizes. An error boundary provides a reload path without deleting pro
 - Firebase ownership rules and progress synchronization.
 - Reviewed past-paper question batches and complete subject coverage.
 - Full-length, verified exam mock papers.
-- An isolated hosting target and deployment pipeline for the complete application.
+- A `FIREBASE_SERVICE_ACCOUNT` secret, so the deploy workflow publishes instead
+  of skipping. Hosting itself is live; see the repository README.

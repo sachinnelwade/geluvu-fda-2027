@@ -1,0 +1,54 @@
+name: Deploy hosting
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+concurrency:
+  group: geluvu-hosting-deploy
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+        working-directory: app
+      - name: Check marking and content tests
+        run: npm test
+        working-directory: app
+      - name: Build the production bundle
+        run: npm run build
+        working-directory: app
+
+      # The secrets context is unavailable in a job-level `if`, so the
+      # credential is checked here and the deploy step is skipped without
+      # failing the run when it is absent.
+      - name: Look for a deploy credential
+        id: credential
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT" ]; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            echo '::notice::FIREBASE_SERVICE_ACCOUNT is not set, so the build was verified but nothing was deployed.'
+          fi
+
+      - name: Deploy to Firebase Hosting
+        if: steps.credential.outputs.ready == 'true'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: airbnbtest-fd0d3
+          channelId: live

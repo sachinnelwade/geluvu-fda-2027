@@ -70,7 +70,8 @@ starts. One pack per IST date is published; repeated successful runs skip the AP
 
 See `data/content/README.md` for sources, formats, review stages, checks, and the
 proposed Firebase Storage/Firestore production layout. Pull new content into the
-local checkout with `git pull --ff-only`; hosting/deployment is not configured yet.
+local checkout with `git pull --ff-only`. Published packs reach the live site
+through the deploy workflow described below.
 
 ## Study application milestone
 
@@ -85,6 +86,28 @@ queue. Lessons, saved items, history, and preferences persist in browser storage
 backup import/export is available. Current affairs support edition browsing, search,
 and bookmarks. The living field and immersive Kannada lesson remain part of the app.
 
-Cloud progress synchronization and a production hosting target have not been
-provisioned. The existing shared Firebase database and security rules were not changed.
-See `app/README.md` for architecture, validation, and the remaining production work.
+Cloud progress synchronization has not been provisioned. The existing shared
+Firebase database and security rules were not changed. See `app/README.md` for
+architecture, validation, and the remaining production work.
+
+## Hosting
+
+The app is live at https://geluvu-fda-2027.web.app on the `geluvu-fda-2027`
+Firebase Hosting site. That site is separate from the shared project's default
+`airbnbtest-fd0d3` site, which this project does not touch. `firebase.json`
+serves `app/dist`, rewrites all paths to `index.html` for the hash router,
+caches hashed assets for a year, and sends `/content/**` as `no-cache` so a new
+daily pack is picked up immediately.
+
+Deploy by hand from the repository root, after `npm run build` in `app/`:
+
+```sh
+firebase deploy --only hosting --project airbnbtest-fd0d3 --account nelwadesachin4@gmail.com
+```
+
+The **Deploy hosting** workflow builds and deploys on pushes to `main`, on
+manual dispatch, and when the daily current-affairs job commits a new pack. A
+`GITHUB_TOKEN` push raises no `push` event, so that job calls the deploy
+workflow directly rather than relying on one. Until the repository has a
+`FIREBASE_SERVICE_ACCOUNT` secret the workflow still builds and checks the app,
+then skips the deploy with a notice instead of failing.
