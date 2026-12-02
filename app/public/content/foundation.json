@@ -1,0 +1,979 @@
+{
+  "schemaVersion": 1,
+  "version": "2026-12-02.1",
+  "kind": "authored-foundation",
+  "lessons": [
+    {
+      "id": "kannada-varnamale",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "title": "ವರ್ಣಮಾಲೆ: three families",
+      "subtitle": "A structure behind the 49 letters.",
+      "minutes": 12,
+      "sections": [
+        {
+          "heading": "Start with the families",
+          "body": "In the 49-letter classification used in your supplied notes, Kannada has 13 ಸ್ವರ (vowels), 2 ಯೋಗವಾಹ, and 34 ವ್ಯಂಜನ (consonants). Other historical classifications can differ."
+        },
+        {
+          "heading": "Keep the signs separate",
+          "body": "The two yogavaha are ಂ and ಃ. Counting only vowels and consonants gives 13 + 34 = 47. Add the yogavaha to get 49."
+        },
+        {
+          "heading": "Recall the structure",
+          "body": "Close the lesson and recall the three counts: 13, 2, 34. Then explain why 47 is incomplete in this classification."
+        }
+      ],
+      "source": "notes/kannada-01-varnamale.md · scope: the supplied 49-letter classification",
+      "questionIds": [
+        "kannada-varnamale-q1",
+        "kannada-varnamale-q2",
+        "kannada-varnamale-q3",
+        "kannada-varnamale-q4"
+      ]
+    },
+    {
+      "id": "kannada-consonants",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "title": "ವ್ಯಂಜನ: the five-by-five pattern",
+      "subtitle": "Rows, columns, and a reliable way to recall them.",
+      "minutes": 15,
+      "sections": [
+        {
+          "heading": "Five rows",
+          "body": "The grouped consonants have five rows: ಕ ಖ ಗ ಘ ಙ; ಚ ಛ ಜ ಝ ಞ; ಟ ಠ ಡ ಢ ಣ; ತ ಥ ದ ಧ ನ; ಪ ಫ ಬ ಭ ಮ. Five rows of five give 25."
+        },
+        {
+          "heading": "Columns carry a pattern",
+          "body": "In these rows, columns 1 and 3 are ಅಲ್ಪಪ್ರಾಣ; columns 2 and 4 are ಮಹಾಪ್ರಾಣ. The fifth column contains the nasals: ಙ ಞ ಣ ನ ಮ."
+        },
+        {
+          "heading": "The remaining nine",
+          "body": "The nine ungrouped consonants listed in your notes are ಯ ರ ಲ ವ ಶ ಷ ಸ ಹ ಳ. The complete consonant count is 25 + 9 = 34."
+        }
+      ],
+      "source": "notes/kannada-01-varnamale.md · grouped consonants",
+      "questionIds": [
+        "kannada-consonants-q1",
+        "kannada-consonants-q2",
+        "kannada-consonants-q3",
+        "kannada-consonants-q4"
+      ]
+    },
+    {
+      "id": "english-agreement",
+      "subject": "english",
+      "topic": "grammar",
+      "title": "One subject. The right verb.",
+      "subtitle": "Present-tense subject–verb agreement.",
+      "minutes": 10,
+      "sections": [
+        {
+          "heading": "Look for the subject",
+          "body": "In the simple present, he, she, and it take a singular verb form: she reads; he works. I, you, we, and they use the base form: they read."
+        },
+        {
+          "heading": "Have and be",
+          "body": "Use she has, but they have. Use I am, she is, and they are. Identify the subject before choosing the verb."
+        },
+        {
+          "heading": "Ignore distracting words",
+          "body": "In “The box of books is heavy,” the subject is box. “Of books” does not make the subject plural."
+        }
+      ],
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson.",
+      "questionIds": [
+        "english-agreement-q1",
+        "english-agreement-q2",
+        "english-agreement-q3",
+        "english-agreement-q4"
+      ]
+    },
+    {
+      "id": "english-articles",
+      "subject": "english",
+      "topic": "grammar",
+      "title": "Listen before choosing a or an",
+      "subtitle": "The sound matters more than the first letter.",
+      "minutes": 10,
+      "sections": [
+        {
+          "heading": "A and an",
+          "body": "Use a before a consonant sound and an before a vowel sound: a book, an apple. Listen to the first sound of the following word."
+        },
+        {
+          "heading": "A useful contrast",
+          "body": "“University” begins with a /y/ sound, so say a university. The h in “hour” is silent, so say an hour."
+        },
+        {
+          "heading": "The identifies",
+          "body": "Use the when the listener can identify the specific thing: “I bought a book. The book is on my desk.” Context matters."
+        }
+      ],
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson.",
+      "questionIds": [
+        "english-articles-q1",
+        "english-articles-q2",
+        "english-articles-q3",
+        "english-articles-q4"
+      ]
+    },
+    {
+      "id": "computer-core",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "title": "Inside the computer",
+      "subtitle": "Processing, input, output, and storage.",
+      "minutes": 12,
+      "sections": [
+        {
+          "heading": "Processing",
+          "body": "CPU stands for Central Processing Unit. It executes program instructions. A computer system also needs memory, storage, and ways to receive and present information."
+        },
+        {
+          "heading": "Input and output",
+          "body": "A keyboard is an input device: it sends information to the computer. A monitor is an output device: it presents information from the computer."
+        },
+        {
+          "heading": "Programs and operating systems",
+          "body": "Hardware is the physical equipment. Software is the set of programs and instructions. An operating system manages hardware resources and provides services for applications."
+        }
+      ],
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson.",
+      "questionIds": [
+        "computer-core-q1",
+        "computer-core-q2",
+        "computer-core-q3",
+        "computer-core-q4"
+      ]
+    },
+    {
+      "id": "computer-memory",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "title": "What stays when the power goes?",
+      "subtitle": "Separate working memory from storage.",
+      "minutes": 12,
+      "sections": [
+        {
+          "heading": "Working memory",
+          "body": "RAM stands for Random Access Memory. Ordinary system RAM is volatile: its contents are lost when power is removed. It holds data and instructions currently in use."
+        },
+        {
+          "heading": "Persistent storage",
+          "body": "An SSD stores files without requiring continuous power. Storage capacity and working-memory capacity describe different resources."
+        },
+        {
+          "heading": "Bits and bytes",
+          "body": "A bit is a binary digit. A byte conventionally contains eight bits. A lowercase b often means bits; an uppercase B often means bytes. Read the units carefully."
+        }
+      ],
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson.",
+      "questionIds": [
+        "computer-memory-q1",
+        "computer-memory-q2",
+        "computer-memory-q3",
+        "computer-memory-q4"
+      ]
+    },
+    {
+      "id": "science-plants",
+      "subject": "gk",
+      "topic": "science",
+      "title": "How a leaf makes food",
+      "subtitle": "Photosynthesis and the direction of exchange.",
+      "minutes": 12,
+      "sections": [
+        {
+          "heading": "The central idea",
+          "body": "During photosynthesis, green plants use light energy to make carbohydrates from carbon dioxide and water. Oxygen is released in the process."
+        },
+        {
+          "heading": "The green pigment",
+          "body": "Chlorophyll absorbs light used in photosynthesis. Chloroplasts are the organelles where photosynthesis occurs in green plant cells."
+        },
+        {
+          "heading": "Avoid a common mix-up",
+          "body": "Photosynthesis and respiration are different processes. Plants also respire. Do not infer that plants perform only photosynthesis."
+        }
+      ],
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson.",
+      "questionIds": [
+        "science-plants-q1",
+        "science-plants-q2",
+        "science-plants-q3",
+        "science-plants-q4"
+      ]
+    },
+    {
+      "id": "history-dates",
+      "subject": "gk",
+      "topic": "history",
+      "title": "Three dates. Three different events.",
+      "subtitle": "Independence, adoption, and commencement.",
+      "minutes": 10,
+      "sections": [
+        {
+          "heading": "15 August 1947",
+          "body": "India became independent on 15 August 1947. This is Independence Day."
+        },
+        {
+          "heading": "26 November 1949",
+          "body": "The Constituent Assembly adopted the Constitution on 26 November 1949. Adoption and the date on which most provisions commenced are distinct."
+        },
+        {
+          "heading": "26 January 1950",
+          "body": "Most provisions of the Constitution came into force on 26 January 1950, when India became a republic. Some provisions had commenced earlier. Keep the event attached to its date."
+        }
+      ],
+      "source": "Original historical foundation · Constitution dates; see https://legislative.gov.in/constitution-of-india/",
+      "questionIds": [
+        "history-dates-q1",
+        "history-dates-q2",
+        "history-dates-q3",
+        "history-dates-q4"
+      ]
+    },
+    {
+      "id": "polity-preamble",
+      "subject": "gk",
+      "topic": "polity",
+      "title": "Read the Preamble as a map",
+      "subtitle": "The people, the character of the state, and its aims.",
+      "minutes": 12,
+      "sections": [
+        {
+          "heading": "The opening",
+          "body": "The Preamble begins with “We, the People of India.” It states the Constitution’s source of authority in the people."
+        },
+        {
+          "heading": "The description",
+          "body": "The Preamble describes India as a sovereign socialist secular democratic republic. Learn this as a connected description rather than an arbitrary word list."
+        },
+        {
+          "heading": "The aims",
+          "body": "It names justice, liberty, equality, and fraternity. The Preamble is a starting map; it does not replace reading the Constitution’s actual provisions."
+        }
+      ],
+      "source": "Original foundation · Preamble; see https://legislative.gov.in/constitution-of-india/",
+      "questionIds": [
+        "polity-preamble-q1",
+        "polity-preamble-q2",
+        "polity-preamble-q3",
+        "polity-preamble-q4"
+      ]
+    },
+    {
+      "id": "geography-earth",
+      "subject": "gk",
+      "topic": "geography",
+      "title": "Two movements, two consequences",
+      "subtitle": "Rotation, revolution, and why seasons happen.",
+      "minutes": 12,
+      "sections": [
+        {
+          "heading": "Rotation",
+          "body": "Earth rotates about its axis. The alternation of day and night follows from that rotation as different parts face the Sun."
+        },
+        {
+          "heading": "Revolution",
+          "body": "Earth revolves around the Sun. One orbit takes about a year. Rotation and revolution describe different movements."
+        },
+        {
+          "heading": "Seasons",
+          "body": "Earth’s axial tilt, together with its revolution around the Sun, changes sunlight angle and day length through the year. Seasons are not primarily caused by Earth simply being nearer or farther from the Sun."
+        }
+      ],
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson.",
+      "questionIds": [
+        "geography-earth-q1",
+        "geography-earth-q2",
+        "geography-earth-q3",
+        "geography-earth-q4"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "kannada-varnamale-q1",
+      "lessonId": "kannada-varnamale",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "stem": "How many vowels are counted in this lesson’s 49-letter classification?",
+      "options": [
+        "2",
+        "34",
+        "49",
+        "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "The vowel family has 13 letters. The two yogavaha form their own group.",
+      "reviewStatus": "authored-foundation",
+      "source": "notes/kannada-01-varnamale.md · scope: the supplied 49-letter classification"
+    },
+    {
+      "id": "kannada-varnamale-q2",
+      "lessonId": "kannada-varnamale",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "stem": "Which pair makes up the yogavaha?",
+      "options": [
+        "ಂ and ಃ",
+        "ಅ and ಆ",
+        "ಕ and ಖ",
+        "ಇ and ಈ"
+      ],
+      "correctIndex": 0,
+      "explanation": "ಂ and ಃ are the two yogavaha in the supplied notes.",
+      "reviewStatus": "authored-foundation",
+      "source": "notes/kannada-01-varnamale.md · scope: the supplied 49-letter classification"
+    },
+    {
+      "id": "kannada-varnamale-q3",
+      "lessonId": "kannada-varnamale",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "stem": "A count of only vowels and consonants gives:",
+      "options": [
+        "15",
+        "47",
+        "49",
+        "35"
+      ],
+      "correctIndex": 1,
+      "explanation": "13 vowels + 34 consonants = 47. Two yogavaha complete the total of 49.",
+      "reviewStatus": "authored-foundation",
+      "source": "notes/kannada-01-varnamale.md · scope: the supplied 49-letter classification"
+    },
+    {
+      "id": "kannada-varnamale-q4",
+      "lessonId": "kannada-varnamale",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "stem": "How many consonants are in this classification?",
+      "options": [
+        "13",
+        "9",
+        "34",
+        "25"
+      ],
+      "correctIndex": 2,
+      "explanation": "There are 34 consonants: 25 grouped consonants and 9 ungrouped consonants.",
+      "reviewStatus": "authored-foundation",
+      "source": "notes/kannada-01-varnamale.md · scope: the supplied 49-letter classification"
+    },
+    {
+      "id": "kannada-consonants-q1",
+      "lessonId": "kannada-consonants",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "stem": "How many grouped consonants are in five rows of five?",
+      "options": [
+        "34",
+        "13",
+        "9",
+        "25"
+      ],
+      "correctIndex": 3,
+      "explanation": "Five rows × five consonants = 25 grouped consonants.",
+      "reviewStatus": "authored-foundation",
+      "source": "notes/kannada-01-varnamale.md · grouped consonants"
+    },
+    {
+      "id": "kannada-consonants-q2",
+      "lessonId": "kannada-consonants",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "stem": "Which is the fifth consonant in the ಕ row?",
+      "options": [
+        "ಙ",
+        "ಖ",
+        "ಗ",
+        "ಘ"
+      ],
+      "correctIndex": 0,
+      "explanation": "The ಕ row is ಕ ಖ ಗ ಘ ಙ. Its fifth member is ಙ.",
+      "reviewStatus": "authored-foundation",
+      "source": "notes/kannada-01-varnamale.md · grouped consonants"
+    },
+    {
+      "id": "kannada-consonants-q3",
+      "lessonId": "kannada-consonants",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "stem": "Which columns contain the ಮಹಾಪ್ರಾಣ consonants in these rows?",
+      "options": [
+        "3 and 5",
+        "2 and 4",
+        "1 and 3",
+        "1 and 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Columns 2 and 4 form the ten ಮಹಾಪ್ರಾಣ consonants.",
+      "reviewStatus": "authored-foundation",
+      "source": "notes/kannada-01-varnamale.md · grouped consonants"
+    },
+    {
+      "id": "kannada-consonants-q4",
+      "lessonId": "kannada-consonants",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "stem": "How many ungrouped consonants are listed in the notes?",
+      "options": [
+        "5",
+        "25",
+        "9",
+        "10"
+      ],
+      "correctIndex": 2,
+      "explanation": "The list ಯ ರ ಲ ವ ಶ ಷ ಸ ಹ ಳ contains nine consonants.",
+      "reviewStatus": "authored-foundation",
+      "source": "notes/kannada-01-varnamale.md · grouped consonants"
+    },
+    {
+      "id": "english-agreement-q1",
+      "lessonId": "english-agreement",
+      "subject": "english",
+      "topic": "grammar",
+      "stem": "Choose the correct sentence.",
+      "options": [
+        "She have a book.",
+        "She having a book.",
+        "She are a book.",
+        "She has a book."
+      ],
+      "correctIndex": 3,
+      "explanation": "She is third-person singular, so use has.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "english-agreement-q2",
+      "lessonId": "english-agreement",
+      "subject": "english",
+      "topic": "grammar",
+      "stem": "Complete: They ___ ready.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "They takes are in the present tense.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "english-agreement-q3",
+      "lessonId": "english-agreement",
+      "subject": "english",
+      "topic": "grammar",
+      "stem": "Complete: The box of books ___ heavy.",
+      "options": [
+        "have",
+        "is",
+        "are",
+        "were"
+      ],
+      "correctIndex": 1,
+      "explanation": "The singular subject is box; “of books” is a modifying phrase.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "english-agreement-q4",
+      "lessonId": "english-agreement",
+      "subject": "english",
+      "topic": "grammar",
+      "stem": "Complete: He ___ every morning.",
+      "options": [
+        "walking",
+        "are walking",
+        "walks",
+        "walk"
+      ],
+      "correctIndex": 2,
+      "explanation": "In the simple present, he takes walks.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "english-articles-q1",
+      "lessonId": "english-articles",
+      "subject": "english",
+      "topic": "grammar",
+      "stem": "Choose the correct phrase.",
+      "options": [
+        "a hour",
+        "an hours",
+        "a hours",
+        "an hour"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hour begins with a vowel sound because its h is silent.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "english-articles-q2",
+      "lessonId": "english-articles",
+      "subject": "english",
+      "topic": "grammar",
+      "stem": "Choose the correct phrase.",
+      "options": [
+        "a university",
+        "an university",
+        "a universities",
+        "an universities"
+      ],
+      "correctIndex": 0,
+      "explanation": "University begins with a consonant /y/ sound.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "english-articles-q3",
+      "lessonId": "english-articles",
+      "subject": "english",
+      "topic": "grammar",
+      "stem": "Complete: I ate ___ apple.",
+      "options": [
+        "has",
+        "an",
+        "a",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "Apple begins with a vowel sound, so use an.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "english-articles-q4",
+      "lessonId": "english-articles",
+      "subject": "english",
+      "topic": "grammar",
+      "stem": "In “I bought a book. The book is blue,” why is the used?",
+      "options": [
+        "Blue begins with a vowel.",
+        "Every noun takes the.",
+        "The book is already identified.",
+        "Book is always plural."
+      ],
+      "correctIndex": 2,
+      "explanation": "The second sentence refers to the same identifiable book.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "computer-core-q1",
+      "lessonId": "computer-core",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "stem": "CPU stands for:",
+      "options": [
+        "Computer Personal Utility",
+        "Central Program User",
+        "Control Personal Unit",
+        "Central Processing Unit"
+      ],
+      "correctIndex": 3,
+      "explanation": "CPU means Central Processing Unit.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "computer-core-q2",
+      "lessonId": "computer-core",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "stem": "Which is an input device?",
+      "options": [
+        "Keyboard",
+        "Monitor",
+        "Printer",
+        "Speaker"
+      ],
+      "correctIndex": 0,
+      "explanation": "A keyboard sends typed input into the computer.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "computer-core-q3",
+      "lessonId": "computer-core",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "stem": "Which is software?",
+      "options": [
+        "A mouse",
+        "An operating system",
+        "A keyboard",
+        "A monitor"
+      ],
+      "correctIndex": 1,
+      "explanation": "An operating system is software; the other options are physical devices.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "computer-core-q4",
+      "lessonId": "computer-core",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "stem": "A monitor is primarily used for:",
+      "options": [
+        "Permanent file storage",
+        "Executing CPU instructions",
+        "Output",
+        "Typing input"
+      ],
+      "correctIndex": 2,
+      "explanation": "A monitor presents visual output.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "computer-memory-q1",
+      "lessonId": "computer-memory",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "stem": "Ordinary system RAM is:",
+      "options": [
+        "A type of printer",
+        "Always permanent storage",
+        "An input device",
+        "Volatile"
+      ],
+      "correctIndex": 3,
+      "explanation": "RAM loses its contents when power is removed.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "computer-memory-q2",
+      "lessonId": "computer-memory",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "stem": "How many bits are in one byte?",
+      "options": [
+        "8",
+        "2",
+        "4",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "One byte conventionally contains eight bits.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "computer-memory-q3",
+      "lessonId": "computer-memory",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "stem": "Which is used for persistent file storage?",
+      "options": [
+        "A keyboard",
+        "SSD",
+        "Ordinary RAM alone",
+        "CPU register alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "An SSD retains files without continuous power.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "computer-memory-q4",
+      "lessonId": "computer-memory",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "stem": "RAM expands to:",
+      "options": [
+        "Rapid Action Monitor",
+        "Read All Memory",
+        "Random Access Memory",
+        "Read Access Machine"
+      ],
+      "correctIndex": 2,
+      "explanation": "RAM stands for Random Access Memory.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "science-plants-q1",
+      "lessonId": "science-plants",
+      "subject": "gk",
+      "topic": "science",
+      "stem": "Which pigment absorbs light for photosynthesis?",
+      "options": [
+        "Haemoglobin",
+        "Melanin",
+        "Keratin",
+        "Chlorophyll"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chlorophyll is the green pigment involved in absorbing light.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "science-plants-q2",
+      "lessonId": "science-plants",
+      "subject": "gk",
+      "topic": "science",
+      "stem": "Which gas is used as a raw material in photosynthesis?",
+      "options": [
+        "Carbon dioxide",
+        "Oxygen only",
+        "Helium",
+        "Neon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plants use carbon dioxide and water to make carbohydrates.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "science-plants-q3",
+      "lessonId": "science-plants",
+      "subject": "gk",
+      "topic": "science",
+      "stem": "Photosynthesis in green plant cells takes place in:",
+      "options": [
+        "Ribosomes alone",
+        "Chloroplasts",
+        "The cell wall alone",
+        "The nucleus alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chloroplasts contain the photosynthetic machinery.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "science-plants-q4",
+      "lessonId": "science-plants",
+      "subject": "gk",
+      "topic": "science",
+      "stem": "Which statement is correct?",
+      "options": [
+        "Photosynthesis uses no energy.",
+        "Photosynthesis occurs in every animal cell.",
+        "Plants also respire.",
+        "Plants never respire."
+      ],
+      "correctIndex": 2,
+      "explanation": "Plants respire as well as photosynthesize.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "history-dates-q1",
+      "lessonId": "history-dates",
+      "subject": "gk",
+      "topic": "history",
+      "stem": "India became independent on:",
+      "options": [
+        "26 January 1950",
+        "26 November 1949",
+        "15 August 1950",
+        "15 August 1947"
+      ],
+      "correctIndex": 3,
+      "explanation": "Independence Day marks 15 August 1947.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original historical foundation · Constitution dates; see https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "id": "history-dates-q2",
+      "lessonId": "history-dates",
+      "subject": "gk",
+      "topic": "history",
+      "stem": "The Constitution was adopted on:",
+      "options": [
+        "26 November 1949",
+        "26 January 1950",
+        "15 August 1947",
+        "2 October 1950"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Constituent Assembly adopted it on 26 November 1949.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original historical foundation · Constitution dates; see https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "id": "history-dates-q3",
+      "lessonId": "history-dates",
+      "subject": "gk",
+      "topic": "history",
+      "stem": "Republic Day marks:",
+      "options": [
+        "1 January 1950",
+        "26 January 1950",
+        "15 August 1947",
+        "26 November 1949"
+      ],
+      "correctIndex": 1,
+      "explanation": "26 January 1950 marks the commencement of most constitutional provisions and India becoming a republic.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original historical foundation · Constitution dates; see https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "id": "history-dates-q4",
+      "lessonId": "history-dates",
+      "subject": "gk",
+      "topic": "history",
+      "stem": "Which distinction is correct?",
+      "options": [
+        "Independence occurred after Republic Day.",
+        "The Constitution was adopted in 1947.",
+        "Adoption: November 1949; general commencement: January 1950.",
+        "Adoption and independence were the same event."
+      ],
+      "correctIndex": 2,
+      "explanation": "Adoption and commencement refer to different events.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original historical foundation · Constitution dates; see https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "id": "polity-preamble-q1",
+      "lessonId": "polity-preamble",
+      "subject": "gk",
+      "topic": "polity",
+      "stem": "The Preamble begins with:",
+      "options": [
+        "The Governor of India",
+        "The Parliament of Britain",
+        "The Supreme Court of India",
+        "We, the People of India"
+      ],
+      "correctIndex": 3,
+      "explanation": "The opening words are We, the People of India.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundation · Preamble; see https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "id": "polity-preamble-q2",
+      "lessonId": "polity-preamble",
+      "subject": "gk",
+      "topic": "polity",
+      "stem": "Which is named in the Preamble?",
+      "options": [
+        "Fraternity",
+        "Monarchy",
+        "Hereditary rule",
+        "Military government"
+      ],
+      "correctIndex": 0,
+      "explanation": "Justice, liberty, equality, and fraternity are among its stated aims.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundation · Preamble; see https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "id": "polity-preamble-q3",
+      "lessonId": "polity-preamble",
+      "subject": "gk",
+      "topic": "polity",
+      "stem": "India is described in the Preamble as a:",
+      "options": [
+        "Protectorate",
+        "Republic",
+        "Hereditary monarchy",
+        "Colony"
+      ],
+      "correctIndex": 1,
+      "explanation": "The description includes democratic republic.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundation · Preamble; see https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "id": "polity-preamble-q4",
+      "lessonId": "polity-preamble",
+      "subject": "gk",
+      "topic": "polity",
+      "stem": "Which pair is part of the Preamble’s stated aims?",
+      "options": [
+        "Taxation and trade",
+        "Conquest and expansion",
+        "Liberty and equality",
+        "Monarchy and empire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Liberty and equality are among its stated aims.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundation · Preamble; see https://legislative.gov.in/constitution-of-india/"
+    },
+    {
+      "id": "geography-earth-q1",
+      "lessonId": "geography-earth",
+      "subject": "gk",
+      "topic": "geography",
+      "stem": "Day and night mainly result from Earth’s:",
+      "options": [
+        "Ocean tides",
+        "Distance from the Moon",
+        "Mountain formation",
+        "Rotation"
+      ],
+      "correctIndex": 3,
+      "explanation": "Earth’s rotation changes which regions face the Sun.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "geography-earth-q2",
+      "lessonId": "geography-earth",
+      "subject": "gk",
+      "topic": "geography",
+      "stem": "Earth’s revolution is its movement:",
+      "options": [
+        "Around the Sun",
+        "Around its own axis only",
+        "Around Mars",
+        "Around the North Pole on its surface"
+      ],
+      "correctIndex": 0,
+      "explanation": "Revolution here means Earth’s orbit around the Sun.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "geography-earth-q3",
+      "lessonId": "geography-earth",
+      "subject": "gk",
+      "topic": "geography",
+      "stem": "The main explanation for seasons includes:",
+      "options": [
+        "Only ocean currents",
+        "Axial tilt and revolution",
+        "Only distance from the Sun",
+        "The Moon blocking sunlight every day"
+      ],
+      "correctIndex": 1,
+      "explanation": "Axial tilt changes sunlight angle and day length as Earth revolves.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    },
+    {
+      "id": "geography-earth-q4",
+      "lessonId": "geography-earth",
+      "subject": "gk",
+      "topic": "geography",
+      "stem": "One revolution of Earth around the Sun takes approximately:",
+      "options": [
+        "One week",
+        "One hour",
+        "One year",
+        "One day"
+      ],
+      "correctIndex": 2,
+      "explanation": "A complete orbit takes approximately one year.",
+      "reviewStatus": "authored-foundation",
+      "source": "Original foundational lesson; answer reasoning is explained in the lesson."
+    }
+  ]
+}

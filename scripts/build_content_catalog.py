@@ -22,6 +22,12 @@ catalog = {
     'questionBundles': [],
     'currentAffairsIndex': '/content/current-affairs/index.json',
 }
+foundation_path=ROOT/'app/public/content/foundation.json'
+if foundation_path.exists():
+    f=json.loads(foundation_path.read_text())
+    catalog['authoredQuestionCount']=len(f['questions'])
+    catalog['foundationBundle']='/content/foundation.json'
+    catalog['lessons'] += [{'id':l['id'],'subject':l['subject'],'topic':l['topic'],'title':l['title'],'status':'authored-foundation','path':'/content/foundation.json'} for l in f['lessons'] if l['id']!='kannada-varnamale']
 out=ROOT/'app/public/content/catalog.json'
 out.parent.mkdir(parents=True,exist_ok=True)
 out.write_text(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n')

@@ -1,393 +1,562 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import {
   AnimatePresence,
   motion,
   MotionConfig,
   useReducedMotion,
 } from "motion/react";
-import { subjects } from "./data";
 import { Icon } from "./components/Icon";
 import { LivingField } from "./components/LivingField";
-import { RecallRoom } from "./components/RecallRoom";
 import { CurrentAffairs } from "./components/CurrentAffairs";
 import { StudyJourney } from "./components/StudyJourney";
-import { FocusTimer } from "./components/FocusTimer";
-
-function AnimatedTarget({ value }: { value: number }) {
-  return (
-    <AnimatePresence mode="popLayout">
-      <motion.span
-        key={value}
-        initial={{ y: 15, opacity: 0, filter: "blur(4px)" }}
-        animate={{ y: 0, opacity: 1, filter: "blur(0px)" }}
-        exit={{ y: -15, opacity: 0 }}
-        transition={{ type: "spring", stiffness: 150, damping: 22 }}
-      >
-        {value}
-      </motion.span>
-    </AnimatePresence>
-  );
-}
+import { LessonReader } from "./features/LessonReader";
+import { Quiz } from "./features/Quiz";
+import {
+  LessonLibrary,
+  PracticeSetup,
+  ProgressView,
+  RevisionView,
+  subjectNames,
+  PageHeading,
+} from "./features/StudyViews";
+import { Settings } from "./features/Settings";
+import { useProgress } from "./lib/useProgress";
+import {
+  latestAttempts,
+  makeAttempt,
+  validateFoundation,
+  type Foundation,
+  type Lesson,
+  type Question,
+  type Session,
+  type Choice,
+} from "./lib/study";
+const pages = [
+  ["today", "home", "Today"],
+  ["library", "book", "Library"],
+  ["practice", "spark", "Practice"],
+  ["revision", "clock", "Revision"],
+  ["affairs", "map", "Current affairs"],
+  ["progress", "chart", "Progress"],
+  ["settings", "settings", "Settings"],
+];
+const readRoute = () => {
+  const r = location.hash.replace(/^#\/?/, "").split("?")[0];
+  return pages.some(([id]) => id === r) ? r : "today";
+};
+const todayKey = (iso: string) =>
+  new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Kolkata",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(new Date(iso));
 export default function App() {
-  const [learning, setLearning] = useState(false);
-  const [evidence, setEvidence] = useState<{
-    correct: number;
-    total: number;
-    confidentErrors: number;
-  } | null>(null);
-  const entryButton = useRef<HTMLButtonElement>(null);
-  const [active, setActive] = useState(0),
-    [quiet, setQuiet] = useState(false),
-    [paused, setPaused] = useState(false),
-    [session] = useState(0),
-    [pulse, setPulse] = useState(0);
+  const [route, setRoute] = useState(readRoute),
+    [data, setData] = useState<Foundation | null>(null),
+    [loadError, setLoadError] = useState(false),
+    [subject, setSubject] = useState("all"),
+    [active, setActive] = useState(0),
+    [lesson, setLesson] = useState<Lesson | null>(null),
+    [guided, setGuided] = useState(false),
+    [quiz, setQuiz] = useState<{
+      questions: Question[];
+      timed: boolean;
+      mode: string;
+    } | null>(null),
+    [notice, setNotice] = useState("");
+  const { progress, update, error } = useProgress();
   const reduced = useReducedMotion();
-  const practice = useRef<HTMLElement>(null);
-  const still = paused || !!reduced;
+  const still = !progress.settings.motion || !!reduced;
+  const overlay = !!lesson || guided || !!quiz;
   useEffect(() => {
-    document.body.classList.toggle("quiet-mode", quiet);
-    return () => document.body.classList.remove("quiet-mode");
-  }, [quiet]);
-  const start = () => {
-    setActive(0);
-    setLearning(true);
+    const hash = () => {
+      setRoute(readRoute());
+      window.scrollTo({ top: 0, behavior: "instant" });
+    };
+    window.addEventListener("hashchange", hash);
+    return () => window.removeEventListener("hashchange", hash);
+  }, []);
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/content/foundation.json", { signal: controller.signal })
+      .then((r) => {
+        if (!r.ok) throw new Error();
+        return r.json();
+      })
+      .then(validateFoundation)
+      .then(setData)
+      .catch(() => {
+        if (!controller.signal.aborted) setLoadError(true);
+      });
+    return () => controller.abort();
+  }, []);
+  useEffect(() => {
+    if (!notice) return;
+    const t = setTimeout(() => setNotice(""), 6000);
+    return () => clearTimeout(t);
+  }, [notice]);
+  const go = (id: string) => {
+    location.hash = "/" + id;
   };
+  const save = (id: string) =>
+    update((p) => ({
+      ...p,
+      bookmarks: p.bookmarks.includes(id)
+        ? p.bookmarks.filter((x) => x !== id)
+        : [...p.bookmarks, id],
+    }));
+  const studied = (id: string) =>
+    update((p) => ({
+      ...p,
+      completed: { ...p.completed, [id]: new Date().toISOString() },
+    }));
+  const openLesson = (l: Lesson) =>
+    l.id === "kannada-varnamale" ? setGuided(true) : setLesson(l);
+  const startQuiz = (questions: Question[], timed: boolean, mode: string) => {
+    if (!questions.length) return;
+    setLesson(null);
+    setQuiz({ questions, timed, mode });
+  };
+  const storeSession = (
+    choices: Record<string, Choice>,
+    confidence: Record<string, number>,
+    session: Session,
+  ) => {
+    if (!quiz) return;
+    update((p) => {
+      let attempts = [...p.attempts];
+      for (const q of quiz.questions)
+        attempts.push(
+          makeAttempt(
+            q,
+            choices[q.id] === undefined ? "blank" : choices[q.id],
+            confidence[q.id] ?? 50,
+            attempts,
+          ),
+        );
+      return { ...p, attempts, sessions: [...p.sessions, session] };
+    });
+  };
+  const latest = latestAttempts(progress.attempts),
+    due = latest.filter((a) => Date.parse(a.dueAt) <= Date.now()),
+    confidentErrors = latest.filter(
+      (a) => typeof a.choice === "number" && !a.correct && a.confidence >= 80,
+    ),
+    answered = progress.attempts.filter((a) => typeof a.choice === "number");
+  const today = todayKey(new Date().toISOString());
+  const completedToday =
+    data?.lessons.filter(
+      (l) =>
+        progress.completed[l.id] &&
+        todayKey(progress.completed[l.id]) === today,
+    ) || [];
+  const studiedMinutes = completedToday.reduce((n, l) => n + l.minutes, 0);
+  const recent =
+    data?.lessons.find((l) => !progress.completed[l.id]) || data?.lessons[0];
   return (
     <MotionConfig reducedMotion={still ? "always" : "user"}>
       <div
-        className={still ? "motion-paused" : ""}
-        style={{ "--accent": subjects[active].color } as CSSProperties}
+        className={`full-app ${still ? "motion-paused" : ""}`}
+        style={
+          {
+            "--accent": ["#fe885f", "#b6b5e8", "#c8dca3", "#e4c586"][active],
+          } as CSSProperties
+        }
       >
-        <aside inert={learning} className="rail" aria-label="Page sections">
-          <a className="brand-symbol" href="#top" aria-label="Geluvu home">
-            <span />
-            <span />
-            <span />
+        <aside className="app-navigation" inert={overlay}>
+          <a href="#/today" className="nav-brand" aria-label="Geluvu home">
+            <span className="nav-emblem">ಅ</span>
+            <span>
+              geluvu<small>ಗೆಲುವು</small>
+            </span>
           </a>
-          <div className="rail-links">
-            <a className="rail-link current" href="#top" aria-label="Today">
-              <Icon name="home" />
-            </a>
-            <a className="rail-link" href="#field" aria-label="Target map">
-              <Icon name="map" />
-            </a>
-            <a className="rail-link" href="#practice" aria-label="Practice">
-              <Icon name="book" />
-            </a>
+          <nav aria-label="Main">
+            {pages.map(([id, icon, name]) => (
+              <a
+                key={id}
+                href={"#/" + id}
+                aria-label={name}
+                title={name}
+                className={route === id ? "selected" : ""}
+                aria-current={route === id ? "page" : undefined}
+              >
+                <Icon name={icon} />
+                <span>{name}</span>
+                {id === "revision" && due.length > 0 && (
+                  <small>{due.length}</small>
+                )}
+              </a>
+            ))}
+          </nav>
+          <div className="nav-intention">
+            <span>THE INTENTION</span>
+            <strong>
+              190<small>/200</small>
+            </strong>
+            <p>
+              Build the evidence.
+              <br />
+              Return to the work.
+            </p>
           </div>
-          <span className="rail-word" lang="kn">
-            ಗೆಲುವು
-          </span>
-          <div className="avatar" title="Sachin's workspace">
-            S
-          </div>
+          <a className="device-status" href="#/settings">
+            <span />
+            Saved on this device
+          </a>
         </aside>
-        <div inert={learning} className="workspace" id="top">
-          <motion.header
-            className="header"
-            initial={{ opacity: 0, y: -15 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7 }}
-          >
-            <a className="wordmark" href="#top">
-              geluvu<span>ಗೆಲುವು</span>
-            </a>
-            <span className="edition">A practice in becoming.</span>
-            <div className="header-end">
+        <div className="app-workspace" inert={overlay}>
+          <header className="app-topbar">
+            <div>
+              <span className="topbar-kicker">YOUR PERSONAL STUDY SPACE</span>
+              <span className="route-name">
+                {pages.find(([id]) => id === route)?.[2]}
+              </span>
+            </div>
+            <div className="topbar-right">
+              <span>FDA 2027</span>
               <button
-                aria-label={
-                  reduced
-                    ? "Reduced motion enabled by your system"
-                    : paused
-                      ? "Resume motion"
-                      : "Pause motion"
-                }
                 className="motion-toggle"
-                aria-pressed={paused}
-                onClick={() => setPaused((v) => !v)}
+                aria-label={
+                  still ? "Enable ambient motion" : "Pause ambient motion"
+                }
+                aria-pressed={!progress.settings.motion}
+                onClick={() =>
+                  update((p) => ({
+                    ...p,
+                    settings: { ...p.settings, motion: !p.settings.motion },
+                  }))
+                }
               >
                 <Icon name={still ? "play" : "pause"} />
-                <span>
-                  {reduced
-                    ? "Reduced motion"
-                    : paused
-                      ? "Resume motion"
-                      : "Pause motion"}
-                </span>
+                <span>{still ? "Motion at rest" : "Pause motion"}</span>
               </button>
-              <button
-                className="quiet-button"
-                aria-pressed={quiet}
-                onClick={() => {
-                  setQuiet((v) => !v);
-                  if (!quiet)
-                    setTimeout(
-                      () =>
-                        practice.current?.scrollIntoView({
-                          behavior: "smooth",
-                          block: "start",
-                        }),
-                      100,
-                    );
-                }}
+              <a
+                className="avatar"
+                href="#/settings"
+                aria-label="Your study settings"
               >
-                <Icon name="spark" />
-                <span>{quiet ? "Leave quiet mode" : "Quiet mode"}</span>
-              </button>
+                S
+              </a>
             </div>
-          </motion.header>
-          <main>
-            <div className="page-meta">
-              <span>
-                <span className="live-mark" />
-                YOUR PERSONAL STUDY SPACE
-              </span>
-              <span>
-                FDA 2027 <span className="meta-divider">/</span> Aiming higher,
-                every day
-              </span>
+          </header>
+          {(notice || error) && (
+            <div className="app-notice" role="status">
+              {error || notice}
             </div>
-            <section className="hero" aria-labelledby="hero-title">
-              <div className="hero-copy">
-                <motion.p
-                  className="eyebrow"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  transition={{ delay: 0.15 }}
-                >
-                  THE DISTANCE IS LEARNABLE.
-                </motion.p>
-                <h1 id="hero-title">
-                  <span className="word-reveal">
-                    <motion.span
-                      initial={{ y: "110%" }}
-                      animate={{ y: 0 }}
-                      transition={{
-                        duration: 0.9,
-                        ease: [0.22, 1, 0.36, 1],
-                        delay: 0.1,
-                      }}
-                    >
-                      Make it
-                    </motion.span>
-                  </span>
-                  <span className="word-reveal">
-                    <motion.em
-                      initial={{ y: "110%", rotate: 4 }}
-                      animate={{ y: 0, rotate: 0 }}
-                      transition={{
-                        duration: 1,
-                        ease: [0.22, 1, 0.36, 1],
-                        delay: 0.25,
-                      }}
-                    >
-                      second nature.
-                    </motion.em>
-                  </span>
-                </h1>
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.7, delay: 0.55 }}
-                >
-                  <p className="hero-description">
-                    Not just something you know.
-                    <br />
-                    Something you can call on, under pressure.
-                  </p>
-                  <div className="session-action">
-                    <motion.button
-                      whileHover={{ scale: 1.025 }}
-                      whileTap={{ scale: 0.96 }}
-                      className="primary-button"
-                      ref={entryButton}
-                      onClick={start}
-                    >
-                      <Icon name="spark" />
-                      {evidence
-                        ? "Revisit the Kannada experience"
-                        : "Enter the Kannada experience"}
-                      <span className="button-glint" />
-                    </motion.button>
-                    <span>
-                      {evidence
-                        ? `ವರ್ಣಮಾಲೆ explored · ${evidence.correct}/${evidence.total} recall answers correct this session`
-                        : "One concept. Four connected moments."}
-                    </span>
-                  </div>
-                  <div className="hero-footnote">
-                    <span className="tiny-line" />
-                    <p>
-                      Build certainty.
-                      <br />
-                      Let the score follow the work.
-                    </p>
-                  </div>
-                </motion.div>
-              </div>
+          )}
+          <main className="app-main">
+            <AnimatePresence mode="wait">
               <motion.div
-                className="goal-field"
-                id="field"
-                initial={{ opacity: 0, scale: 0.8, filter: "blur(15px)" }}
-                animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-                transition={{ duration: 1.5, delay: 0.15 }}
+                key={route}
+                initial={{ opacity: 0, y: still ? 0 : 12 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.22 }}
               >
-                <LivingField subject={active} paused={paused || learning} />
-              </motion.div>
-            </section>
-            <section className="subjects" aria-label="Explore subject targets">
-              <div className="subject-intro">
-                <span className="eyebrow">ONE DESTINATION.</span>
-                <p>Four ways in.</p>
-              </div>
-              {subjects.map((s, i) => (
-                <motion.button
-                  key={s.name}
-                  className={`subject ${active === i ? "active" : ""}`}
-                  data-subject={i}
-                  aria-pressed={active === i}
-                  style={{ "--subject-color": s.color } as CSSProperties}
-                  onClick={() => setActive(i)}
-                  whileHover={{ backgroundColor: "#222629" }}
-                  whileTap={{ scale: 0.98 }}
-                >
-                  {active === i && (
-                    <motion.span
-                      className="subject-backdrop"
-                      layoutId="subject-surface"
-                      transition={{
-                        type: "spring",
-                        stiffness: 200,
-                        damping: 25,
-                      }}
-                    />
-                  )}
-                  <span className="subject-top">
-                    <motion.span
-                      className="subject-mark"
-                      animate={
-                        active === i && !still
-                          ? { rotate: [0, 6, -6, 0] }
-                          : { rotate: 0 }
-                      }
-                      transition={{
-                        duration: 5,
-                        repeat: Infinity,
-                        repeatDelay: 1,
-                      }}
-                    >
-                      {["ಅ", "◎", "Aa", "⌘"][i]}
-                    </motion.span>
-                    <span className="subject-target">
-                      <AnimatedTarget value={s.target} />
-                      <span> / {s.total}</span>
-                    </span>
-                  </span>
-                  <span className="subject-name">{s.name}</span>
-                  <span className="subject-sub">
-                    <span lang="kn">{s.kn}</span>
-                    <span>Target</span>
-                  </span>
-                  {active === i && (
-                    <motion.span
-                      className="subject-line"
-                      layoutId="subject-underline"
-                      style={{ background: s.color, transform: "none" }}
-                      transition={{
-                        type: "spring",
-                        stiffness: 200,
-                        damping: 25,
-                      }}
-                    />
-                  )}
-                </motion.button>
-              ))}
-            </section>
-            <div className="learning-current" aria-hidden="true">
-              <div>
-                {Array.from({ length: 4 }, (_, i) => (
-                  <span key={i}>
-                    UNDERSTAND <i>✳</i> RECALL <i>✳</i> CONNECT <i>✳</i> RETURN{" "}
-                    <i>✳</i>
-                  </span>
-                ))}
-              </div>
-            </div>
-            <div className="section-divider">
-              <span>THE WORK, TODAY</span>
-              <span>
-                Proposed targets · illustrative practice · no saved progress
-              </span>
-            </div>
-            <motion.section
-              className="work-grid"
-              id="practice"
-              ref={practice}
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.1 }}
-              transition={{ duration: 0.7 }}
-            >
-              <FocusTimer subject={active} session={session} />
-              <AnimatePresence mode="wait">
-                <motion.div
-                  className="recall-wrapper"
-                  key={active}
-                  initial={{ opacity: 0, x: 18 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  exit={{ opacity: 0, x: -18 }}
-                  transition={{ duration: 0.25 }}
-                >
-                  <RecallRoom
-                    subject={active}
-                    onConnect={() => setPulse((p) => p + 1)}
+                {!data && route !== "affairs" && route !== "settings" ? (
+                  <div className="empty-view">
+                    <h1>
+                      {loadError
+                        ? "The library could not be loaded."
+                        : "Opening your study space…"}
+                    </h1>
+                    <p>
+                      {loadError
+                        ? "Check your connection and reload. Your saved progress is still on this device."
+                        : "Loading your lessons and questions."}
+                    </p>
+                    {loadError && (
+                      <button
+                        className="secondary-button"
+                        onClick={() => location.reload()}
+                      >
+                        Try again
+                      </button>
+                    )}
+                  </div>
+                ) : route === "today" && data ? (
+                  <>
+                    <div className="page-meta">
+                      <span>
+                        <span className="live-mark" />A PRACTICE IN BECOMING
+                      </span>
+                      <span>
+                        {new Date().toLocaleDateString("en-IN", {
+                          timeZone: "Asia/Kolkata",
+                          weekday: "long",
+                          day: "numeric",
+                          month: "long",
+                        })}
+                      </span>
+                    </div>
+                    <section className="hero app-hero">
+                      <div className="hero-copy">
+                        <p className="eyebrow">THE DISTANCE IS LEARNABLE.</p>
+                        <h1>
+                          <span className="word-reveal">Make it</span>
+                          <em>second nature.</em>
+                        </h1>
+                        <p className="hero-description">
+                          Not just something you know.
+                          <br />
+                          Something you can call on, under pressure.
+                        </p>
+                        <div className="session-action">
+                          <motion.button
+                            whileTap={{ scale: 0.97 }}
+                            className="primary-button"
+                            onClick={() => recent && openLesson(recent)}
+                          >
+                            <Icon name="spark" />
+                            {Object.keys(progress.completed).length
+                              ? "Continue my learning"
+                              : "Begin with one connection"}
+                          </motion.button>
+                          <span>
+                            {recent?.title} · {recent?.minutes} min
+                          </span>
+                        </div>
+                      </div>
+                      <div className="goal-field">
+                        <LivingField
+                          subject={active}
+                          paused={still || overlay}
+                        />
+                      </div>
+                    </section>
+                    <div className="today-evidence">
+                      <button onClick={() => go("progress")}>
+                        <span>Answer accuracy</span>
+                        <strong>
+                          {answered.length
+                            ? Math.round(
+                                (answered.filter((a) => a.correct).length /
+                                  answered.length) *
+                                  100,
+                              ) + "%"
+                            : "—"}
+                        </strong>
+                        <small>{answered.length} attempted answers</small>
+                      </button>
+                      <button onClick={() => go("revision")}>
+                        <span>Ready to revisit</span>
+                        <strong>{due.length}</strong>
+                        <small>
+                          {confidentErrors.length} latest confident errors
+                        </small>
+                      </button>
+                      <button onClick={() => go("library")}>
+                        <span>Today’s reading</span>
+                        <strong>
+                          {studiedMinutes}
+                          <small> / {progress.settings.dailyMinutes} min</small>
+                        </strong>
+                        <small>Based on lessons marked studied</small>
+                      </button>
+                    </div>
+                    <div className="dashboard-section-heading">
+                      <div>
+                        <p className="eyebrow">FOUR WAYS IN</p>
+                        <h2>Choose where to build.</h2>
+                      </div>
+                      <button
+                        className="text-button"
+                        onClick={() => go("library")}
+                      >
+                        Explore the library
+                      </button>
+                    </div>
+                    <div className="subject-doors">
+                      {[
+                        ["kannada", "ಅ", "ಕನ್ನಡ"],
+                        ["gk", "◎", "General knowledge"],
+                        ["english", "Aa", "English"],
+                        ["computer", "⌘", "Computer"],
+                      ].map(([id, glyph, name], i) => (
+                        <button
+                          key={id}
+                          className={active === i ? "selected" : ""}
+                          onPointerEnter={() => setActive(i)}
+                          onFocus={() => setActive(i)}
+                          onClick={() => {
+                            setSubject(id);
+                            setActive(i);
+                            go("library");
+                          }}
+                        >
+                          <span>{glyph}</span>
+                          <h3>{name}</h3>
+                          <small>
+                            {
+                              data.lessons.filter((l) => l.subject === id)
+                                .length
+                            }{" "}
+                            lessons ·{" "}
+                            {
+                              data.questions.filter((q) => q.subject === id)
+                                .length
+                            }{" "}
+                            questions
+                          </small>
+                        </button>
+                      ))}
+                    </div>
+                    <div className="today-next">
+                      <section>
+                        <p className="eyebrow">ONE MEANINGFUL NEXT STEP</p>
+                        <h2>
+                          {due.length
+                            ? "Return to what is ready."
+                            : recent?.title}
+                        </h2>
+                        <p>
+                          {due.length
+                            ? "A short revision set built from your recorded answers."
+                            : recent?.subtitle}
+                        </p>
+                        <button
+                          className="text-button"
+                          onClick={() =>
+                            due.length
+                              ? go("revision")
+                              : recent && openLesson(recent)
+                          }
+                        >
+                          {due.length
+                            ? "Open my revision queue"
+                            : "Open this lesson"}
+                        </button>
+                      </section>
+                      <section>
+                        <p className="eyebrow">THE WORLD, WITH CONTEXT</p>
+                        <h2>Current affairs, connected.</h2>
+                        <p>
+                          The daily cloud brief brings official sources into
+                          your study space. Read the facts and their exam
+                          connections.
+                        </p>
+                        <button
+                          className="text-button"
+                          onClick={() => go("affairs")}
+                        >
+                          Read the latest brief
+                        </button>
+                      </section>
+                    </div>
+                  </>
+                ) : route === "library" && data ? (
+                  <LessonLibrary
+                    data={data}
+                    progress={progress}
+                    subject={subject}
+                    setSubject={setSubject}
+                    onOpen={openLesson}
+                    onSave={save}
                   />
-                </motion.div>
-              </AnimatePresence>
-            </motion.section>
-            <AnimatePresence>
-              {pulse > 0 && (
-                <motion.div
-                  key={pulse}
-                  className="connection-bloom"
-                  initial={{ opacity: 0.35, scale: 0 }}
-                  animate={{ opacity: 0, scale: 4 }}
-                  exit={{ opacity: 0 }}
-                  transition={{ duration: 1.4 }}
-                  onAnimationComplete={() => setPulse(0)}
-                  aria-hidden="true"
-                />
-              )}
+                ) : route === "practice" && data ? (
+                  <PracticeSetup data={data} onStart={startQuiz} />
+                ) : route === "revision" && data ? (
+                  <RevisionView
+                    data={data}
+                    progress={progress}
+                    onStart={startQuiz}
+                    onOpen={openLesson}
+                    onSave={save}
+                  />
+                ) : route === "progress" && data ? (
+                  <ProgressView data={data} progress={progress} />
+                ) : route === "affairs" ? (
+                  <>
+                    <PageHeading
+                      kicker="THE DAILY EDITION"
+                      title="The world is part of the syllabus."
+                      description="Source-backed current affairs, researched daily. Separate a development from an opinion—and a draft answer from a checked one."
+                    />
+                    <CurrentAffairs saved={progress.bookmarks} onSave={save} />
+                  </>
+                ) : route === "settings" ? (
+                  <Settings
+                    progress={progress}
+                    update={update}
+                    onNotice={setNotice}
+                  />
+                ) : null}
+              </motion.div>
             </AnimatePresence>
-            <CurrentAffairs />
-            <footer>
-              <span className="footer-note">
-                A little less unfamiliar. Every day.
-              </span>
+            <footer className="app-footer">
+              <span>A little less unfamiliar. Every day.</span>
               <span>
-                GELUVU <span className="footer-cross">✳</span> REACT DESIGN
-                STUDY · SESSION RESETS ON REFRESH
+                Foundation library · original lessons · source-backed daily
+                briefs
               </span>
             </footer>
           </main>
         </div>
         <AnimatePresence>
-          {learning && (
+          {guided && (
             <StudyJourney
-              onClose={(result) => {
-                if (result) {
-                  setEvidence(result);
-                  setPaused(true);
-                }
-                setLearning(false);
-                requestAnimationFrame(() =>
-                  entryButton.current?.focus({ preventScroll: true }),
-                );
-              }}
               paused={still}
+              onClose={(result) => {
+                setGuided(false);
+                if (result) {
+                  studied("kannada-varnamale");
+                  update((p) => ({
+                    ...p,
+                    sessions: [
+                      ...p.sessions,
+                      {
+                        id: crypto.randomUUID(),
+                        at: new Date().toISOString(),
+                        mode: "guided",
+                        total: result.total,
+                        correct: result.correct,
+                        wrong: result.total - result.correct,
+                        skipped: 0,
+                        blank: 0,
+                        score:
+                          result.correct -
+                          0.25 * (result.total - result.correct),
+                      },
+                    ],
+                  }));
+                  setNotice(
+                    "Your guided session and lesson completion are saved on this device.",
+                  );
+                }
+              }}
             />
           )}
         </AnimatePresence>
+        {lesson && data && (
+          <LessonReader
+            lesson={lesson}
+            complete={!!progress.completed[lesson.id]}
+            saved={progress.bookmarks.includes("l:" + lesson.id)}
+            onClose={() => setLesson(null)}
+            onComplete={() => {
+              studied(lesson.id);
+              setNotice("Lesson marked as studied.");
+            }}
+            onBookmark={() => save("l:" + lesson.id)}
+            onPractice={() =>
+              startQuiz(
+                data.questions.filter((q) => q.lessonId === lesson.id),
+                false,
+                "practice",
+              )
+            }
+          />
+        )}
+        {quiz && (
+          <Quiz
+            {...quiz}
+            onClose={() => setQuiz(null)}
+            onSave={storeSession}
+            bookmarks={progress.bookmarks}
+            onBookmark={save}
+          />
+        )}
       </div>
     </MotionConfig>
   );

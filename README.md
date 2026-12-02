@@ -71,3 +71,20 @@ starts. One pack per IST date is published; repeated successful runs skip the AP
 See `data/content/README.md` for sources, formats, review stages, checks, and the
 proposed Firebase Storage/Firestore production layout. Pull new content into the
 local checkout with `git pull --ff-only`; hosting/deployment is not configured yet.
+
+## Study application milestone
+
+The prototype is now a multi-view application: Today, Library, Practice, Revision,
+Current Affairs, Progress, and Settings. The starter curriculum contains ten
+original foundation lessons and forty questions across Kannada, English, Computer,
+science, history, polity, and geography. These are distinct from the raw OCR archive.
+
+Practice supports explicit fifth-choice skips, negative marking, optional timed
+drills, confidence, and complete reasoning review. Attempts feed a spaced revision
+queue. Lessons, saved items, history, and preferences persist in browser storage;
+backup import/export is available. Current affairs support edition browsing, search,
+and bookmarks. The living field and immersive Kannada lesson remain part of the app.
+
+Cloud progress synchronization and a production hosting target have not been
+provisioned. The existing shared Firebase database and security rules were not changed.
+See `app/README.md` for architecture, validation, and the remaining production work.

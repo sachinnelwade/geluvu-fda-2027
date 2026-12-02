@@ -160,8 +160,82 @@
       "title": "ವರ್ಣಮಾಲೆ: three alphabet families",
       "path": "/content/lessons/kannada/varnamale.json",
       "status": "authored-from-user-notes"
+    },
+    {
+      "id": "kannada-consonants",
+      "subject": "kannada",
+      "topic": "varnamale",
+      "title": "ವ್ಯಂಜನ: the five-by-five pattern",
+      "status": "authored-foundation",
+      "path": "/content/foundation.json"
+    },
+    {
+      "id": "english-agreement",
+      "subject": "english",
+      "topic": "grammar",
+      "title": "One subject. The right verb.",
+      "status": "authored-foundation",
+      "path": "/content/foundation.json"
+    },
+    {
+      "id": "english-articles",
+      "subject": "english",
+      "topic": "grammar",
+      "title": "Listen before choosing a or an",
+      "status": "authored-foundation",
+      "path": "/content/foundation.json"
+    },
+    {
+      "id": "computer-core",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "title": "Inside the computer",
+      "status": "authored-foundation",
+      "path": "/content/foundation.json"
+    },
+    {
+      "id": "computer-memory",
+      "subject": "computer",
+      "topic": "fundamentals",
+      "title": "What stays when the power goes?",
+      "status": "authored-foundation",
+      "path": "/content/foundation.json"
+    },
+    {
+      "id": "science-plants",
+      "subject": "gk",
+      "topic": "science",
+      "title": "How a leaf makes food",
+      "status": "authored-foundation",
+      "path": "/content/foundation.json"
+    },
+    {
+      "id": "history-dates",
+      "subject": "gk",
+      "topic": "history",
+      "title": "Three dates. Three different events.",
+      "status": "authored-foundation",
+      "path": "/content/foundation.json"
+    },
+    {
+      "id": "polity-preamble",
+      "subject": "gk",
+      "topic": "polity",
+      "title": "Read the Preamble as a map",
+      "status": "authored-foundation",
+      "path": "/content/foundation.json"
+    },
+    {
+      "id": "geography-earth",
+      "subject": "gk",
+      "topic": "geography",
+      "title": "Two movements, two consequences",
+      "status": "authored-foundation",
+      "path": "/content/foundation.json"
     }
   ],
   "questionBundles": [],
-  "currentAffairsIndex": "/content/current-affairs/index.json"
+  "currentAffairsIndex": "/content/current-affairs/index.json",
+  "authoredQuestionCount": 40,
+  "foundationBundle": "/content/foundation.json"
 }

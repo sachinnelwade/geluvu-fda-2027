@@ -1,5 +1,16 @@
 export function Icon({ name }: { name: string }) {
   const paths: Record<string, React.ReactNode> = {
+    chart: (
+      <>
+        <path d="M4 3v18h17M8 15v3M13 10v8M18 5v13" />
+      </>
+    ),
+    settings: (
+      <>
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2" />
+      </>
+    ),
     close: <path d="m6 6 12 12M6 18 18 6" />,
     home: (
       <>

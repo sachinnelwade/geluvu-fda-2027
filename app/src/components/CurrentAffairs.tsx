@@ -10,7 +10,17 @@ type Story = {
   sources: { title: string; url: string }[];
 };
 type Brief = { date: string; editorNote: string; items: Story[] };
-export function CurrentAffairs() {
+export function CurrentAffairs({
+  saved = [],
+  onSave,
+}: {
+  saved?: string[];
+  onSave?: (id: string) => void;
+}) {
+  const [packs, setPacks] = useState<{ date: string; path: string }[]>([]);
+  const [edition, setEdition] = useState(""),
+    [search, setSearch] = useState(""),
+    [savedOnly, setSavedOnly] = useState(false);
   const [brief, setBrief] = useState<Brief | null>(null),
     [status, setStatus] = useState<"loading" | "empty" | "ready" | "error">(
       "loading",
@@ -31,7 +41,21 @@ export function CurrentAffairs() {
           setStatus("empty");
           return;
         }
-        const path = index.packs[0].path;
+        setPacks(index.packs);
+        setEdition(index.packs[0].date);
+      } catch (e) {
+        if (!controller.signal.aborted) setStatus("error");
+      }
+    })();
+    return () => controller.abort();
+  }, []);
+  useEffect(() => {
+    if (!edition) return;
+    const controller = new AbortController();
+    setStatus("loading");
+    (async () => {
+      try {
+        const path = packs.find((p) => p.date === edition)?.path;
         if (
           typeof path !== "string" ||
           !/^\/content\/current-affairs\/\d{4}-\d{2}-\d{2}\.json$/.test(path)
@@ -52,7 +76,15 @@ export function CurrentAffairs() {
       }
     })();
     return () => controller.abort();
-  }, []);
+  }, [edition, packs]);
+  const stories =
+    brief?.items.filter(
+      (i) =>
+        (!savedOnly || saved.includes("n:" + i.id)) &&
+        `${i.title} ${i.category} ${i.summary}`
+          .toLowerCase()
+          .includes(search.toLowerCase()),
+    ) || [];
   return (
     <section className="daily-brief" aria-labelledby="brief-title">
       <div className="brief-heading">
@@ -64,6 +96,39 @@ export function CurrentAffairs() {
         </div>
         <span className="brief-schedule">Daily · 09:00 IST</span>
       </div>
+      {packs.length > 0 && (
+        <div className="filter-bar brief-filters">
+          <select
+            aria-label="Current affairs edition"
+            value={edition}
+            onChange={(e) => {
+              setEdition(e.target.value);
+              setExpanded(null);
+            }}
+          >
+            {packs.map((p) => (
+              <option key={p.date} value={p.date}>
+                {p.date}
+              </option>
+            ))}
+          </select>
+          <input
+            aria-label="Search current affairs"
+            placeholder="Find a development or topic…"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+          />
+          {onSave && (
+            <button
+              className={`filter-button ${savedOnly ? "selected" : ""}`}
+              aria-pressed={savedOnly}
+              onClick={() => setSavedOnly((v) => !v)}
+            >
+              Saved only
+            </button>
+          )}
+        </div>
+      )}
       {status === "ready" && brief ? (
         <>
           <p className="brief-note">
@@ -73,7 +138,7 @@ export function CurrentAffairs() {
             <p>No source-backed items were published for this edition.</p>
           )}
           <div className="brief-stories">
-            {brief.items.map((item) => (
+            {stories.map((item) => (
               <article key={item.id}>
                 <button
                   className="brief-story-toggle"
@@ -88,6 +153,16 @@ export function CurrentAffairs() {
                 </button>
                 {expanded === item.id && (
                   <div className="brief-story-body">
+                    {onSave && (
+                      <button
+                        className="text-button brief-save"
+                        onClick={() => onSave("n:" + item.id)}
+                      >
+                        {saved.includes("n:" + item.id)
+                          ? "Remove saved brief"
+                          : "Save this brief"}
+                      </button>
+                    )}
                     <p>{item.summary}</p>
                     <ul>
                       {item.keyFacts.map((f) => (
@@ -122,6 +197,11 @@ export function CurrentAffairs() {
               </article>
             ))}
           </div>
+          {brief.items.length > 0 && !stories.length && (
+            <p className="sub-copy">
+              No items match this view. Change the search or saved filter.
+            </p>
+          )}
           {brief.editorNote && <p className="brief-note">{brief.editorNote}</p>}
         </>
       ) : (
