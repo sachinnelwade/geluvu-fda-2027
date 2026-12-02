@@ -22,14 +22,13 @@ Initialization does not verify backend permissions or enable Authentication, Fir
 Storage, or Hosting. Those services will be configured when their features are added.
 No deployment has been performed, and no existing Firebase Hosting site is changed.
 
-Use only `sachinnelwade947@gmail.com` for Firebase administration of this project:
+Use `nelwadesachin4@gmail.com` for Firebase administration of this project:
 
 ```sh
-firebase login:add
-firebase projects:list --account sachinnelwade947@gmail.com
+firebase projects:list --account nelwadesachin4@gmail.com
 ```
 
-Choose that email during Google sign-in and pass `--account sachinnelwade947@gmail.com`
+This account has verified access to `airbnbtest-fd0d3`. Pass `--account nelwadesachin4@gmail.com`
 on project administration commands. Do not change the machine-wide default account.
 
 ## Question bank

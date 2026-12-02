@@ -46,5 +46,6 @@ GitHub Actions runs this on pushes to `main` and pull requests.
 
 This repository uses `sachinnelwade947@gmail.com` as its local Git identity.
 GitHub operations use `sachinnelwade` without changing the global active account.
+Firebase administration uses `nelwadesachin4@gmail.com`.
 Firebase client configuration targets `airbnbtest-fd0d3`; see `app/README.md`
 for Firebase administration account instructions and the remaining service setup.
