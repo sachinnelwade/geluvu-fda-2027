@@ -1,6 +1,6 @@
 # Geluvu app
 
-Minimal Vite + TypeScript foundation using the modular Firebase web SDK.
+One-page design prototype built with Vite + TypeScript and the modular Firebase web SDK.
 Existing visual concepts are preserved in `design-proposals/`.
 
 ## Development
@@ -39,3 +39,15 @@ The starting data lives in `../data/analysis`. Before practice mode is implement
 2. Split each question into its stem and options.
 3. Add verified answer keys and correct topic tags.
 4. Implement exam marking and the fifth “not attempted” choice.
+
+## One-page design review
+
+The current page explores a dark, woven target illustration and a focused recall area.
+The subject scores are a proposed 190/200 target allocation, not measured performance.
+Each subject has one illustrative question with confidence selection and explanatory
+feedback. A 25-minute timer supports start, pause, resume, and reset. Quiet mode hides
+the dashboard to leave the question in view. All practice state resets on refresh;
+this prototype does not write records to Firebase.
+
+Validated in the browser at 390px and 1440px widths, including subject switching,
+answer feedback, confidence gating, session timer controls, and quiet mode.
