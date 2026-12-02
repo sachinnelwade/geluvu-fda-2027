@@ -1,6 +1,6 @@
 # Geluvu app
 
-One-page design prototype built with Vite + TypeScript and the modular Firebase web SDK.
+One-page animated design prototype built with React + Motion + Vite + TypeScript and the modular Firebase web SDK.
 Existing visual concepts are preserved in `design-proposals/`.
 
 ## Development
@@ -51,3 +51,16 @@ this prototype does not write records to Firebase.
 
 Validated in the browser at 390px and 1440px widths, including subject switching,
 answer feedback, confidence gating, session timer controls, and quiet mode.
+
+## React and motion
+
+`App.tsx` composes the subject selector, animated target field, recall room, and timer.
+`components/LivingField.tsx` draws a continuously deforming canvas with travelling
+light, pointer parallax, and click ripples. Subject changes interpolate the field
+colour and shape. `RecallRoom.tsx` owns answer and confidence state, while
+`FocusTimer.tsx` calculates remaining time from a deadline rather than counting
+interval ticks. Motion handles entry, exit, selection, and feedback transitions.
+
+The header pauses ambient motion. System reduced-motion preferences disable
+continuous movement and parallax. The canvas skips drawing while offscreen or
+while the document is hidden, and React effects clean up observers and timers.

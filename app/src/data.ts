@@ -1,0 +1,73 @@
+export const subjects = [
+  {
+    name: "Kannada",
+    kn: "ಕನ್ನಡ",
+    color: "#fe885f",
+    target: 34,
+    total: 35,
+    topic: "The architecture of sound",
+    detail: "Vowels, consonants, and the patterns beneath words.",
+    question:
+      "How many ಸ್ವರ (vowels) are in the 49-letter Kannada alphabet used in your lesson?",
+    options: ["13", "14", "15", "16"],
+    correct: 0,
+    explanation:
+      "13 ಸ್ವರ + 2 ಯೋಗವಾಹ + 34 ವ್ಯಂಜನ = 49. Keep the three groups separate when recalling the alphabet.",
+    source: "Your notes · Kannada lesson 1: ವರ್ಣಮಾಲೆ",
+  },
+  {
+    name: "General knowledge",
+    kn: "ಸಾಮಾನ್ಯ ಜ್ಞಾನ",
+    color: "#b6b5e8",
+    target: 94,
+    total: 100,
+    topic: "Small facts. Strong connections.",
+    detail: "Build understanding before chasing more questions.",
+    question: "Which organ pumps blood through the human body?",
+    options: ["Liver", "Lungs", "Heart", "Kidneys"],
+    correct: 2,
+    explanation:
+      "The heart is the muscular organ that pumps blood. The lungs exchange gases, while the kidneys filter blood.",
+    source: "Illustrative practice · Human biology",
+  },
+  {
+    name: "English",
+    kn: "ಇಂಗ್ಲಿಷ್",
+    color: "#c8dca3",
+    target: 33,
+    total: 35,
+    topic: "Notice the structure.",
+    detail: "Learn to recognise the rule inside the sentence.",
+    question: "Choose the correct sentence.",
+    options: [
+      "She have a book.",
+      "She has a book.",
+      "She having a book.",
+      "She are a book.",
+    ],
+    correct: 1,
+    explanation:
+      "The third-person singular subject “she” takes “has” in the present tense.",
+    source: "Illustrative practice · Subject–verb agreement",
+  },
+  {
+    name: "Computer",
+    kn: "ಕಂಪ್ಯೂಟರ್",
+    color: "#e4c586",
+    target: 29,
+    total: 30,
+    topic: "Understand the machine.",
+    detail: "Turn familiar technology into reliable marks.",
+    question: "What does CPU stand for?",
+    options: [
+      "Computer Personal Unit",
+      "Central Processing Unit",
+      "Central Program Utility",
+      "Control Processing User",
+    ],
+    correct: 1,
+    explanation:
+      "CPU means Central Processing Unit. It executes instructions and performs the main processing operations of a computer.",
+    source: "Illustrative practice · Computer fundamentals",
+  },
+];
