@@ -3,7 +3,11 @@ import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 raw = []
-for path in sorted((ROOT/'data/analysis').glob('*.json')):
+# Only the per-paper OCR sets are raw inventory. Other files in this folder
+# (split questions, answer proposals) have different shapes, so they are not
+# globbed in: one crashed this build and another would have quietly
+# catalogued itself as a paper.
+for path in sorted((ROOT/'data/analysis').glob('*_questions_by_topic.json')):
     papers = json.loads(path.read_text())
     for paper, questions in papers.items():
         raw.append({'id': paper, 'rawPath': str(path.relative_to(ROOT)), 'recordCount': len(questions), 'status': 'needs-ocr-and-answer-review', 'sourcePdf': f'papers/{paper}.pdf'})
