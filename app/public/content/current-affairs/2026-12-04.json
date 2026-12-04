@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-04T04:44:33.844564+00:00",
+  "coverageStart": "2026-12-03T09:00:00+05:30",
+  "coverageEnd": "2026-12-04T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_04a53c941bb91151016b1245112c7c87d29f95e10ce37ec23e",
+  "usage": {
+    "input_tokens": 21635,
+    "input_tokens_details": {
+      "cache_write_tokens": 5037,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5037
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2054,
+    "output_tokens_details": {
+      "reasoning_tokens": 286
+    },
+    "total_tokens": 23689
+  },
+  "editorNote": "Coverage window: 2026-12-03 09:00 to 2026-12-04 09:00 IST. The selected PIB articles were published within the window; some describe events completed earlier. No suitably sourced Karnataka-specific item was selected. Draft questions require independent review and are not verified answer keys.",
+  "items": [
+    {
+      "title": "BIRAC announces first RDI fund beneficiaries",
+      "category": "Science",
+      "eventDate": "2026-12-01",
+      "sourcePublishedDate": "2026-12-03T17:31:00+05:30",
+      "summary": "BIRAC signed five definitive agreements committing ₹485.20 crore to biotechnology projects and announced its first set of eligible beneficiaries. It also exchanged four term sheets worth ₹70.5 crore; these remain subject to due diligence.",
+      "examConnection": "Review institutions supporting biotechnology, research funding and innovation.",
+      "keyFacts": [
+        "BIRAC is a public-sector undertaking under the Department of Biotechnology.",
+        "ANRF designated BIRAC as a second-level fund manager for biotechnology and related areas.",
+        "The fund can cover up to 50% of an eligible project's cost."
+      ],
+      "sources": [
+        {
+          "title": "BIRAC announces first beneficiaries of the BIRAC-RDI Fund",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345259&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which body was designated as a second-level fund manager for biotechnology under the RDI Fund?",
+        "options": [
+          "BIRAC",
+          "RBI",
+          "Election Commission of India",
+          "Lok Sabha Secretariat"
+        ],
+        "correctIndex": 0,
+        "explanation": "The PIB release states that ANRF designated BIRAC as a second-level fund manager for biotechnology and related areas.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-bc7510d7872cec8c",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Banking for Viksit Bharat committee holds consultations",
+      "category": "Economy",
+      "eventDate": "2026-12-03",
+      "sourcePublishedDate": "2026-12-03T18:59:00+05:30",
+      "summary": "The government-constituted High-Level Committee on Banking for Viksit Bharat concluded two days of stakeholder consultations in Mumbai. Discussions covered credit growth, digital innovation, private investment and financial inclusion.",
+      "examConnection": "Review the roles of RBI, banks and non-banking financial companies in India's financial system.",
+      "keyFacts": [
+        "The consultations took place on 2 and 3 December 2026.",
+        "Participants included RBI, banks, NBFCs and industry representatives.",
+        "The committee recorded suggestions for its deliberations; the release did not announce final recommendations."
+      ],
+      "sources": [
+        {
+          "title": "High-Level Committee on Banking for Viksit Bharat holds stakeholder consultations in Mumbai",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345314&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Where did the High-Level Committee on Banking for Viksit Bharat hold its December 2026 stakeholder consultations?",
+        "options": [
+          "Jaipur",
+          "Mumbai",
+          "Chennai",
+          "New Delhi"
+        ],
+        "correctIndex": 1,
+        "explanation": "The Finance Ministry release identifies Mumbai as the venue for the two-day consultations.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-5b22084bd3a448a3",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "India–Tanzania defence cooperation meeting concludes",
+      "category": "International",
+      "eventDate": "2026-12-03",
+      "sourcePublishedDate": "2026-12-03T19:33:00+05:30",
+      "summary": "The fifth India–Tanzania Joint Defence Cooperation Committee meeting concluded in Jaipur. The two sides reviewed military training, maritime security and defence-industry cooperation, and discussed emerging areas including drones and counter-drone capabilities.",
+      "examConnection": "Study India's defence partnerships and maritime security in the Indian Ocean region.",
+      "keyFacts": [
+        "The meeting ran from 1 to 3 December 2026.",
+        "The sides explored potential co-production of drone and counter-drone systems.",
+        "The defence relationship is anchored in a 2003 memorandum of understanding."
+      ],
+      "sources": [
+        {
+          "title": "5th India-Tanzania Joint Defence Cooperation Committee meeting concludes in Jaipur",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345331&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which country participated with India in the fifth Joint Defence Cooperation Committee meeting in Jaipur?",
+        "options": [
+          "Tanzania",
+          "Sweden",
+          "United States",
+          "Switzerland"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Ministry of Defence identified the meeting as the fifth India–Tanzania Joint Defence Cooperation Committee meeting.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-8f28f4586a5e9d8f",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "President presents disability empowerment awards",
+      "category": "Awards and sports",
+      "eventDate": "2026-12-03",
+      "sourcePublishedDate": "2026-12-03T13:57:00+05:30",
+      "summary": "President Droupadi Murmu presented the 2026 National Awards for the Empowerment of Persons with Disabilities in New Delhi. The ceremony coincided with the International Day of Persons with Disabilities.",
+      "examConnection": "Revise national awards, disability inclusion and important observance days.",
+      "keyFacts": [
+        "The awards were presented on 3 December 2026.",
+        "The ceremony was held in New Delhi.",
+        "The President congratulated award-winning individuals and institutions."
+      ],
+      "sources": [
+        {
+          "title": "President of India presents National Awards for the Empowerment of Persons with Disabilities for 2026",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345103&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The 2026 National Awards for the Empowerment of Persons with Disabilities were presented on which observance?",
+        "options": [
+          "International Day of Persons with Disabilities",
+          "International Women's Day",
+          "World Environment Day",
+          "National Science Day"
+        ],
+        "correctIndex": 0,
+        "explanation": "The President's Secretariat states that the awards were presented on the International Day of Persons with Disabilities.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-9fc8fa4104a46105",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "India and US hold bilateral trade agreement discussions",
+      "category": "International",
+      "eventDate": "2026-12-02",
+      "sourcePublishedDate": "2026-12-03T11:38:00+05:30",
+      "summary": "A US Trade Representative delegation visited India from 30 November to 2 December for discussions on the bilateral trade agreement. The Commerce Ministry described the talks as positive; it did not announce a concluded agreement.",
+      "examConnection": "Review bilateral trade negotiations and India's economic relations with the United States.",
+      "keyFacts": [
+        "The visiting delegation was headed by US chief negotiator Brendan Lynch.",
+        "Discussions drew on the joint statement of 7 February 2026.",
+        "The joint statement referred to a framework for an interim agreement and broader negotiations."
+      ],
+      "sources": [
+        {
+          "title": "Visiting US delegation holds discussions with India on bilateral trade agreement in New Delhi",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345030&lang=1&reg=24"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The visiting delegation that discussed a bilateral trade agreement with India came from which country?",
+        "options": [
+          "United States",
+          "Tanzania",
+          "Sweden",
+          "Switzerland"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Commerce Ministry identified the delegation as being from the Office of the United States Trade Representative.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-6a8b2b819405d123",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
