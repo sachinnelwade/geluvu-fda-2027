@@ -1,0 +1,62 @@
+name: Propose answers
+# Manual only. Each run spends OpenAI credit, so it is never scheduled and
+# never triggered by a push. The default limit keeps a first run cheap.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max questions to send this run (0 = all remaining)"
+        required: true
+        default: "20"
+      paper:
+        description: "Optional paper id, e.g. 2019_FDA_GK (blank = every paper)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: geluvu-propose-answers
+  cancel-in-progress: false
+jobs:
+  propose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Check proposal validation
+        run: python -m unittest discover -s scripts -p 'test_propose_answers.py'
+
+      - name: Report what the run would send
+        run: python scripts/propose_answers.py --validate-only
+
+      - name: Propose answers for review
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY || secrets.GELUVU }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-6.1-terra' }}
+          LIMIT: ${{ inputs.limit }}
+          PAPER: ${{ inputs.paper }}
+        run: |
+          args="--limit $LIMIT"
+          if [ -n "$PAPER" ]; then
+            args="$args --paper $PAPER"
+          fi
+          python scripts/propose_answers.py $args
+
+      - name: Commit the proposals
+        run: |
+          git add data/analysis/answer_proposals.json
+          if git diff --cached --quiet; then
+            echo 'No new proposals to commit.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'content: propose past-paper answers for review'
+          git pull --rebase origin main
+          git push origin HEAD:main
