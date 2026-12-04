@@ -136,23 +136,34 @@ export function LessonLibrary({
 }
 export function PracticeSetup({
   data,
+  pastPapers,
   onStart,
 }: {
   data: Foundation;
+  pastPapers: Question[];
   onStart: (q: Question[], timed: boolean, mode: string) => void;
 }) {
+  // Past papers are the closer match to the real exam, so once any are keyed
+  // they lead. With none keyed the control is not shown at all.
+  const [source, setSource] = useState(pastPapers.length ? "past" : "foundation");
   const [subject, setSubject] = useState("all"),
     [topic, setTopic] = useState("all"),
     [count, setCount] = useState(10),
     [timed, setTimed] = useState(false);
+  const available =
+    source === "past"
+      ? pastPapers
+      : source === "both"
+        ? [...data.questions, ...pastPapers]
+        : data.questions;
   const topics = [
     ...new Set(
-      data.questions
+      available
         .filter((q) => subject === "all" || q.subject === subject)
         .map((q) => q.topic),
     ),
-  ];
-  const pool = data.questions.filter(
+  ].sort();
+  const pool = available.filter(
     (q) =>
       (subject === "all" || q.subject === subject) &&
       (topic === "all" || q.topic === topic),
@@ -162,10 +173,31 @@ export function PracticeSetup({
       <PageHeading
         kicker="THE PRACTICE ROOM"
         title="Know it under pressure."
-        description="Build a focused foundation set. Choose your answer, record confidence, then examine the reasoning."
+        description="Build a focused set. Choose your answer, record confidence, then examine the reasoning."
       />
       <div className="setup-grid">
         <section className="setup-panel">
+          {pastPapers.length ? (
+            <label>
+              Question source
+              <select
+                value={source}
+                onChange={(e) => {
+                  setSource(e.target.value);
+                  setSubject("all");
+                  setTopic("all");
+                }}
+              >
+                <option value="past">
+                  Past papers you have keyed ({pastPapers.length})
+                </option>
+                <option value="foundation">
+                  Authored foundation ({data.questions.length})
+                </option>
+                <option value="both">Both sets</option>
+              </select>
+            </label>
+          ) : null}
           <label>
             Subject
             <select
@@ -213,9 +245,18 @@ export function PracticeSetup({
             <span>Timed drill · one minute per question</span>
           </label>
           <p className="sub-copy">
-            {Math.min(count, pool.length)} questions available in this set. This
-            is a foundation drill, not a full-length past-paper mock.
+            {Math.min(count, pool.length)} of {pool.length} questions available
+            in this set.{" "}
+            {source === "foundation"
+              ? "This is a foundation drill, not a full-length past-paper mock."
+              : "Past-paper answers are the ones you settled yourself, not an official key."}
           </p>
+          {pastPapers.length === 0 ? (
+            <p className="content-note">
+              Key some past-paper questions in Review to practise on real
+              papers.
+            </p>
+          ) : null}
           <button
             className="primary-button"
             disabled={!pool.length}
@@ -225,7 +266,15 @@ export function PracticeSetup({
                 const j = Math.floor(Math.random() * (i + 1));
                 [copy[i], copy[j]] = [copy[j], copy[i]];
               }
-              onStart(copy.slice(0, count), timed, "practice");
+              onStart(
+                copy.slice(0, count),
+                timed,
+                source === "past"
+                  ? "past-paper"
+                  : source === "both"
+                    ? "mixed"
+                    : "practice",
+              );
             }}
           >
             Begin practice

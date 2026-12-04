@@ -7,6 +7,7 @@ import {
   validateProgress,
   validateFoundation,
   validateReviewBank,
+  pastPaperQuestions,
   latestAttempts,
   mergeProgress,
   type Question,
@@ -250,5 +251,99 @@ describe("published review bank", () => {
         questions: [{ id: "a", stem: "s", options: ["one", "two"] }],
       }),
     ).toThrow();
+  });
+});
+
+describe("past papers entering practice", () => {
+  const bank = {
+    schemaVersion: 1,
+    counts: { total: 3, withProposal: 1, awaitingProposal: 2 },
+    reviewNote: "",
+    questions: [
+      {
+        id: "P-1",
+        paper: "2019_FDA_GK",
+        subject: "gk",
+        topic: "Polity",
+        stem: "Keyed by hand",
+        options: ["w", "x", "y", "z"],
+        proposal: null,
+      },
+      {
+        id: "P-2",
+        paper: "2019_FDA_GK",
+        subject: "gk",
+        topic: "Polity",
+        stem: "Approved proposal",
+        options: ["w", "x", "y", "z"],
+        proposal: {
+          answerIndex: 2,
+          confidence: "high",
+          reasoning: "Because y.",
+          status: "ai-proposed",
+        },
+      },
+      {
+        id: "P-3",
+        paper: "2019_FDA_GK",
+        subject: "gk",
+        topic: "Polity",
+        stem: "Never settled",
+        options: ["w", "x", "y", "z"],
+        proposal: null,
+      },
+    ],
+  };
+  const at = "2026-12-04T10:00:00.000Z";
+  it("includes only questions that were settled", () => {
+    const out = pastPaperQuestions(bank, {
+      "P-1": { answer: 1, at, source: "manual" },
+    });
+    expect(out.map((q) => q.stem)).toEqual(["Keyed by hand"]);
+  });
+  it("excludes a flagged question", () => {
+    const out = pastPaperQuestions(bank, {
+      "P-1": { answer: null, at, source: "flagged" },
+    });
+    expect(out).toEqual([]);
+  });
+  it("uses the settled option as the correct answer", () => {
+    const out = pastPaperQuestions(bank, {
+      "P-1": { answer: 3, at, source: "manual" },
+    });
+    expect(out[0].correctIndex).toBe(3);
+    expect(out[0].options[out[0].correctIndex]).toBe("z");
+  });
+  it("marks a self-keyed question as having no official key", () => {
+    const out = pastPaperQuestions(bank, {
+      "P-1": { answer: 0, at, source: "manual" },
+    });
+    expect(out[0].reviewStatus).toBe("self-keyed");
+    expect(out[0].explanation).toContain("no official key");
+  });
+  it("carries the reasoning when a proposal was approved", () => {
+    const out = pastPaperQuestions(bank, {
+      "P-2": { answer: 2, at, source: "approved" },
+    });
+    expect(out[0].reviewStatus).toBe("approved-proposal");
+    expect(out[0].explanation).toContain("Because y.");
+  });
+  it("does not credit the proposal when a different option was chosen", () => {
+    const out = pastPaperQuestions(bank, {
+      "P-2": { answer: 0, at, source: "approved" },
+    });
+    expect(out[0].reviewStatus).toBe("self-keyed");
+  });
+  it("names the paper so a drill shows where a question came from", () => {
+    const out = pastPaperQuestions(bank, {
+      "P-1": { answer: 0, at, source: "manual" },
+    });
+    expect(out[0].source).toBe("Past paper · 2019 FDA GK");
+  });
+  it("cannot collide with foundation question ids", () => {
+    const out = pastPaperQuestions(bank, {
+      "P-1": { answer: 0, at, source: "manual" },
+    });
+    expect(out[0].id.startsWith("pp-")).toBe(true);
   });
 });

@@ -66,6 +66,42 @@ export function validateReviewBank(value: unknown): ReviewBank {
       throw new Error("A review question is malformed.");
   return d;
 }
+/** Turn settled past-paper questions into practice questions.
+ *
+ * Only questions this person has settled appear: a flagged question and one
+ * that has never been keyed are both excluded, so a drill can never score an
+ * answer nobody decided. The explanation carries the reason the answer was
+ * accepted, which is the model's wording when a proposal was approved and an
+ * honest absence when the option was chosen directly.
+ */
+export function pastPaperQuestions(
+  bank: ReviewBank,
+  keys: Record<string, AnswerKey>,
+): Question[] {
+  const out: Question[] = [];
+  for (const q of bank.questions) {
+    const key = keys[q.id];
+    if (!key || key.answer === null || key.source === "flagged") continue;
+    const paper = q.paper.replace(/_/g, " ");
+    const approved =
+      key.source === "approved" && q.proposal?.answerIndex === key.answer;
+    out.push({
+      id: `pp-${q.id}`,
+      lessonId: "past-paper",
+      subject: q.subject,
+      topic: q.topic,
+      stem: q.stem,
+      options: q.options,
+      correctIndex: key.answer,
+      explanation: approved
+        ? `${q.proposal?.reasoning} You approved this proposal; it is not an official key.`
+        : "You set this answer yourself. The paper published no official key.",
+      source: `Past paper · ${paper}`,
+      reviewStatus: approved ? "approved-proposal" : "self-keyed",
+    });
+  }
+  return out;
+}
 export type Choice = number | null | "blank";
 export type Attempt = {
   id: string;

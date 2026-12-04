@@ -29,11 +29,16 @@ def main() -> None:
     for r in records:
         if r.get("split_status") != "ok":
             continue
+        # The app groups practice by its own subject ids. The GK papers are
+        # the English-script general-knowledge sections; the language papers
+        # that survive splitting are entirely Kannada. No past-paper English
+        # or Computer questions come through, so none are claimed here.
+        subject = "kannada" if r["subject"] == "languages" else "gk"
         p = proposals.get(r["id"])
         entry = {
             "id": r["id"],
             "paper": r["paper"],
-            "subject": r["subject"],
+            "subject": subject,
             "topic": r["topic"] or "General",
             "stem": r["stem"],
             "options": r["options"],

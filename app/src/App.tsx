@@ -1,4 +1,4 @@
-import { useEffect, useState, type CSSProperties } from "react";
+import { useEffect, useMemo, useState, type CSSProperties } from "react";
 import {
   AnimatePresence,
   motion,
@@ -25,6 +25,7 @@ import { useProgress } from "./lib/useProgress";
 import {
   latestAttempts,
   makeAttempt,
+  pastPaperQuestions,
   validateFoundation,
   validateReviewBank,
   type AnswerKey,
@@ -98,8 +99,10 @@ export default function App() {
       });
     return () => controller.abort();
   }, []);
+  const hasKeys = Object.keys(progress.keys).length > 0;
   useEffect(() => {
-    if (route !== "review" || bank) return;
+    if (bank) return;
+    if (route !== "review" && !(route === "practice" && hasKeys)) return;
     const controller = new AbortController();
     fetch("/content/review/past-papers.json", { signal: controller.signal })
       .then((r) => {
@@ -115,7 +118,11 @@ export default function App() {
           );
       });
     return () => controller.abort();
-  }, [route, bank]);
+  }, [route, bank, hasKeys]);
+  const pastPapers = useMemo(
+    () => (bank ? pastPaperQuestions(bank, progress.keys) : []),
+    [bank, progress.keys],
+  );
   const settleKey = (
     id: string,
     answer: number | null,
@@ -489,7 +496,14 @@ export default function App() {
                     onSave={save}
                   />
                 ) : route === "practice" && data ? (
-                  <PracticeSetup data={data} onStart={startQuiz} />
+                  <PracticeSetup
+                    // The bank arrives after this mounts, so remount once it
+                    // does and let the default source pick itself again.
+                    key={pastPapers.length ? "with-past-papers" : "foundation"}
+                    data={data}
+                    pastPapers={pastPapers}
+                    onStart={startQuiz}
+                  />
                 ) : route === "revision" && data ? (
                   <RevisionView
                     data={data}

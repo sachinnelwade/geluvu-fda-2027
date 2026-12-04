@@ -201,7 +201,11 @@ export function Quiz({
             <span>
               {mode === "revision"
                 ? "RETURN TO THE CONNECTION"
-                : "FOUNDATION PRACTICE"}{" "}
+                : mode === "past-paper"
+                  ? "PAST PAPER PRACTICE"
+                  : mode === "mixed"
+                    ? "MIXED PRACTICE"
+                    : "FOUNDATION PRACTICE"}{" "}
               · {q.subject.toUpperCase()}
             </span>
             <span>
@@ -215,7 +219,7 @@ export function Quiz({
           </div>
           <div className="quiz-layout">
             <section key={q.id}>
-              <p className="sub-copy">{q.topic} · authored foundation</p>
+              <p className="sub-copy">{q.topic} · {q.source}</p>
               <h1 ref={questionHeading} tabIndex={-1} className="quiz-stem">
                 {q.stem}
               </h1>
