@@ -6,10 +6,12 @@ import {
   emptyProgress,
   validateProgress,
   validateFoundation,
+  validateReviewBank,
   latestAttempts,
   mergeProgress,
   type Question,
 } from "./study";
+import reviewBank from "../../public/content/review/past-papers.json";
 const q = {
   id: "q",
   lessonId: "l",
@@ -144,5 +146,109 @@ describe("published foundation curriculum", () => {
     expect(cpu.options[cpu.correctIndex]).toBe("Central Processing Unit");
     const article = f.questions.find((q) => q.id === "english-articles-q2")!;
     expect(article.options[article.correctIndex]).toBe("a university");
+  });
+});
+
+describe("past-paper answer keys", () => {
+  it("starts empty and accepts a backup written before keys existed", () => {
+    expect(emptyProgress().keys).toEqual({});
+    const old = { ...emptyProgress() } as Record<string, unknown>;
+    delete old.keys;
+    expect(validateProgress(old).keys).toEqual({});
+  });
+  it("keeps a settled answer and a flag", () => {
+    const p = {
+      ...emptyProgress(),
+      keys: {
+        "2019_FDA_GK-001": {
+          answer: 2,
+          at: "2026-12-04T10:00:00.000Z",
+          source: "approved",
+        },
+        "2019_FDA_GK-002": {
+          answer: null,
+          at: "2026-12-04T10:01:00.000Z",
+          source: "flagged",
+        },
+      },
+    };
+    const out = validateProgress(p);
+    expect(out.keys["2019_FDA_GK-001"].source).toBe("approved");
+    expect(out.keys["2019_FDA_GK-002"].answer).toBeNull();
+  });
+  it("rejects an out-of-range option", () => {
+    const p = {
+      ...emptyProgress(),
+      keys: {
+        q: { answer: 9, at: "2026-12-04T10:00:00.000Z", source: "manual" },
+      },
+    };
+    expect(() => validateProgress(p)).toThrow();
+  });
+  it("rejects a settled answer that has no option", () => {
+    const p = {
+      ...emptyProgress(),
+      keys: {
+        q: { answer: null, at: "2026-12-04T10:00:00.000Z", source: "manual" },
+      },
+    };
+    expect(() => validateProgress(p)).toThrow();
+  });
+  it("rejects an unknown source", () => {
+    const p = {
+      ...emptyProgress(),
+      keys: {
+        q: { answer: 1, at: "2026-12-04T10:00:00.000Z", source: "guessed" },
+      },
+    };
+    expect(() => validateProgress(p)).toThrow();
+  });
+  it("lets the later decision win when a backup is merged", () => {
+    const key = (answer: number, at: string) => ({
+      q: { answer, at, source: "manual" as const },
+    });
+    const current = {
+      ...emptyProgress(),
+      keys: key(1, "2026-12-04T10:00:00.000Z"),
+    };
+    const older = {
+      ...emptyProgress(),
+      keys: key(2, "2026-12-01T10:00:00.000Z"),
+    };
+    const newer = {
+      ...emptyProgress(),
+      keys: key(3, "2026-12-09T10:00:00.000Z"),
+    };
+    expect(mergeProgress(current, older).keys.q.answer).toBe(1);
+    expect(mergeProgress(current, newer).keys.q.answer).toBe(3);
+  });
+});
+
+describe("published review bank", () => {
+  it("every question carries a stem and exactly four options", () => {
+    const bank = validateReviewBank(reviewBank);
+    expect(bank.questions.length).toBe(bank.counts.total);
+    expect(bank.questions.length).toBeGreaterThan(700);
+    for (const q of bank.questions) expect(q.options.length).toBe(4);
+  });
+  it("uses unique ids so a key cannot settle two questions", () => {
+    const bank = validateReviewBank(reviewBank);
+    expect(new Set(bank.questions.map((q) => q.id)).size).toBe(
+      bank.questions.length,
+    );
+  });
+  it("ships no answers of its own", () => {
+    const bank = validateReviewBank(reviewBank);
+    for (const q of bank.questions)
+      expect(q.proposal?.status).not.toBe("verified");
+  });
+  it("rejects a malformed bank", () => {
+    expect(() => validateReviewBank({ schemaVersion: 1 })).toThrow();
+    expect(() =>
+      validateReviewBank({
+        schemaVersion: 1,
+        questions: [{ id: "a", stem: "s", options: ["one", "two"] }],
+      }),
+    ).toThrow();
   });
 });

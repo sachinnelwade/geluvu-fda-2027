@@ -27,6 +27,45 @@ export type Foundation = {
   lessons: Lesson[];
   questions: Question[];
 };
+/** A past-paper question awaiting a human-settled answer. */
+export type ReviewQuestion = {
+  id: string;
+  paper: string;
+  subject: string;
+  topic: string;
+  stem: string;
+  options: string[];
+  proposal: {
+    answerIndex: number | null;
+    confidence: string;
+    reasoning: string;
+    status: string;
+  } | null;
+  sourceFull?: string;
+};
+export type ReviewBank = {
+  schemaVersion: number;
+  counts: { total: number; withProposal: number; awaitingProposal: number };
+  reviewNote: string;
+  questions: ReviewQuestion[];
+};
+export function validateReviewBank(value: unknown): ReviewBank {
+  const d = value as ReviewBank;
+  if (!d || d.schemaVersion !== 1 || !Array.isArray(d.questions))
+    throw new Error("This is not a valid review bank.");
+  for (const q of d.questions)
+    if (
+      !q ||
+      typeof q.id !== "string" ||
+      typeof q.stem !== "string" ||
+      !q.stem ||
+      !Array.isArray(q.options) ||
+      q.options.length !== 4 ||
+      !q.options.every((o) => typeof o === "string" && o.length > 0)
+    )
+      throw new Error("A review question is malformed.");
+  return d;
+}
 export type Choice = number | null | "blank";
 export type Attempt = {
   id: string;
@@ -51,12 +90,25 @@ export type Session = {
   blank: number;
   score: number;
 };
+/** A past-paper answer this person has settled, by their own judgement.
+ *
+ * The source papers carry no answer keys, so every entry here exists because
+ * someone decided it: `approved` accepted a model's proposal, `manual` chose
+ * the option directly, and `flagged` records that the question is unusable
+ * (OCR damage, or no defensible option) so it stops coming back.
+ */
+export type AnswerKey = {
+  answer: number | null;
+  at: string;
+  source: "approved" | "manual" | "flagged";
+};
 export type Progress = {
   version: 1;
   completed: Record<string, string>;
   bookmarks: string[];
   attempts: Attempt[];
   sessions: Session[];
+  keys: Record<string, AnswerKey>;
   settings: { target: number; dailyMinutes: number; motion: boolean };
   updatedAt: string;
 };
@@ -67,6 +119,7 @@ export const emptyProgress = (): Progress => ({
   bookmarks: [],
   attempts: [],
   sessions: [],
+  keys: {},
   settings: { target: 190, dailyMinutes: 90, motion: true },
   updatedAt: new Date().toISOString(),
 });
@@ -223,8 +276,33 @@ export function validateProgress(value: unknown): Progress {
       s.score !== s.correct - 0.25 * (s.wrong + s.blank)
     )
       throw new Error("Invalid session history.");
+  // Answer keys arrived after the first saves, so a backup without them is
+  // valid and starts empty rather than failing to import.
+  const keys: Record<string, AnswerKey> = {};
+  if (d.keys !== undefined) {
+    if (typeof d.keys !== "object" || d.keys === null || Array.isArray(d.keys))
+      throw new Error("Invalid answer keys.");
+    for (const [id, k] of Object.entries(d.keys)) {
+      if (
+        !k ||
+        !stamp(k.at) ||
+        !["approved", "manual", "flagged"].includes(k.source) ||
+        !(
+          k.answer === null ||
+          (Number.isInteger(k.answer) &&
+            Number(k.answer) >= 0 &&
+            Number(k.answer) <= 3)
+        ) ||
+        // A settled answer needs an option; only a flag may have none.
+        (k.answer === null && k.source !== "flagged")
+      )
+        throw new Error("Invalid answer keys.");
+      keys[id] = { answer: k.answer, at: k.at, source: k.source };
+    }
+  }
   return {
     ...d,
+    keys,
     updatedAt: stamp(d.updatedAt) ? d.updatedAt : new Date().toISOString(),
   };
 }
@@ -242,11 +320,16 @@ export function mergeProgress(current: Progress, backup: Progress): Progress {
     [
       ...new Map([...incoming, ...existing].map((x) => [x.id, x])).values(),
     ].sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
+  // A key is a decision someone made, so the later decision wins.
+  const keys = { ...current.keys };
+  for (const [id, k] of Object.entries(imported.keys))
+    if (!keys[id] || Date.parse(k.at) > Date.parse(keys[id].at)) keys[id] = k;
   return {
     ...current,
     completed,
     bookmarks: [...new Set([...current.bookmarks, ...imported.bookmarks])],
     attempts: unique(imported.attempts, current.attempts),
     sessions: unique(imported.sessions, current.sessions),
+    keys,
   };
 }

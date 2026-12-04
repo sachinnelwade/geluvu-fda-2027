@@ -19,13 +19,17 @@ import {
   subjectNames,
   PageHeading,
 } from "./features/StudyViews";
+import { ReviewQueue } from "./features/ReviewQueue";
 import { Settings } from "./features/Settings";
 import { useProgress } from "./lib/useProgress";
 import {
   latestAttempts,
   makeAttempt,
   validateFoundation,
+  validateReviewBank,
+  type AnswerKey,
   type Foundation,
+  type ReviewBank,
   type Lesson,
   type Question,
   type Session,
@@ -37,6 +41,7 @@ const pages = [
   ["practice", "spark", "Practice"],
   ["revision", "clock", "Revision"],
   ["affairs", "map", "Current affairs"],
+  ["review", "check", "Review"],
   ["progress", "chart", "Progress"],
   ["settings", "settings", "Settings"],
 ];
@@ -64,7 +69,9 @@ export default function App() {
       timed: boolean;
       mode: string;
     } | null>(null),
-    [notice, setNotice] = useState("");
+    [notice, setNotice] = useState(""),
+    [bank, setBank] = useState<ReviewBank | null>(null),
+    [bankError, setBankError] = useState("");
   const { progress, update, error } = useProgress();
   const reduced = useReducedMotion();
   const still = !progress.settings.motion || !!reduced;
@@ -91,6 +98,33 @@ export default function App() {
       });
     return () => controller.abort();
   }, []);
+  useEffect(() => {
+    if (route !== "review" || bank) return;
+    const controller = new AbortController();
+    fetch("/content/review/past-papers.json", { signal: controller.signal })
+      .then((r) => {
+        if (!r.ok) throw new Error();
+        return r.json();
+      })
+      .then(validateReviewBank)
+      .then(setBank)
+      .catch(() => {
+        if (!controller.signal.aborted)
+          setBankError(
+            "The past-paper review bank could not be loaded. Rebuild it with scripts/build_review_bank.py.",
+          );
+      });
+    return () => controller.abort();
+  }, [route, bank]);
+  const settleKey = (
+    id: string,
+    answer: number | null,
+    source: AnswerKey["source"],
+  ) =>
+    update((p) => ({
+      ...p,
+      keys: { ...p.keys, [id]: { answer, at: new Date().toISOString(), source } },
+    }));
   useEffect(() => {
     if (!notice) return;
     const t = setTimeout(() => setNotice(""), 6000);
@@ -475,6 +509,18 @@ export default function App() {
                     />
                     <CurrentAffairs saved={progress.bookmarks} onSave={save} />
                   </>
+                ) : route === "review" ? (
+                  bank ? (
+                    <ReviewQueue
+                      bank={bank}
+                      keys={progress.keys}
+                      onSettle={settleKey}
+                    />
+                  ) : (
+                    <div className="empty-view">
+                      <p>{bankError || "Loading the past-paper bank\u2026"}</p>
+                    </div>
+                  )
                 ) : route === "settings" ? (
                   <Settings
                     progress={progress}

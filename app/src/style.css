@@ -4809,3 +4809,139 @@ td {
 .app-recovery .primary-button {
   margin-top: 25px;
 }
+
+/* Past-paper answer review. The archive has no answer keys, so this view is
+   where they get decided; it reuses the practice answer styling so a question
+   looks the same here as it will in a drill. */
+.review-view {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.review-view .quiz-stem {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+.review-view .quiz-stem:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 6px;
+}
+.review-tally {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.review-tally strong {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 400;
+  color: #f3f1ee;
+}
+.review-tally button {
+  margin-left: auto;
+}
+.review-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.review-paper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.review-paper select {
+  padding: 7px 10px;
+  font: inherit;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #f3f1ee;
+  background: #1c231c;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  background: #16181a;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.review-proposal {
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.5;
+  border: 1px solid #485341;
+  border-left: 3px solid var(--orange);
+  border-radius: 9px;
+  background: #1a1f1a;
+}
+/* A proposal the model was unsure of must not look as settled as a confident
+   one, so it loses the accent entirely. */
+.review-proposal-weak {
+  border-left-color: #6d6f71;
+  background: #191b1d;
+}
+.review-proposal p {
+  margin: 6px 0 0;
+}
+.review-raw {
+  font-size: 13px;
+  color: var(--muted);
+}
+.review-raw summary {
+  cursor: pointer;
+}
+.review-raw p {
+  margin: 8px 0 0;
+  padding: 12px;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  line-height: 1.5;
+  background: #111315;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.review-hint {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.review-hint kbd {
+  padding: 2px 6px;
+  font: inherit;
+  background: #1c231c;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+@media (max-width: 640px) {
+  .review-view .quiz-stem {
+    font-size: 21px;
+  }
+  .review-card {
+    padding: 18px;
+  }
+  .review-paper,
+  .review-tally button {
+    margin-left: 0;
+  }
+}

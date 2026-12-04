@@ -30,4 +30,6 @@ jobs:
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - run: python scripts/build_foundations.py
       - run: python scripts/build_content_catalog.py
-      - run: git diff --exit-code -- app/public/content/catalog.json app/public/content/foundation.json
+      - run: python scripts/split_options.py
+      - run: python scripts/build_review_bank.py
+      - run: git diff --exit-code -- app/public/content/catalog.json app/public/content/foundation.json app/public/content/review/past-papers.json data/analysis/questions_split.json
