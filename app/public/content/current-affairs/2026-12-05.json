@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-05T12:31:08.124850+00:00",
+  "coverageStart": "2026-12-04T09:00:00+05:30",
+  "coverageEnd": "2026-12-05T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_0d5cd24fbda105f5016b1403e3f27887d1bc269576bad757f5",
+  "usage": {
+    "input_tokens": 29793,
+    "input_tokens_details": {
+      "cache_write_tokens": 5087,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5087
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 3072,
+    "output_tokens_details": {
+      "reasoning_tokens": 356
+    },
+    "total_tokens": 32865
+  },
+  "editorNote": "Coverage window: 2026-12-04 09:00 to 2026-12-05 09:00 IST. The selected PIB releases were published on December 4. No qualifying Karnataka-specific event was found in the searches; the Aero India item covers a completed meeting in New Delhi, not the planned exhibition. MCQs are drafts, not verified answer keys; correctIndex is zero-based.",
+  "items": [
+    {
+      "title": "Panchayat Advancement Index 3.0 launched",
+      "category": "Polity",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-04T20:31:00+05:30",
+      "summary": "The Ministry of Panchayati Raj launched PAI 3.0 for FY 2025–26 at a national workshop in New Delhi. The initiative supports data-driven rural governance; a revamped multilingual portal and standard operating procedure were also launched.",
+      "examConnection": "Revise Panchayati Raj institutions and evidence-based local governance.",
+      "keyFacts": [
+        "PAI 3.0 covers FY 2025–26.",
+        "The launch included a multilingual portal and an SOP."
+      ],
+      "sources": [
+        {
+          "title": "Panchayat Advancement Index (PAI) 3.0 launched",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345856&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which ministry launched the Panchayat Advancement Index 3.0?",
+        "options": [
+          "Ministry of Panchayati Raj",
+          "Ministry of Steel",
+          "Ministry of Defence",
+          "Ministry of Communications"
+        ],
+        "correctIndex": 0,
+        "explanation": "PIB reports that the Ministry of Panchayati Raj launched PAI 3.0.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-6bd984a148a4e84e",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "National Skill Instructor Registry launched",
+      "category": "Economy",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-04T16:24:00+05:30",
+      "summary": "The Skill Instructor Registry was launched in New Delhi to make information on trainers and instructors easier to discover and use. Hosted on the Skill India Digital Hub, it brings together trainer information from existing systems in its first phase.",
+      "examConnection": "Study digital public platforms and institutions involved in skill development.",
+      "keyFacts": [
+        "The registry is hosted on the Skill India Digital Hub.",
+        "Its first phase draws on the National Instructor Management System and the Skill India Digital Hub."
+      ],
+      "sources": [
+        {
+          "title": "Union Minister launches Skill Instructor Registry",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345663&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The Skill Instructor Registry is hosted on which platform?",
+        "options": [
+          "SAMAVESH",
+          "Skill India Digital Hub",
+          "PAI 3.0 Portal",
+          "TRL Compass"
+        ],
+        "correctIndex": 1,
+        "explanation": "The PIB release identifies the Skill India Digital Hub as the registry's host.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-76960f4e4bb8a656",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Project Cheetah workshop reviews four years of conservation",
+      "category": "Environment",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-04T19:00:00+05:30",
+      "summary": "A national workshop in New Delhi reviewed four years of Project Cheetah. PIB reported a population of 66 cheetahs, including 47 cubs born in India, and described the project's expansion beyond Kuno National Park.",
+      "examConnection": "Revise species reintroduction, protected areas and international conservation cooperation.",
+      "keyFacts": [
+        "The project began in September 2022 with eight cheetahs translocated from Namibia to Kuno.",
+        "PIB reported 66 cheetahs and 47 cubs born in India."
+      ],
+      "sources": [
+        {
+          "title": "Project Cheetah moves towards stabilisation",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345795&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The first cheetahs under Project Cheetah were translocated from Namibia to which national park?",
+        "options": [
+          "Kuno National Park",
+          "Gandhi Sagar Wildlife Sanctuary",
+          "Nauradehi Wildlife Sanctuary",
+          "None of these"
+        ],
+        "correctIndex": 0,
+        "explanation": "PIB states that eight cheetahs were translocated from Namibia to Kuno National Park in September 2022.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-4248c6736c1b9eaf",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Technology readiness assessment workshop held",
+      "category": "Science",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-04T22:47:00+05:30",
+      "summary": "CSIR-NIScPR and the Office of the Principal Scientific Adviser organised a national workshop in New Delhi on technology readiness assessment and capacity building. Sessions covered assessment frameworks, evidence requirements, regulatory readiness and practical case studies.",
+      "examConnection": "Understand Technology Readiness Levels and the movement of research from laboratory to market.",
+      "keyFacts": [
+        "The workshop covered Technology Readiness Level concepts and frameworks.",
+        "Its tools and case studies included NETRA and the TRL Compass platform."
+      ],
+      "sources": [
+        {
+          "title": "CSIR-NIScPR organised national workshop on technology readiness",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345892&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The workshop organised by CSIR-NIScPR focused on assessing which aspect of technology?",
+        "options": [
+          "Technology readiness",
+          "Postal insurance premiums",
+          "Panchayat election turnout",
+          "Cheetah population"
+        ],
+        "correctIndex": 0,
+        "explanation": "The workshop focused on technology readiness assessment, including TRL frameworks and evidence requirements.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-bac0758ad6c361e7",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Bhashadaan campaign launched for Garhwali and Kumaoni",
+      "category": "Science",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-04T15:27:00+05:30",
+      "summary": "A Bhashadaan campaign for Garhwali and Kumaoni was launched at the Uttarakhand Viksit Bharat Summit in Dehradun. Citizens are invited to contribute and validate voice and text data to build resources for language technology.",
+      "examConnection": "Connect language diversity with digital governance and artificial intelligence.",
+      "keyFacts": [
+        "The campaign covers Garhwali and Kumaoni.",
+        "It seeks citizen contributions of voice and text data."
+      ],
+      "sources": [
+        {
+          "title": "BHASHINI at Uttarakhand Viksit Bharat Summit 2047",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345620&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The Bhashadaan campaign launched at the Uttarakhand summit covers which languages?",
+        "options": [
+          "Garhwali and Kumaoni",
+          "Kannada and Tulu",
+          "Tamil and Telugu",
+          "Gujarati and Marathi"
+        ],
+        "correctIndex": 0,
+        "explanation": "PIB identifies Garhwali and Kumaoni as the campaign's languages.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-4795ced54ffa8b65",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "61st DGsP/IGsP Conference inaugurated at Tirupati",
+      "category": "Polity",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-04T21:08:00+05:30",
+      "summary": "The Union Home Minister inaugurated the 61st Directors General and Inspectors General of Police Conference at Tirupati. Its first-day discussions included counter-terrorism challenges and transforming police stations into citizen-centric hubs.",
+      "examConnection": "Review internal security, policing and criminal justice administration.",
+      "keyFacts": [
+        "The conference theme was ‘Atmanirbhar Bharat: Strength, Security and Justice’.",
+        "The venue was Tirupati, Andhra Pradesh."
+      ],
+      "sources": [
+        {
+          "title": "Union Home Minister inaugurates 61st DGsP/IGsP Conference",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345865&lang=1&reg=22"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Where was the 61st DGsP/IGsP Conference inaugurated?",
+        "options": [
+          "Tirupati",
+          "Dehradun",
+          "New Delhi",
+          "Nagpur"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Ministry of Home Affairs release identifies Tirupati, Andhra Pradesh, as the venue.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-ca57410255397c19",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Aero India ambassadors' round table held in New Delhi",
+      "category": "International",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-04T19:12:00+05:30",
+      "summary": "The Defence Minister addressed an ambassadors' round table in New Delhi attended by around 120 diplomatic representatives from 93 countries. The meeting discussed international defence and aerospace partnerships in connection with Aero India 2027.",
+      "examConnection": "Review defence diplomacy and international industrial cooperation.",
+      "keyFacts": [
+        "The completed round table was held in New Delhi.",
+        "PIB reported representation from 93 countries."
+      ],
+      "sources": [
+        {
+          "title": "Raksha Mantri addresses Aero India ambassadors' round table",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345802&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "According to PIB, representatives from how many countries attended the Aero India ambassadors' round table?",
+        "options": [
+          "93",
+          "28",
+          "47",
+          "120"
+        ],
+        "correctIndex": 0,
+        "explanation": "PIB reported around 120 diplomatic representatives from 93 countries.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-3a1d9001f79406ef",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "High-speed shaft inaugurated at Gumgaon mine",
+      "category": "Economy",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-04T18:11:00+05:30",
+      "summary": "Union Minister H.D. Kumaraswamy inaugurated a high-speed shaft at MOIL's Gumgaon mine near Nagpur. PIB reported a project cost of ₹165.20 crore plus GST and said the shaft was designed to improve underground hoisting, efficiency and worker safety.",
+      "examConnection": "Study mining infrastructure, public-sector enterprises and industrial safety.",
+      "keyFacts": [
+        "The shaft is at MOIL's Gumgaon mine.",
+        "Its reported project cost was ₹165.20 crore plus GST."
+      ],
+      "sources": [
+        {
+          "title": "Union Minister inaugurates high-speed shaft at MOIL's Gumgaon mine",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345755&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The newly inaugurated high-speed shaft is located at which mine?",
+        "options": [
+          "Gumgaon",
+          "Kuno",
+          "Gandhi Sagar",
+          "Nauradehi"
+        ],
+        "correctIndex": 0,
+        "explanation": "PIB identifies MOIL's Gumgaon mine as the location of the shaft.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-9f501fdf7d20a46d",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
