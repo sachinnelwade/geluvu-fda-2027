@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-06T12:28:18.107874+00:00",
+  "coverageStart": "2026-12-05T09:00:00+05:30",
+  "coverageEnd": "2026-12-06T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_034dcb6a1652730a016b1554cb0b0087d08f5edc38602bae46",
+  "usage": {
+    "input_tokens": 29947,
+    "input_tokens_details": {
+      "cache_write_tokens": 5178,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5178
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1540,
+    "output_tokens_details": {
+      "reasoning_tokens": 345
+    },
+    "total_tokens": 31487
+  },
+  "editorNote": "Coverage is limited to official articles published between 2026-12-05 09:00 and 2026-12-06 09:00 IST. No separate Karnataka-specific story was identified with sufficient evidence in the window; the quantum-laboratory item includes an IISc Bengaluru connection. The questions are drafts, not verified answer keys.",
+  "items": [
+    {
+      "title": "National Quantum Mission adds 23 undergraduate teaching labs",
+      "category": "Science",
+      "eventDate": "2026-12-05",
+      "sourcePublishedDate": "2026-12-05T16:41:00+05:30",
+      "summary": "The Union science and technology minister launched 23 undergraduate quantum teaching laboratories, taking the total to 46 across 17 states and two Union territories. The laboratories are intended to give students hands-on learning and help build a research-ready workforce.",
+      "examConnection": "National Quantum Mission, science education and Karnataka research institutions.",
+      "keyFacts": [
+        "The new laboratories are part of the National Quantum Mission.",
+        "The government initially provided ₹1 crore per institution for laboratory setup.",
+        "IISc Bengaluru is among the institutions hosting a quantum technology hub."
+      ],
+      "sources": [
+        {
+          "title": "Dr Jitendra Singh launches undergraduate quantum teaching laboratories",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346002&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "How many undergraduate quantum teaching laboratories were added in the December 2026 launch?",
+        "options": [
+          "17",
+          "23",
+          "46",
+          "64"
+        ],
+        "correctIndex": 1,
+        "explanation": "The release reports 23 new laboratories, in addition to 23 existing ones.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-eda3abc516986cdc",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Railway freight loading rose in November",
+      "category": "Economy",
+      "eventDate": "2026-12-05",
+      "sourcePublishedDate": "2026-12-05T12:33:00+05:30",
+      "summary": "Indian Railways reported loading 140.63 million tonnes of freight in November 2026, up 3.63% from November 2025. Cumulative loading for April–November 2026 reached 1,119.41 million tonnes, according to the release. The event date shown is the report’s publication date; the figures describe earlier periods.",
+      "examConnection": "Transport infrastructure and economic indicators.",
+      "keyFacts": [
+        "November 2025 freight loading was 135.70 million tonnes.",
+        "Loading of raw materials for steel plants grew 11.5% year on year in November 2026.",
+        "April–November cumulative freight loading grew 4.54% year on year."
+      ],
+      "sources": [
+        {
+          "title": "Indian Railways records 140.63 MT freight loading in November 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345945&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "What was Indian Railways’ freight loading in November 2026?",
+        "options": [
+          "135.70 million tonnes",
+          "140.63 million tonnes",
+          "469.3 million tonnes",
+          "1,119.41 million tonnes"
+        ],
+        "correctIndex": 1,
+        "explanation": "The ministry reported 140.63 million tonnes for November; 1,119.41 million tonnes was the April–November cumulative figure.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-fa7175dad2fdfa20",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "BRO’s Project Himank marks 42nd Raising Day",
+      "category": "Polity",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-05T17:31:00+05:30",
+      "summary": "Project Himank of the Border Roads Organisation marked its 42nd Raising Day in Leh on 4 December. The project maintains high-altitude connectivity in Ladakh; the Defence Ministry reported that it received ten national awards in 2026 for infrastructure work.",
+      "examConnection": "Border infrastructure, strategic connectivity and Ladakh geography.",
+      "keyFacts": [
+        "Project Himank was raised on 4 December 1985.",
+        "It operates at approximately 11,000 to over 19,000 feet.",
+        "The Shyok Cut-and-Cover Tunnel was among its award-recognised projects."
+      ],
+      "sources": [
+        {
+          "title": "Project Himank marks its 42nd Raising Day in Leh",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346015&lang=1&reg=1"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Project Himank belongs to which organisation?",
+        "options": [
+          "Border Roads Organisation",
+          "Indian Space Research Organisation",
+          "National Highways Authority of India",
+          "Election Commission of India"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Defence Ministry identifies Project Himank as a Border Roads Organisation project.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-ae33bbec62821f61",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
