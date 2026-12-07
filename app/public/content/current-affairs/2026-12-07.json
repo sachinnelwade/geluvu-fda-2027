@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-07T14:04:50.624898+00:00",
+  "coverageStart": "2026-12-06T09:00:00+05:30",
+  "coverageEnd": "2026-12-07T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_0ec1207af910a58a016b16bce1083487d1a125c29def697540",
+  "usage": {
+    "input_tokens": 21896,
+    "input_tokens_details": {
+      "cache_write_tokens": 5211,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5211
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1551,
+    "output_tokens_details": {
+      "reasoning_tokens": 305
+    },
+    "total_tokens": 23447
+  },
+  "editorNote": "The pack uses releases published within the requested window. No qualifying Karnataka-specific item was identified. The exact date on which the Ayushman card milestone was reached was not specified in the release, so it was omitted rather than assigning the publication date as the event date. Questions are drafts, not verified answer keys.",
+  "items": [
+    {
+      "title": "Jammu inaugurates microwave radiometer and solar radiation station",
+      "category": "Science",
+      "eventDate": "2026-12-06",
+      "sourcePublishedDate": "2026-12-06T19:04:00+05:30",
+      "summary": "Union Minister Jitendra Singh inaugurated an advanced microwave radiometer and a solar radiation station at the IMD Regional Meteorological Centre in Bantalab, Jammu. The ministry presented the installations as a boost to weather observation and forecasting in the Himalayan region.",
+      "examConnection": "Revise the India Meteorological Department, weather observation and early-warning infrastructure.",
+      "keyFacts": [
+        "The installations are at Bantalab, Jammu.",
+        "The venue is the IMD Regional Meteorological Centre.",
+        "Both a microwave radiometer and a solar radiation station were inaugurated."
+      ],
+      "sources": [
+        {
+          "title": "Jammu’s Weather Forecasting Infrastructure Gets Major Boost",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346283&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Where were the microwave radiometer and solar radiation station inaugurated in December 2026?",
+        "options": [
+          "Bantalab, Jammu",
+          "Raipur, Chhattisgarh",
+          "Tirupati, Andhra Pradesh",
+          "Manesar, Haryana"
+        ],
+        "correctIndex": 0,
+        "explanation": "The ministry reported that both installations were inaugurated at the IMD Regional Meteorological Centre in Bantalab, Jammu.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-20f2cebc358e0c2a",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "First organic chamomile export flagged off from Chhattisgarh",
+      "category": "Economy",
+      "eventDate": "2026-12-04",
+      "sourcePublishedDate": "2026-12-06T10:57:00+05:30",
+      "summary": "APEDA facilitated the flag-off of the first export consignment of organic-certified dried chamomile flowers from Raipur to Germany. The approximately 910 kg consignment was flagged off on 4 December; the ministry published its account on 6 December.",
+      "examConnection": "Revise APEDA’s role in agricultural exports and the institutions involved in organic certification.",
+      "keyFacts": [
+        "The consignment was flagged off from Raipur, Chhattisgarh.",
+        "Its destination was Germany.",
+        "It contained approximately 910 kg of dried chamomile flowers."
+      ],
+      "sources": [
+        {
+          "title": "APEDA Facilitates First-Ever Export of Organic Certified Chamomile Dried Flowers from Chhattisgarh to Germany",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2346167&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The first organic-certified dried chamomile export consignment flagged off from Raipur was sent to which country?",
+        "options": [
+          "France",
+          "Japan",
+          "Germany",
+          "Canada"
+        ],
+        "correctIndex": 2,
+        "explanation": "The Commerce Ministry reported that the consignment was destined for Germany.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-29c7e632cc83dd31",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Ambedkar’s 71st Mahaparinirwan Diwas commemorated",
+      "category": "History and culture",
+      "eventDate": "2026-12-06",
+      "sourcePublishedDate": "2026-12-06T15:17:00+05:30",
+      "summary": "The Dr. Ambedkar Foundation organised a commemoration of B. R. Ambedkar’s 71st Mahaparinirwan Diwas at Prerna Sthal in the Parliament House lawns. Dignitaries paid floral tributes, while Buddhist monks and members of the Samata Sainik Dal offered prayers.",
+      "examConnection": "Revise Ambedkar’s contribution to the Constitution and its values of justice, liberty, equality and fraternity.",
+      "keyFacts": [
+        "The commemoration was held at Prerna Sthal in New Delhi.",
+        "The programme was organised by the Dr. Ambedkar Foundation.",
+        "It marked the 71st Mahaparinirwan Diwas."
+      ],
+      "sources": [
+        {
+          "title": "Dr. Ambedkar Foundation Commemorates 71st Mahaparinirwan Diwas",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2346219&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which organisation conducted the Mahaparinirwan Diwas programme at Prerna Sthal on 6 December 2026?",
+        "options": [
+          "Dr. Ambedkar Foundation",
+          "National Health Authority",
+          "APEDA",
+          "India Meteorological Department"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Social Justice Ministry identified the Dr. Ambedkar Foundation as the programme’s organiser.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-8029aaefa1dc545f",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
