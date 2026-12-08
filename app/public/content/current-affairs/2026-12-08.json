@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-08T14:50:31.489777+00:00",
+  "coverageStart": "2026-12-07T09:00:00+05:30",
+  "coverageEnd": "2026-12-08T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_0fa25fbc2c269959016b181916387087d1a4391154176bd880",
+  "usage": {
+    "input_tokens": 21606,
+    "input_tokens_details": {
+      "cache_write_tokens": 5256,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5256
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1605,
+    "output_tokens_details": {
+      "reasoning_tokens": 216
+    },
+    "total_tokens": 23211
+  },
+  "editorNote": "Pack cutoff: 2026-12-08 09:00 IST. Coverage is limited to the eligible official releases located; no item count or category quota was forced. Publication times and event dates are shown separately. Questions and answers are drafts for review, not verified answer keys.",
+  "items": [
+    {
+      "title": "Swasthya Sangam launched for healthcare-professional registration",
+      "category": "Karnataka",
+      "eventDate": "2026-12-07",
+      "sourcePublishedDate": "2026-12-07T16:57:00+05:30",
+      "summary": "The Union Health Minister launched Swasthya Sangam, a unified digital system for registering allied and healthcare professionals. Its initial implementation includes Karnataka, Gujarat and Himachal Pradesh.",
+      "examConnection": "Revise digital governance, professional regulation and the National Commission for Allied and Healthcare Professions Act, 2021.",
+      "keyFacts": [
+        "The system covers 57 professions under 10 broad categories.",
+        "It supports online applications, digital verification and QR-code-based certificates.",
+        "Karnataka is among the three initial implementation states."
+      ],
+      "sources": [
+        {
+          "title": "Union Health Minister launches ‘Swasthya Sangam’ digital system",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346613&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which state is among the initial implementation states for Swasthya Sangam?",
+        "options": [
+          "Karnataka",
+          "Assam",
+          "Odisha",
+          "Kerala"
+        ],
+        "correctIndex": 0,
+        "explanation": "The release identifies Karnataka, Gujarat and Himachal Pradesh as the initial implementation states.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-8e82f1ab871b1b38",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "India and Canada hold renewed energy dialogue",
+      "category": "International",
+      "eventDate": "2026-12-07",
+      "sourcePublishedDate": "2026-12-07T19:46:00+05:30",
+      "summary": "India and Canada held the first meeting of their renewed Ministerial Energy Dialogue virtually. Ministers discussed hydrocarbon trade, investment and possible cooperation in the energy transition.",
+      "examConnection": "Connect bilateral energy diplomacy with energy security, critical minerals and renewable technologies.",
+      "keyFacts": [
+        "The dialogue was co-chaired by Hardeep Singh Puri and Timothy Hodgson.",
+        "Discussions included crude oil, LNG, LPG and refined petroleum products.",
+        "Critical minerals, green hydrogen and battery storage were among the energy-transition topics."
+      ],
+      "sources": [
+        {
+          "title": "India and Canada Hold Meeting of the Renewed India-Canada Ministerial Energy Dialogue",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346741&lang=1&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "India held the renewed Ministerial Energy Dialogue with which country?",
+        "options": [
+          "Japan",
+          "Canada",
+          "Brazil",
+          "France"
+        ],
+        "correctIndex": 1,
+        "explanation": "The release reports the first meeting of the renewed India–Canada Ministerial Energy Dialogue.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-50db08c3b64645bb",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Capacity Building Commission holds public-officials workshop",
+      "category": "Polity",
+      "eventDate": "2026-12-07",
+      "sourcePublishedDate": "2026-12-07T19:29:00+05:30",
+      "summary": "The Capacity Building Commission convened a New Delhi workshop on competencies for future-ready public officials. The discussion highlighted the use of AI alongside officials’ own reasoning and judgement.",
+      "examConnection": "Revise civil-service capacity building and the role of training institutions in public administration.",
+      "keyFacts": [
+        "The workshop was held at the Civil Services Officers’ Institute, New Delhi.",
+        "It formed Track 2 of the GDCBA Global Dialogue Series and was its first dialogue in India.",
+        "Heads of central and administrative training institutes attended."
+      ],
+      "sources": [
+        {
+          "title": "Capacity Building Commission Convenes Global Dialogue on Future-Ready Public Officials",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346735&lang=1&reg=1"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which body convened the workshop on future-ready public officials in New Delhi?",
+        "options": [
+          "Election Commission of India",
+          "Capacity Building Commission",
+          "Reserve Bank of India",
+          "Finance Commission"
+        ],
+        "correctIndex": 1,
+        "explanation": "The official release identifies the Capacity Building Commission as the workshop’s convener.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-056f96607523c177",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "India Biennale’26 inaugurated at Purana Qila",
+      "category": "History and culture",
+      "eventDate": "2026-12-07",
+      "sourcePublishedDate": "2026-12-07T21:24:00+05:30",
+      "summary": "The Prime Minister inaugurated The India Biennale’26 at Purana Qila, New Delhi. The exhibition brought together examples of Indian heritage and contemporary creativity.",
+      "examConnection": "Revise cultural venues, exhibitions and examples of Indian artistic heritage.",
+      "keyFacts": [
+        "The inauguration took place at Purana Qila.",
+        "Exhibits included Chola-era copper plates and a 72-metre-long Mahabharata scroll.",
+        "The Biennale brings together art, architecture and design."
+      ],
+      "sources": [
+        {
+          "title": "Prime Minister inaugurates The India Biennale’26",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346802&lang=1&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Where was The India Biennale’26 inaugurated?",
+        "options": [
+          "Purana Qila, New Delhi",
+          "Mysore Palace",
+          "Bara Imambara, Lucknow",
+          "Gol Gumbaz, Vijayapura"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Prime Minister’s Office release identifies Purana Qila in New Delhi as the inauguration venue.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-c6671733f664bd78",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
