@@ -4,6 +4,12 @@
   "schedule": "09:00 daily",
   "packs": [
     {
+      "date": "2026-12-09",
+      "path": "/content/current-affairs/2026-12-09.json",
+      "itemCount": 3,
+      "reviewStatus": "automated-source-backed"
+    },
+    {
       "date": "2026-12-08",
       "path": "/content/current-affairs/2026-12-08.json",
       "itemCount": 4,

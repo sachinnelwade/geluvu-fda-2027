@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-09T17:15:36.511485+00:00",
+  "coverageStart": "2026-12-08T09:00:00+05:30",
+  "coverageEnd": "2026-12-09T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_083246e7b51b24e1016b198c99978c87d0b900c67d162bd495",
+  "usage": {
+    "input_tokens": 30313,
+    "input_tokens_details": {
+      "cache_write_tokens": 5303,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5303
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1513,
+    "output_tokens_details": {
+      "reasoning_tokens": 377
+    },
+    "total_tokens": 31826
+  },
+  "editorNote": "Coverage uses publication times from 2026-12-08 09:00 through 2026-12-09 09:00 IST. The BHASHINI agreement was signed before the window but reported within it. No sufficiently sourced Karnataka-specific item was identified. Later releases and planned events were excluded. MCQs are drafts, not verified answer keys; correctIndex is zero-based.",
+  "items": [
+    {
+      "title": "PM-SETU committee approves eight ITI investment plans",
+      "category": "Economy",
+      "eventDate": "2026-12-08",
+      "sourcePublishedDate": "2026-12-08T14:31:00+05:30",
+      "summary": "The seventh PM-SETU National Steering Committee meeting approved eight strategic investment plans worth ₹1,769.18 crore for ITI clusters across six states. The scheme uses industry partnerships and a hub-and-spoke model to modernise vocational training.",
+      "examConnection": "Revise government skill-development schemes, ITIs and the hub-and-spoke model.",
+      "keyFacts": [
+        "The eight plans cover ITI clusters in six states.",
+        "The combined approved outlay is ₹1,769.18 crore.",
+        "PM-SETU uses a hub ITI supported by spoke ITIs."
+      ],
+      "sources": [
+        {
+          "title": "PM-SETU crosses ₹5,400 crore in approved investment plans",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346954&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which model is used for ITI clusters under PM-SETU?",
+        "options": [
+          "Hub and spoke",
+          "One district, one court",
+          "Regional rural bank",
+          "Single national campus"
+        ],
+        "correctIndex": 0,
+        "explanation": "The PIB release describes PM-SETU as an industry-led, cluster-based scheme with a hub ITI supported by spoke ITIs.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-38eae65884f5788e",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Indian Navy commissions diving support craft DSC A21",
+      "category": "Science",
+      "eventDate": "2026-12-08",
+      "sourcePublishedDate": "2026-12-08T16:54:00+05:30",
+      "summary": "The Indian Navy commissioned DSC A21 at Naval Dockyard, Mumbai. It is the second of five indigenously built diving support craft and carries equipment for underwater missions, including a recompression chamber and diver tracking system.",
+      "examConnection": "Revise indigenous defence manufacturing and naval support capabilities.",
+      "keyFacts": [
+        "DSC A21 was built by Titagarh Rail Systems Limited.",
+        "It has more than 80% indigenous components.",
+        "Its equipment includes a recompression chamber."
+      ],
+      "sources": [
+        {
+          "title": "Indian Navy commissions DSC A21",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347044&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "DSC A21, commissioned by the Indian Navy, is a:",
+        "options": [
+          "Diving support craft",
+          "Weather satellite",
+          "Ballistic missile",
+          "Research submarine"
+        ],
+        "correctIndex": 0,
+        "explanation": "PIB identifies DSC A21 as the second of five diving support craft.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-4346741335212707",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "BHASHINI and LIC sign multilingual AI agreement",
+      "category": "Polity",
+      "eventDate": "2026-12-07",
+      "sourcePublishedDate": "2026-12-08T15:52:00+05:30",
+      "summary": "The Digital India BHASHINI Division and LIC signed an MoU to explore multilingual AI applications for insurance services. The collaboration aims to reduce language barriers and may explore uses such as multilingual customer support and translation; these are not presented as completed deployments.",
+      "examConnection": "Revise digital inclusion, language technology and public-service accessibility.",
+      "keyFacts": [
+        "The MoU was signed on December 7 and reported on December 8.",
+        "BHASHINI operates under the Digital India Corporation and MeitY.",
+        "The collaboration uses the National Hub for Language Technology framework."
+      ],
+      "sources": [
+        {
+          "title": "Digital India BHASHINI Division signs MoU with LIC",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347005&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which organisation signed the reported multilingual AI MoU with the Digital India BHASHINI Division?",
+        "options": [
+          "Life Insurance Corporation of India",
+          "Indian Navy",
+          "Titagarh Rail Systems Limited",
+          "Steel Authority of India Limited"
+        ],
+        "correctIndex": 0,
+        "explanation": "The PIB release names LIC as BHASHINI's partner for the insurance-sector MoU.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-2f0c65462f46efa6",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
