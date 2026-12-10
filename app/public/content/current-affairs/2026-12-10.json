@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-10T18:49:18.525383+00:00",
+  "coverageStart": "2026-12-09T09:00:00+05:30",
+  "coverageEnd": "2026-12-10T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_070c5e351bb2af3c016b1af40209f087d09912f97ca9ca5838",
+  "usage": {
+    "input_tokens": 30041,
+    "input_tokens_details": {
+      "cache_write_tokens": 5338,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5338
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 3181,
+    "output_tokens_details": {
+      "reasoning_tokens": 357
+    },
+    "total_tokens": 33222
+  },
+  "editorNote": "Coverage window: 2026-12-09 09:00 to 2026-12-10 09:00 IST. The selected releases were published on December 9; publication times are shown separately from event dates. Coverage is limited to the official sources located, predominantly PIB. Questions and answers are drafts.",
+  "items": [
+    {
+      "title": "Karnataka arecanut farmers meet Union minister",
+      "category": "Karnataka",
+      "eventDate": "2026-12-09",
+      "sourcePublishedDate": "2026-12-09T18:46:00+05:30",
+      "summary": "A delegation of Karnataka arecanut farmers met Union Agriculture Minister Shivraj Singh Chouhan in New Delhi. Discussions included remunerative prices, trade transparency and cooperative institutions. The minister directed officials to address illegal smuggling and other concerns. An increase in the minimum import price was discussed, not announced as an accomplished change.",
+      "examConnection": "Karnataka agriculture, farmer interests and agricultural trade policy.",
+      "keyFacts": [
+        "The delegation represented arecanut farmers from Karnataka.",
+        "The meeting discussed the minimum import price and illegal smuggling."
+      ],
+      "sources": [
+        {
+          "title": "Union Minister meets delegation of arecanut farmers from Karnataka",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347670&lang=1&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The Karnataka delegation that met the Union Agriculture Minister on December 9 represented farmers of which crop?",
+        "options": [
+          "Arecanut",
+          "Tea",
+          "Jute",
+          "Saffron"
+        ],
+        "correctIndex": 0,
+        "explanation": "PIB identified the delegation as arecanut farmers from Karnataka.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-4bb43346bb4913f3",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Copra MSP approved for 2027 season",
+      "category": "Economy",
+      "eventDate": "2026-12-09",
+      "sourcePublishedDate": "2026-12-09T15:51:00+05:30",
+      "summary": "The Cabinet Committee on Economic Affairs approved the 2027-season minimum support prices for fair-average-quality copra: ₹12,428 per quintal for milling copra and ₹12,917 for ball copra. The approval is a completed decision; the prices relate to the 2027 season.",
+      "examConnection": "Agricultural price support, crop varieties and procurement agencies.",
+      "keyFacts": [
+        "Milling copra MSP: ₹12,428 per quintal.",
+        "Ball copra MSP: ₹12,917 per quintal.",
+        "NAFED and NCCF continue as central nodal agencies for procurement under the Price Support Scheme."
+      ],
+      "sources": [
+        {
+          "title": "Cabinet approves Minimum Support Price for Copra for 2027 Season",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347448&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "What ball copra MSP was approved for the 2027 season?",
+        "options": [
+          "₹12,428 per quintal",
+          "₹12,917 per quintal",
+          "₹5,250 per quintal",
+          "₹5,500 per quintal"
+        ],
+        "correctIndex": 1,
+        "explanation": "The CCEA release gives ₹12,917 per quintal as the ball copra MSP.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-be9f61de188c5263",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Cabinet approves Sagarmala 2.0",
+      "category": "Economy",
+      "eventDate": "2026-12-09",
+      "sourcePublishedDate": "2026-12-09T15:38:00+05:30",
+      "summary": "The Union Cabinet approved Sagarmala 2.0 with a budgetary outlay of ₹8,872.85 crore for the ten financial years from 2026–27 to 2035–36. The scheme envisages assistance to government entities for projects supporting port-led economic development.",
+      "examConnection": "Maritime infrastructure, port-led development and government schemes.",
+      "keyFacts": [
+        "The approved outlay is ₹8,872.85 crore.",
+        "The scheme period is FY 2026–27 to FY 2035–36.",
+        "Its pillars include port-led development and island development."
+      ],
+      "sources": [
+        {
+          "title": "Cabinet approves Sagarmala 2.0",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347430&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Sagarmala 2.0 primarily supports which area of development?",
+        "options": [
+          "Port-led economic development",
+          "Judicial appointments",
+          "Election administration",
+          "Space launch regulation"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Cabinet release describes financial assistance for projects aligned with port-led economic development.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-6d40a8953f825ed8",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Northeast development schemes continued",
+      "category": "Polity",
+      "eventDate": "2026-12-09",
+      "sourcePublishedDate": "2026-12-09T15:31:00+05:30",
+      "summary": "The Cabinet approved continuation of central sector schemes of the Ministry of Development of North Eastern Region for FY 2026–27 to FY 2030–31. PM-DevINE and two NESIDS components are to be amalgamated as PM-DevINE 2.0. The initial outlay is ₹20,000 crore; an additional ₹10,000 crore may be considered in the third year.",
+      "examConnection": "Central sector schemes, regional development and the Finance Commission cycle.",
+      "keyFacts": [
+        "PM-DevINE 2.0 combines PM-DevINE, NESIDS Roads and NESIDS Other than Road Infrastructure.",
+        "The schemes cover all eight northeastern states.",
+        "The initial ₹20,000 crore includes about ₹10,000 crore in committed liabilities."
+      ],
+      "sources": [
+        {
+          "title": "Cabinet approves continuation of MDoNER Central Sector Schemes",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347422&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which schemes are to be combined as PM-DevINE 2.0?",
+        "options": [
+          "PM-DevINE and the Roads and Other than Road Infrastructure components of NESIDS",
+          "Sagarmala and Bharatmala",
+          "PM-SETU and PM-WANI",
+          "Schemes of NEC and Special Development Packages only"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Cabinet release specifies the merger of PM-DevINE with NESIDS Roads and NESIDS Other than Road Infrastructure.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-3a8a1a1ad0cb068e",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Advisory group discusses neurotechnology framework",
+      "category": "Science",
+      "eventDate": "2026-12-09",
+      "sourcePublishedDate": "2026-12-09T19:03:00+05:30",
+      "summary": "The Technology Advisory Group held its sixth meeting to discuss India’s neurotechnology research and innovation ecosystem and development of a national framework. Principal Scientific Adviser Ajay Kumar Sood chaired the meeting. The deliberations included ethics and emerging standards for brain-computer interfaces.",
+      "examConnection": "Science governance, neurotechnology and research ethics.",
+      "keyFacts": [
+        "The Technology Advisory Group functions under the Empowered Technology Group.",
+        "The meeting considered the UNESCO Recommendation on the Ethics of Neurotechnology.",
+        "Brain-computer interface standards were among the topics discussed."
+      ],
+      "sources": [
+        {
+          "title": "Technology Advisory Group deliberates on strengthening India’s Neurotechnology ecosystem",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347687&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which technology was discussed at the sixth Technology Advisory Group meeting?",
+        "options": [
+          "Neurotechnology",
+          "Textile weaving",
+          "Coal washing",
+          "Postal sorting"
+        ],
+        "correctIndex": 0,
+        "explanation": "The meeting focused on strengthening the neurotechnology ecosystem and developing a national framework.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-295d97f8bd1707e0",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Heritage public-private partnership policy approved",
+      "category": "History and culture",
+      "eventDate": "2026-12-09",
+      "sourcePublishedDate": "2026-12-09T15:41:00+05:30",
+      "summary": "The Cabinet approved a National Policy for Heritage Public-Private Partnerships to bring private participation into visitor infrastructure and services at centrally protected monuments. The policy retains conservation, preservation and regulatory functions with the government.",
+      "examConnection": "Heritage administration, conservation and public-private partnerships.",
+      "keyFacts": [
+        "The policy concerns visitor infrastructure and services at centrally protected monuments.",
+        "Conservation, preservation and regulation remain government functions.",
+        "The policy envisages a Heritage Investment Cell within the Archaeological Survey of India."
+      ],
+      "sources": [
+        {
+          "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Under the approved Heritage PPP policy, which function remains with the government?",
+        "options": [
+          "Conservation of monuments",
+          "All private hospitality services",
+          "All commercial amenities",
+          "Every guided tour"
+        ],
+        "correctIndex": 0,
+        "explanation": "The release states that conservation, preservation and regulatory functions remain with the government.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-ea84dd76d7095512",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Cabinet approves India–Myanmar coastal shipping agreement",
+      "category": "International",
+      "eventDate": "2026-12-09",
+      "sourcePublishedDate": "2026-12-09T19:13:00+05:30",
+      "summary": "The Union Cabinet approved signing and ratification of an India–Myanmar coastal shipping agreement. The proposed framework seeks to facilitate maritime trade and cargo movement. The release describes approval of signing and ratification, not a completed signing.",
+      "examConnection": "India’s neighbourhood relations, maritime connectivity and Act East Policy.",
+      "keyFacts": [
+        "The agreement concerns coastal shipping between India and Myanmar.",
+        "It provides for a Joint Shipping Committee and a standard operating procedure.",
+        "The proposed agreement has a five-year term, with renewal by mutual written consent."
+      ],
+      "sources": [
+        {
+          "title": "Cabinet approves India-Myanmar Coastal Shipping Agreement",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2347690&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "India’s approved coastal shipping agreement in this release is with which country?",
+        "options": [
+          "Myanmar",
+          "Nepal",
+          "Afghanistan",
+          "Bhutan"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Cabinet approved signing and ratification of the agreement between India and Myanmar.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-363fe97c39bbe0ba",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "India participates in SCO justice ministers’ meeting",
+      "category": "International",
+      "eventDate": "2026-12-09",
+      "sourcePublishedDate": "2026-12-09T16:15:00+05:30",
+      "summary": "Union Law and Justice Minister Arjun Ram Meghwal addressed the 13th meeting of Shanghai Cooperation Organisation justice ministers virtually from New Delhi. The discussion included cooperation among notarial authorities, exchange of legal information and digitisation.",
+      "examConnection": "International organisations and cooperation in legal affairs.",
+      "keyFacts": [
+        "It was the 13th session of SCO justice ministers.",
+        "The meeting was held virtually.",
+        "India called for enhanced cooperation among member states’ notarial authorities."
+      ],
+      "sources": [
+        {
+          "title": "Union Minister addresses 13th Meeting of SCO Ministers of Justice",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2347475&lang=1&reg=1"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The 13th justice ministers’ meeting addressed by India belonged to which organisation?",
+        "options": [
+          "Shanghai Cooperation Organisation",
+          "World Trade Organization",
+          "International Solar Alliance",
+          "World Health Organization"
+        ],
+        "correctIndex": 0,
+        "explanation": "PIB identified it as the 13th meeting of SCO justice ministers.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-ac125a0af61cf99a",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
