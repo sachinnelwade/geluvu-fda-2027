@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-11T20:01:04.200017+00:00",
+  "coverageStart": "2026-12-10T09:00:00+05:30",
+  "coverageEnd": "2026-12-11T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_0e9979298cf0f5d8016b1c5658a2f487d0883e81312c77e93c",
+  "usage": {
+    "input_tokens": 30322,
+    "input_tokens_details": {
+      "cache_write_tokens": 5421,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5421
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 3023,
+    "output_tokens_details": {
+      "reasoning_tokens": 376
+    },
+    "total_tokens": 33345
+  },
+  "editorNote": "Coverage window: 2026-12-10 09:00 to 2026-12-11 09:00 IST. The selected releases were published on December 10; event dates are stated separately. The Karnataka item concerns a national operation announced on December 10, although the operation itself took place on December 1–3. Coverage is limited to the official sources found; the MCQs and answer indices are drafts, not verified answer keys. Indices are zero-based.",
+  "items": [
+    {
+      "title": "Cybercrime operation included Karnataka",
+      "category": "Karnataka",
+      "eventDate": "2026-12-10",
+      "sourcePublishedDate": "2026-12-10T15:52:00+05:30",
+      "summary": "The Home Ministry reported a coordinated operation against networks distributing malicious Android APK files. The operation took place on December 1–3 across eight states and Union territories, including Karnataka. The ministry said 49 suspects were apprehended, including one in Karnataka.",
+      "examConnection": "Revise cybercrime coordination, digital fraud and the national reporting helpline.",
+      "keyFacts": [
+        "The Indian Cyber Crime Coordination Centre coordinated the operation with state police.",
+        "The ministry reported searches at 38 locations.",
+        "The national cybercrime helpline is 1930."
+      ],
+      "sources": [
+        {
+          "title": "Ministry of Home Affairs: Crackdown on cybercrime",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2347847&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which organisation coordinated the reported multi-state operation against malicious APK networks?",
+        "options": [
+          "Indian Cyber Crime Coordination Centre",
+          "Election Commission of India",
+          "Reserve Bank of India",
+          "National Book Trust"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Home Ministry identified the Indian Cyber Crime Coordination Centre, or I4C, as the coordinating organisation.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-014824f38593dc0a",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "MAITRI portal launched for cross-border child disputes",
+      "category": "Polity",
+      "eventDate": "2026-12-10",
+      "sourcePublishedDate": "2026-12-10T16:58:00+05:30",
+      "summary": "The Women and Child Development Minister launched MAITRI, an online mediation portal for cases involving children taken across borders by one parent without the other's consent. The portal supports applications, document submission and mediation; it complements rather than replaces the legal process.",
+      "examConnection": "Study child protection institutions and digital delivery of mediation services.",
+      "keyFacts": [
+        "The National Commission for Protection of Child Rights developed the portal.",
+        "Applications pass through the concerned embassy or high commission and the Ministry of External Affairs.",
+        "Mediation is to be completed within six months of receipt of the application."
+      ],
+      "sources": [
+        {
+          "title": "Ministry of Women and Child Development: MAITRI portal",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347868&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "What is the primary purpose of the MAITRI portal launched on December 10?",
+        "options": [
+          "Mediation in certain cross-border parental disputes affecting children",
+          "Filing income-tax returns",
+          "Registering mineral exploration licences",
+          "Managing railway freight"
+        ],
+        "correctIndex": 0,
+        "explanation": "MAITRI supports mediation in specified cases involving children taken across borders by one parent without the other's consent.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-f6d99a723f7cbd78",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Mineral exploration and core repository initiatives launched",
+      "category": "Science",
+      "eventDate": "2026-12-10",
+      "sourcePublishedDate": "2026-12-10T17:56:00+05:30",
+      "summary": "Minister of State Satish Chandra Dubey launched the National Core Repository Programme and a focused exploration initiative at a mineral exploration conference in New Delhi. The initiatives address preservation and use of geological core samples and exploration of promising mineral belts.",
+      "examConnection": "Revise mineral exploration, geological samples and the role of the Ministry of Mines.",
+      "keyFacts": [
+        "The National Mineral Exploration and Development Trust organised the conference.",
+        "The core repository programme concerns geological core samples."
+      ],
+      "sources": [
+        {
+          "title": "Ministry of Mines: National Core Repository Programme",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347881&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The National Core Repository Programme concerns the preservation and use of which material?",
+        "options": [
+          "Geological core samples",
+          "Postal savings records",
+          "Voter identity cards",
+          "School textbooks"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Mines Ministry connects the programme with systematic preservation and utilisation of geological core samples.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-81340b9cbfda6c42",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "NITI Aayog releases tenth Trade Watch Quarterly",
+      "category": "Economy",
+      "eventDate": "2026-12-10",
+      "sourcePublishedDate": "2026-12-10T18:19:00+05:30",
+      "summary": "NITI Aayog released the tenth Trade Watch Quarterly, covering July–September 2026. It reported total merchandise and services trade of $526.7 billion, up 15.5% year-on-year, and focused its sectoral analysis on basic chemicals and selected chemical products.",
+      "examConnection": "Revise merchandise and services trade, trade deficits and the role of NITI Aayog.",
+      "keyFacts": [
+        "Combined merchandise and services exports were reported at $245.3 billion.",
+        "The overall trade deficit was reported at $36.02 billion.",
+        "The edition's sectoral focus was basic chemicals and selected chemical products."
+      ],
+      "sources": [
+        {
+          "title": "NITI Aayog: Tenth edition of Trade Watch Quarterly",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2347893&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which sector was the thematic focus of the tenth Trade Watch Quarterly?",
+        "options": [
+          "Basic chemicals and selected chemical products",
+          "Railway passenger services",
+          "Handicrafts",
+          "Postal savings"
+        ],
+        "correctIndex": 0,
+        "explanation": "The release identifies basic chemicals and selected chemical products as the edition's thematic focus.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-08c993a1dc3fed1b",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "First Nasha Mukti Sankalp Diwas observed",
+      "category": "Polity",
+      "eventDate": "2026-12-10",
+      "sourcePublishedDate": "2026-12-10T18:28:00+05:30",
+      "summary": "The Ministry of Social Justice and Empowerment held the first Nasha Mukti Sankalp Diwas, with a national-level pledge programme in New Delhi. The ministry reported online participation by more than 1,300 Kendriya Vidyalayas, schools and colleges.",
+      "examConnection": "Revise social-sector campaigns and institutions addressing drug demand reduction.",
+      "keyFacts": [
+        "The programme was associated with Nasha Mukt Bharat Abhiyaan.",
+        "The ministry listed 14446 as the toll-free national de-addiction helpline."
+      ],
+      "sources": [
+        {
+          "title": "Ministry of Social Justice and Empowerment: First Nasha Mukti Sankalp Diwas",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347897&lang=1&reg=6"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which ministry organised the national-level first Nasha Mukti Sankalp Diwas programme?",
+        "options": [
+          "Ministry of Social Justice and Empowerment",
+          "Ministry of Mines",
+          "Ministry of Earth Sciences",
+          "Ministry of Railways"
+        ],
+        "correctIndex": 0,
+        "explanation": "The release identifies the Ministry of Social Justice and Empowerment as the organiser.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-f8b8c6929012de76",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Kendriya Vidyalaya civic behaviour programme launched",
+      "category": "Polity",
+      "eventDate": "2026-12-10",
+      "sourcePublishedDate": "2026-12-10T19:51:00+05:30",
+      "summary": "The Education Minister launched a Civic Behaviour and Cleanliness Programme for Kendriya Vidyalaya Sangathan students in grades 1–10. The programme integrates civic habits into classroom learning and school routines rather than adding a separate subject.",
+      "examConnection": "Study school education initiatives and civic responsibility.",
+      "keyFacts": [
+        "The programme covers personal hygiene, waste management and care for public property.",
+        "Janaagraha Centre for Citizenship and Democracy is the anchoring and knowledge partner."
+      ],
+      "sources": [
+        {
+          "title": "Ministry of Education: KVS Civic Behaviour and Cleanliness Programme",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347981&lang=1&reg=6"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which grades are covered by the new KVS Civic Behaviour and Cleanliness Programme?",
+        "options": [
+          "Grades 1–10",
+          "Grades 11–12 only",
+          "Grade 1 only",
+          "University students only"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Education Ministry states that the programme is for KVS students in grades 1–10.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-5de260e4aa0f38b5",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "World Ayurveda Congress inaugurated in Bhubaneswar",
+      "category": "History and culture",
+      "eventDate": "2026-12-10",
+      "sourcePublishedDate": "2026-12-10T17:39:00+05:30",
+      "summary": "The 11th World Ayurveda Congress and National Arogya Expo opened in Bhubaneswar. Its stated theme was integrative Ayurveda for global health; the Ministry of Ayush reported participation by delegates from more than 45 countries.",
+      "examConnection": "Revise Indian traditional knowledge and institutions associated with Ayurveda.",
+      "keyFacts": [
+        "The event was inaugurated at Janata Maidan, Bhubaneswar.",
+        "The World Ayurveda Foundation organised the congress with support from the Ministry of Ayush and Odisha government."
+      ],
+      "sources": [
+        {
+          "title": "Ministry of Ayush: 11th World Ayurveda Congress and National Arogya Expo",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347877&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Where was the 11th World Ayurveda Congress inaugurated?",
+        "options": [
+          "Bhubaneswar",
+          "Mysuru",
+          "Jaipur",
+          "Panaji"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Ministry of Ayush states that the congress opened at Janata Maidan in Bhubaneswar, Odisha.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-58097c324d0b115f",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
