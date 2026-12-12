@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-12T18:49:53.263906+00:00",
+  "coverageStart": "2026-12-11T09:00:00+05:30",
+  "coverageEnd": "2026-12-12T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_0e7bbebbfd67d335016b1d973b47b887d2b1c3767216906daf",
+  "usage": {
+    "input_tokens": 21952,
+    "input_tokens_details": {
+      "cache_write_tokens": 5498,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5498
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1489,
+    "output_tokens_details": {
+      "reasoning_tokens": 279
+    },
+    "total_tokens": 23441
+  },
+  "editorNote": "Coverage window: 2026-12-11 09:00 to 2026-12-12 09:00 IST. The ISRO notice gives a publication date but no exact time; it is included under the date-only allowance. No qualifying Karnataka-specific item was identified in the searches. MCQs are drafts, not verified answer keys.",
+  "items": [
+    {
+      "title": "ISRO opens institutional registration for START 2027",
+      "category": "Science",
+      "eventDate": "2026-12-11",
+      "sourcePublishedDate": "2026-12-11",
+      "summary": "ISRO invited Indian academic institutions to register as nodal centres for the fifth Space science and Technology AwaReness Training programme. The announced theme is ‘Possibilities with the Moon’. The announcement concerns registration; the training itself is not reported as completed.",
+      "examConnection": "Revise ISRO’s space-science education initiatives and the meaning of START.",
+      "keyFacts": [
+        "START stands for Space science and Technology AwaReness Training.",
+        "The fifth edition’s theme is ‘Possibilities with the Moon’.",
+        "The introductory online lectures are intended for undergraduate and postgraduate students of physical sciences and technology."
+      ],
+      "sources": [
+        {
+          "title": "Call for Registration: ISRO START 2027 Programme for Academic Institutions",
+          "url": "https://www.isro.gov.in/Callfor_Registration_ISRO_START_2027.html"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "What is the announced theme of ISRO’s START 2027 programme?",
+        "options": [
+          "Possibilities with the Moon",
+          "Exploring Earth’s Oceans",
+          "Journey to the Sun",
+          "Satellites for Agriculture"
+        ],
+        "correctIndex": 0,
+        "explanation": "ISRO’s registration notice identifies ‘Possibilities with the Moon’ as the fifth edition’s theme.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-59a95dbb3201ce3e",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "date-only"
+    },
+    {
+      "title": "India and Saudi Arabia discuss Haj management",
+      "category": "International",
+      "eventDate": "2026-12-11",
+      "sourcePublishedDate": "2026-12-11T18:36:00+05:30",
+      "summary": "India’s Minister of Minority Affairs Kiren Rijiju met Saudi Arabia’s Minister of Hajj and Umrah Tawfig bin Fawzan AlRabiah in New Delhi. Their bilateral meeting addressed Haj management and facilitation for Indian pilgrims.",
+      "examConnection": "Connect India–Saudi Arabia relations with government arrangements for Indian Haj pilgrims.",
+      "keyFacts": [
+        "The meeting took place in New Delhi.",
+        "India’s Ministry of Minority Affairs participated in the dialogue.",
+        "The ministers discussed Haj management and facilitation of Indian pilgrims."
+      ],
+      "sources": [
+        {
+          "title": "India and Saudi Arabia Hold Bilateral Meeting to Strengthen Cooperation in Haj Management",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348493&lang=1&reg=1"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The India–Saudi Arabia bilateral meeting in New Delhi on 11 December 2026 focused on which subject?",
+        "options": [
+          "Haj management and facilitation of Indian pilgrims",
+          "Antarctic research",
+          "Space launch cooperation",
+          "A bilateral fisheries boundary"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Ministry of Minority Affairs reported that the meeting addressed Haj management and facilitation for Indian pilgrims.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-283a4eb4354c5d4c",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Home Ministry reports interstate narcotics investigation",
+      "category": "Polity",
+      "eventDate": "2026-12-08",
+      "sourcePublishedDate": "2026-12-11T20:22:00+05:30",
+      "summary": "The Home Ministry reported that an interstate investigation by Pimpri-Chinchwad Police had uncovered an alleged narcotics manufacturing and distribution network. The principal accused was arrested in Delhi on 8 December. The ministry reported 12 arrests and the discovery of a clandestine laboratory in Greater Noida; the investigation was continuing.",
+      "examConnection": "Review interstate coordination and the role of police investigations in combating narcotics trafficking.",
+      "keyFacts": [
+        "The principal accused was arrested at Dwarka, Delhi, on 8 December.",
+        "The reported 12 arrests included 10 foreign nationals.",
+        "A clandestine manufacturing laboratory was found in Greater Noida."
+      ],
+      "sources": [
+        {
+          "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah says, drug cartels have no space to hide now",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348566&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "According to the Home Ministry’s report, where was the clandestine drug manufacturing laboratory found?",
+        "options": [
+          "Greater Noida",
+          "Mysuru",
+          "Gangtok",
+          "Panaji"
+        ],
+        "correctIndex": 0,
+        "explanation": "The ministry identified Greater Noida as the location of the laboratory uncovered during the investigation.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-9fd06edb26f17567",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
