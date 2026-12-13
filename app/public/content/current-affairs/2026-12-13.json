@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-13T18:19:23.673944+00:00",
+  "coverageStart": "2026-12-12T09:00:00+05:30",
+  "coverageEnd": "2026-12-13T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_08035b77d9334059016b1ee1848f6487d19981c219559afa5b",
+  "usage": {
+    "input_tokens": 30065,
+    "input_tokens_details": {
+      "cache_write_tokens": 5528,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5528
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2830,
+    "output_tokens_details": {
+      "reasoning_tokens": 391
+    },
+    "total_tokens": 32895
+  },
+  "editorNote": "Coverage window: 2026-12-12 09:00 to 2026-12-13 09:00 IST. No qualifying Karnataka-specific item was identified in the sources reviewed. The dam-safety meeting occurred before the window, but its report was published within it. Questions and answers are drafts, not verified answer keys.",
+  "items": [
+    {
+      "title": "Presidential assent to constitutional amendment on women's representation",
+      "category": "Polity",
+      "eventDate": "2026-12-12",
+      "sourcePublishedDate": "2026-12-12T19:21:00+05:30",
+      "summary": "The Rajya Sabha Secretariat reported that the Constitution (132nd Amendment) Bill became the Constitution (107th Amendment) Act, 2026, following state ratification and presidential assent. It enables one-third reservation for women through a delimitation exercise providing for a 50% increase in existing seats.",
+      "examConnection": "Constitutional amendments, state ratification under Article 368, delimitation and women's representation.",
+      "keyFacts": [
+        "The bill was numbered the 132nd Amendment Bill; the enacted amendment is numbered the 107th.",
+        "The provision includes women belonging to Scheduled Castes and Scheduled Tribes.",
+        "The Rajya Sabha passed the constitutional amendment by 177 votes to 65."
+      ],
+      "sources": [
+        {
+          "title": "Rajya Sabha Secretariat: Constitution (One Hundred and Seventh Amendment) Act, 2026",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348852&lang=1&reg=1"
+        },
+        {
+          "title": "Delimitation and Women Reservation",
+          "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=161045&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which constitutional amendment act resulted from the Constitution (132nd Amendment) Bill, 2026?",
+        "options": [
+          "The 105th Amendment Act",
+          "The 106th Amendment Act",
+          "The 107th Amendment Act",
+          "The 108th Amendment Act"
+        ],
+        "correctIndex": 2,
+        "explanation": "The Rajya Sabha Secretariat states that the bill became the Constitution (107th Amendment) Act, 2026.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-8fd1d89fd2c114ee",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "National Committee on Dam Safety reviews implementation",
+      "category": "Environment",
+      "eventDate": "2026-12-11",
+      "sourcePublishedDate": "2026-12-12T11:47:00+05:30",
+      "summary": "The 13th National Committee on Dam Safety meeting in New Delhi reviewed implementation of the Dam Safety Act, 2021. Members discussed sedimentation, ageing infrastructure, climate impacts and a proposal for low-level sluices in new dams. The meeting was chaired by the Central Water Commission chairperson.",
+      "examConnection": "Dam-safety institutions, water-resource management and climate-related infrastructure risks.",
+      "keyFacts": [
+        "The committee is a national policy and technical advisory forum on dam safety.",
+        "The meeting discussed reservoir capacity loss through sedimentation.",
+        "The proposed low-level sluices were discussed as part of reservoir life-cycle management."
+      ],
+      "sources": [
+        {
+          "title": "13th Meeting of the National Committee on Dam Safety",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348690&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which process was discussed at the dam-safety meeting as causing loss of reservoir capacity?",
+        "options": [
+          "Sedimentation",
+          "Afforestation",
+          "Desalination",
+          "Groundwater recharge"
+        ],
+        "correctIndex": 0,
+        "explanation": "The ministry's release identifies sedimentation as a cause of continuing reservoir-capacity loss.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-1cc711a6a2e1cfc5",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "SOILATHON 2026 promotes soil conservation",
+      "category": "Environment",
+      "eventDate": "2026-12-12",
+      "sourcePublishedDate": "2026-12-12T15:41:00+05:30",
+      "summary": "The Soil and Land Use Survey of India organised SOILATHON 2026 to raise awareness of soil resources, conservation and sustainable land use through public participation. Scientists, researchers and government officials were among the participants.",
+      "examConnection": "Soil conservation, sustainable agriculture and institutions under the agriculture ministry.",
+      "keyFacts": [
+        "SOILATHON was organised by the Soil and Land Use Survey of India.",
+        "The organising agency is under the Department of Agriculture and Farmers Welfare."
+      ],
+      "sources": [
+        {
+          "title": "SOILATHON 2026 Organised to Promote Soil Conservation and Sustainable Land Management",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348765&lang=1&reg=1"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which organisation conducted SOILATHON 2026?",
+        "options": [
+          "Soil and Land Use Survey of India",
+          "Central Water Commission",
+          "Election Commission of India",
+          "Reserve Bank of India"
+        ],
+        "correctIndex": 0,
+        "explanation": "The agriculture ministry identifies the Soil and Land Use Survey of India as the organiser.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-130637c93a888969",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "First fully indigenous AK-203 rifle handed over",
+      "category": "Science",
+      "eventDate": "2026-12-12",
+      "sourcePublishedDate": "2026-12-12T13:35:00+05:30",
+      "summary": "The Defence Ministry reported that the first fully indigenous AK-203 assault rifle, named SHER, was handed over to the Defence Minister in Amethi, Uttar Pradesh. It was manufactured by Indo-Russian Rifles Private Limited; the ministry said nearly 100 MSMEs contributed to the project.",
+      "examConnection": "Indigenous defence production and the role of MSMEs in manufacturing.",
+      "keyFacts": [
+        "SHER is an AK-203 assault rifle.",
+        "Its manufacturer is Indo-Russian Rifles Private Limited.",
+        "The handover took place in Amethi, Uttar Pradesh."
+      ],
+      "sources": [
+        {
+          "title": "SHER, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348740&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "SHER, handed over in Amethi, is associated with which rifle model?",
+        "options": [
+          "AK-203",
+          "INSAS",
+          "Siachen",
+          "Pinaka"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Defence Ministry identifies SHER as the first fully indigenous AK-203 assault rifle.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-0bd60d13cd4a94e2",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "SMILE rehabilitation programme reviewed at Delhi event",
+      "category": "Polity",
+      "eventDate": "2026-12-12",
+      "sourcePublishedDate": "2026-12-12T20:03:00+05:30",
+      "summary": "At a Delhi programme on rehabilitation of people engaged in begging, the Social Justice Ministry reported that its SMILE sub-scheme was operational in 216 cities across 33 states and Union territories. It reported 49,595 people identified and 15,794 provided rehabilitation support.",
+      "examConnection": "Social-sector schemes, rehabilitation and welfare delivery.",
+      "keyFacts": [
+        "SMILE stands for Support for Marginalized Individuals for Livelihood and Enterprise.",
+        "Reported support includes counselling, shelter, healthcare, education and livelihood assistance.",
+        "The ministry reported that the sub-scheme was operational in all 13 Delhi districts."
+      ],
+      "sources": [
+        {
+          "title": "MoSJE Advances Vision of Bhiksha Vritti Mukt Bharat",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348875&lang=1&reg=3"
+        },
+        {
+          "title": "PIB photo album: Bhiksha Vritti Mukt Bharat programme",
+          "url": "https://www.pib.gov.in/ShowAlbum.aspx?albumid=236165&lang=1&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The rehabilitation sub-scheme discussed at the Delhi programme is part of which scheme?",
+        "options": [
+          "SMILE",
+          "Sagarmala",
+          "PM-WANI",
+          "Project Cheetah"
+        ],
+        "correctIndex": 0,
+        "explanation": "The ministry identifies the rehabilitation sub-scheme as part of SMILE.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-130e8cac6cee9beb",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "SAMVAAD brings women artisans and policymakers together",
+      "category": "History and culture",
+      "eventDate": "2026-12-12",
+      "sourcePublishedDate": "2026-12-12T19:33:00+05:30",
+      "summary": "The Textiles Ministry organised SAMVAAD at The Kunj in New Delhi during National Handicrafts Week. Women artisans, start-ups and store operators shared experiences with the Union textiles ministers; discussions included entrepreneurship and market linkages.",
+      "examConnection": "Indian handicrafts, women-led entrepreneurship and cultural heritage.",
+      "keyFacts": [
+        "SAMVAAD was organised by the Ministry of Textiles.",
+        "Participants included artisans working in Madhubani painting, Pattachitra and Banjara embroidery."
+      ],
+      "sources": [
+        {
+          "title": "SAMVAAD: Interaction with Shilp Didis, Women Artisans and Start-ups at The Kunj",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2348860&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "SAMVAAD at The Kunj was organised by which Union ministry?",
+        "options": [
+          "Ministry of Textiles",
+          "Ministry of Railways",
+          "Ministry of Jal Shakti",
+          "Ministry of Defence"
+        ],
+        "correctIndex": 0,
+        "explanation": "The official release identifies the Ministry of Textiles as the organiser.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-2806266422f9f4f7",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
