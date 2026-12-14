@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-14T19:56:16.608646+00:00",
+  "coverageStart": "2026-12-13T09:00:00+05:30",
+  "coverageEnd": "2026-12-14T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_0fe739eb8babba5e016b2049c357b487d2abd57c2263e35e5b",
+  "usage": {
+    "input_tokens": 22028,
+    "input_tokens_details": {
+      "cache_write_tokens": 5592,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5592
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 1692,
+    "output_tokens_details": {
+      "reasoning_tokens": 232
+    },
+    "total_tokens": 23720
+  },
+  "editorNote": "Coverage window: 2026-12-13 09:00 to 2026-12-14 09:00 IST. Four items are included; no qualifying Karnataka-specific item was identified in the searches. The India–Canada item concerns a completed visit on December 11–12 and a statement published within the window. MCQs are drafts, not verified answer keys.",
+  "items": [
+    {
+      "title": "Military drone technology hub launched at IIT Kanpur",
+      "category": "Science",
+      "eventDate": "2026-12-13",
+      "sourcePublishedDate": "2026-12-13T14:43:00+05:30",
+      "summary": "The National Military Drone Technology Hub was launched at IIT Kanpur during Vimana Sutram 2026. The Ministry of Defence sanctioned ₹500 crore in initial funding. The hub brings together defence organisations, industry, start-ups and academia to support indigenous drone and counter-drone technology development.",
+      "examConnection": "Revise defence research institutions, indigenous technology and counter-drone systems.",
+      "keyFacts": [
+        "The hub is located at IIT Kanpur.",
+        "Initial Ministry of Defence funding is ₹500 crore.",
+        "Its nine technology pillars include autonomous systems and counter-unmanned aerial systems."
+      ],
+      "sources": [
+        {
+          "title": "Raksha Mantri & UP Chief Minister launch National Military Drone Technology Hub",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349045&lang=1&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Where was the National Military Drone Technology Hub launched in December 2026?",
+        "options": [
+          "IIT Kanpur",
+          "IIT Bombay",
+          "IIT Madras",
+          "IIT Delhi"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Defence Ministry release identifies IIT Kanpur as the hub’s location.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-729a9bc71ed91427",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "India and Canada report conclusion of CEPA negotiations",
+      "category": "International",
+      "eventDate": "2026-12-12",
+      "sourcePublishedDate": "2026-12-13T14:38:00+05:30",
+      "summary": "A joint statement following the Indian Prime Minister’s December 11–12 visit to Canada reported the conclusion of negotiations toward a Comprehensive Economic Partnership Agreement. The leaders also welcomed the conclusion of a General Security of Information Agreement and negotiations for a Defence Cooperation Arrangement.",
+      "examConnection": "Study bilateral economic partnerships and the distinction between concluding negotiations and implementing an agreement.",
+      "keyFacts": [
+        "CEPA stands for Comprehensive Economic Partnership Agreement.",
+        "The visit took place on December 11–12, 2026.",
+        "The leaders welcomed a General Security of Information Agreement."
+      ],
+      "sources": [
+        {
+          "title": "India–Canada Joint Statement",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349042&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The India–Canada CEPA discussed in the joint statement is a proposed partnership in which field?",
+        "options": [
+          "Economic cooperation",
+          "Space exploration only",
+          "Cultural heritage only",
+          "Weather forecasting only"
+        ],
+        "correctIndex": 0,
+        "explanation": "CEPA means Comprehensive Economic Partnership Agreement; the statement reports the conclusion of negotiations toward it.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-9bd793e91d9de1cb",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Overhauled AN-32 handed over to Indian Air Force",
+      "category": "Science",
+      "eventDate": "2026-12-13",
+      "sourcePublishedDate": "2026-12-13T18:18:00+05:30",
+      "summary": "An overhauled AN-32 transport aircraft was handed over to the Indian Air Force at Air Force Station Kanpur. The Defence Ministry linked the occasion to indigenous maintenance, repair and overhaul capabilities and private-sector participation.",
+      "examConnection": "Revise defence self-reliance and the meaning of maintenance, repair and overhaul.",
+      "keyFacts": [
+        "The aircraft is an AN-32 transport aircraft.",
+        "The handover took place at Air Force Station Kanpur.",
+        "The event took place during a visit to 1 Base Repair Depot."
+      ],
+      "sources": [
+        {
+          "title": "Overhauled AN-32 transport aircraft handed over to IAF",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349107&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which overhauled aircraft was handed over to the Indian Air Force at Kanpur?",
+        "options": [
+          "AN-32",
+          "Tejas",
+          "Rafale",
+          "C-17"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Defence Ministry identified the aircraft as an AN-32 transport aircraft.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-ddd30b4a60ba735f",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Parliament attack victims remembered on 25th anniversary",
+      "category": "Polity",
+      "eventDate": "2026-12-13",
+      "sourcePublishedDate": "2026-12-13T12:07:00+05:30",
+      "summary": "Parliamentary leaders paid tribute to those who died defending Parliament during the terrorist attack on December 13, 2001. The Rajya Sabha Secretariat’s release marked the attack’s 25th anniversary and recorded that a blood donation camp was organised.",
+      "examConnection": "Review Parliament’s institutions and significant dates in India’s constitutional history.",
+      "keyFacts": [
+        "The Parliament attack occurred on December 13, 2001.",
+        "The 2026 observance marked its 25th anniversary.",
+        "The release names nine people who died defending Parliament."
+      ],
+      "sources": [
+        {
+          "title": "Dignitaries pay tribute to the martyrs of Parliament attack",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349005&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The tribute observed on December 13, 2026 marked the anniversary of an attack on which institution?",
+        "options": [
+          "Parliament of India",
+          "Supreme Court of India",
+          "Election Commission of India",
+          "Reserve Bank of India"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Rajya Sabha Secretariat described the observance as the 25th anniversary of the 2001 attack on Parliament.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-89c32ca0429133da",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
