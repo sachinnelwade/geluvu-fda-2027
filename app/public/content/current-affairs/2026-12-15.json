@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-15T23:43:26.389460+00:00",
+  "coverageStart": "2026-12-14T09:00:00+05:30",
+  "coverageEnd": "2026-12-15T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_059f2a14f2d964a7016b21d071662887d0bbb5582831045990",
+  "usage": {
+    "input_tokens": 30033,
+    "input_tokens_details": {
+      "cache_write_tokens": 5640,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5640
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2378,
+    "output_tokens_details": {
+      "reasoning_tokens": 421
+    },
+    "total_tokens": 32411
+  },
+  "editorNote": "Pack dated 2026-12-15; coverage ends at 09:00 IST. Five items met the source and timing requirements. Karnataka is covered through its participation in the pre-budget consultation; no separate Karnataka-specific item was included. Questions are drafts, not verified answer keys.",
+  "items": [
+    {
+      "title": "States give inputs at pre-budget consultation",
+      "category": "Economy",
+      "eventDate": "2026-12-14",
+      "sourcePublishedDate": "2026-12-14T19:35:00+05:30",
+      "summary": "The Union Finance Minister chaired consultations with states and Union Territories with legislatures ahead of the Union Budget 2027–28. Karnataka’s Chief Minister attended. Participants recommended continuing the Scheme for Special Assistance to States for Capital Investment with enhanced allocations.",
+      "examConnection": "Centre–state fiscal relations and capital investment.",
+      "keyFacts": [
+        "The consultation was held at Bharat Mandapam, New Delhi.",
+        "The capital investment scheme provides 50-year interest-free loans.",
+        "The Finance Ministry reported assistance exceeding ₹6.12 lakh crore since the scheme began in 2020–21."
+      ],
+      "sources": [
+        {
+          "title": "Pre-budget consultation with states and UTs",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349542&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "What form of assistance is provided under the Scheme for Special Assistance to States for Capital Investment?",
+        "options": [
+          "50-year interest-free loans",
+          "Short-term commercial loans",
+          "Foreign currency bonds",
+          "Export subsidies"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Finance Ministry says the scheme has extended assistance in the form of 50-year interest-free loans.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-d387bb1e6650a20e",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Seventh National Water Awards winners announced",
+      "category": "Environment",
+      "eventDate": "2026-12-14",
+      "sourcePublishedDate": "2026-12-14T17:31:00+05:30",
+      "summary": "The Jal Shakti Minister announced 69 winners across categories for the seventh National Water Awards, 2025. The announcement recognised water conservation and management; it did not itself constitute the award ceremony.",
+      "examConnection": "Water governance, conservation and national awards.",
+      "keyFacts": [
+        "The four main categories include Best State, Best District, Best Urban Local Body and Best Implemented Project in the Water Sector – Dam Safety.",
+        "The Central Water Commission and Central Ground Water Board undertook ground-truthing of shortlisted applications.",
+        "The ministry reported 92 valid applications across the four categories."
+      ],
+      "sources": [
+        {
+          "title": "Winners for seventh National Water Awards declared",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349455&lang=1&reg=6"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which bodies undertook ground-truthing of shortlisted National Water Awards applications?",
+        "options": [
+          "Central Water Commission and Central Ground Water Board",
+          "Election Commission and Finance Commission",
+          "Reserve Bank of India and NABARD",
+          "ISRO and DRDO"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Jal Shakti Ministry identifies the Central Water Commission and Central Ground Water Board as the ground-truthing agencies.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-da189e94b97158cf",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Energy conservation awards presented in New Delhi",
+      "category": "Environment",
+      "eventDate": "2026-12-14",
+      "sourcePublishedDate": "2026-12-14T19:09:00+05:30",
+      "summary": "The Vice-President felicitated National Energy Conservation Awards winners and winners of the National Painting Competition on Energy Conservation at Vigyan Bhawan. The Bureau of Energy Efficiency organised the event under the Ministry of Power.",
+      "examConnection": "Energy efficiency institutions and the Energy Conservation Act.",
+      "keyFacts": [
+        "The 2026 energy conservation awards received 658 applications.",
+        "More than 69 lakh students participated in the painting competition.",
+        "The Bureau of Energy Efficiency was established in 2002 under the Energy Conservation Act, 2001."
+      ],
+      "sources": [
+        {
+          "title": "Vice-President felicitates National Energy Conservation Awards winners",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349525&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Under which Act was the Bureau of Energy Efficiency established?",
+        "options": [
+          "Energy Conservation Act, 2001",
+          "India International Arbitration Centre Act, 2019",
+          "An Act on debt recovery",
+          "An Act on water awards"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Ministry of Power states that the Bureau was established under the Energy Conservation Act, 2001.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-6d5f5cfa4f6bfbd9",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Arbitration centre opens new premises",
+      "category": "Polity",
+      "eventDate": "2026-12-14",
+      "sourcePublishedDate": "2026-12-14T20:13:00+05:30",
+      "summary": "Law and Justice Minister of State Arjun Ram Meghwal inaugurated new premises of the India International Arbitration Centre at the World Trade Centre in Nauroji Nagar, New Delhi.",
+      "examConnection": "Statutory institutions and alternative dispute resolution.",
+      "keyFacts": [
+        "The centre was established under the India International Arbitration Centre Act, 2019.",
+        "It is an Institution of National Importance.",
+        "Its role includes facilitating institutional arbitration and other alternative dispute resolution mechanisms."
+      ],
+      "sources": [
+        {
+          "title": "Inauguration of India International Arbitration Centre premises",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349568&lang=1&reg=3"
+        },
+        {
+          "title": "PIB photograph: inauguration on 14 December 2026",
+          "url": "https://www.pib.gov.in/ShowAlbum.aspx?albumid=236375&lang=1&reg=3"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "The India International Arbitration Centre was established under an Act passed in which year?",
+        "options": [
+          "2001",
+          "2019",
+          "2024",
+          "2026"
+        ],
+        "correctIndex": 1,
+        "explanation": "The Law and Justice Ministry identifies the India International Arbitration Centre Act, 2019 as its establishing Act.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-df3084f98fff8f8e",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Air-quality task force reviews NCR enforcement",
+      "category": "Environment",
+      "eventDate": "2026-12-14",
+      "sourcePublishedDate": "2026-12-14T20:54:00+05:30",
+      "summary": "The Commission for Air Quality Management’s 145th Enforcement Task Force meeting reviewed inspections and compliance across the National Capital Region for 24 November–7 December 2026. Proposed actions included closure of industrial units and construction and demolition sites; the release did not say all proposed closures had occurred.",
+      "examConnection": "Air-pollution regulation and environmental enforcement.",
+      "keyFacts": [
+        "The reporting period recorded 148 inspections and 73 violations across construction and demolition sites, industry and diesel-generator sets.",
+        "Proposed actions included closure of five industrial units and eight construction and demolition sites.",
+        "The task force also reviewed action taken following its 144th meeting."
+      ],
+      "sources": [
+        {
+          "title": "CAQM’s 145th Enforcement Task Force meeting",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349584&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which body’s Enforcement Task Force reviewed NCR air-quality enforcement on 14 December 2026?",
+        "options": [
+          "Commission for Air Quality Management",
+          "Bureau of Energy Efficiency",
+          "Central Water Commission",
+          "India International Arbitration Centre"
+        ],
+        "correctIndex": 0,
+        "explanation": "The meeting was the 145th Enforcement Task Force meeting of the Commission for Air Quality Management.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-e9022ec9076710d9",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
