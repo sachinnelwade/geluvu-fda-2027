@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "timezone": "Asia/Kolkata",
+  "generatedAt": "2026-12-16T14:47:07.225147+00:00",
+  "coverageStart": "2026-12-15T09:00:00+05:30",
+  "coverageEnd": "2026-12-16T09:00:00+05:30",
+  "reviewStatus": "automated-source-backed",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_074a9a9ef9b4aea4016b22a43d864c87d1b9d80447a70b3c0a",
+  "usage": {
+    "input_tokens": 29879,
+    "input_tokens_details": {
+      "cache_write_tokens": 5685,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 5685
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 2657,
+    "output_tokens_details": {
+      "reasoning_tokens": 546
+    },
+    "total_tokens": 32536
+  },
+  "editorNote": "Coverage window: 2026-12-15 09:00 to 2026-12-16 09:00 IST. ISRO gives a publication date but no exact time, so its article is included under the date-only rule. The rare-earth plant was inaugurated before the window, but its linked report was published within it. No separate Karnataka-specific item met the sourcing and date requirements. MCQs are drafts, not verified answer keys.",
+  "items": [
+    {
+      "title": "Gaganyaan main parachute design tested",
+      "category": "Science",
+      "eventDate": "2026-12-15",
+      "sourcePublishedDate": "2026-12-15",
+      "summary": "ISRO reported a successful test of a redesigned main parachute for the Gaganyaan crew module at Sheopur, Madhya Pradesh. The two-stage reefing configuration is intended to reduce deployment loads and improve structural margins.",
+      "examConnection": "Revise Gaganyaan, crew-module recovery and the role of parachutes in safe landing.",
+      "keyFacts": [
+        "The approximately 5.25-tonne test platform was dropped from an Indian Air Force IL-76 aircraft.",
+        "The main parachutes deployed at an altitude of 1 km after a drogue parachute stabilised and slowed the platform.",
+        "ISRO described this as India's first test of a two-stage reefing configuration in a parachute system."
+      ],
+      "sources": [
+        {
+          "title": "ISRO conducted validation of new design of Main Parachute for Gaganyaan Mission",
+          "url": "https://www.isro.gov.in/ISRO_HINDI/new_design_Parachute_for_Gaganyaan_Mission.html"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Where was the new Gaganyaan main parachute design tested on 15 December 2026?",
+        "options": [
+          "Sheopur, Madhya Pradesh",
+          "Sriharikota, Andhra Pradesh",
+          "Bengaluru, Karnataka",
+          "Thiruvananthapuram, Kerala"
+        ],
+        "correctIndex": 0,
+        "explanation": "ISRO reported that the test was conducted at Sheopur in Madhya Pradesh.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-d8ecbcc59df50cb6",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "date-only"
+    },
+    {
+      "title": "Rare-earth permanent magnet plant inaugurated near Hyderabad",
+      "category": "Economy",
+      "eventDate": "2026-12-14",
+      "sourcePublishedDate": "2026-12-15T14:58:00+05:30",
+      "summary": "A commercial-scale sintered neodymium-iron-boron permanent magnet facility was inaugurated at IDA Bollaram near Hyderabad. The Ministry of Heavy Industries reported that trial runs had commenced at the 500-tonnes-per-annum unit.",
+      "examConnection": "Connect critical minerals and domestic manufacturing with electric vehicles and renewable-energy equipment.",
+      "keyFacts": [
+        "The facility was developed by Midwest Energy through its subsidiary Midwest Advanced Materials.",
+        "The ministry said the plant was developed in collaboration with the Non-Ferrous Materials Technology Development Centre.",
+        "Applications of the magnets include electric-vehicle traction motors and wind turbines."
+      ],
+      "sources": [
+        {
+          "title": "PM Modi’s Vision Powers India’s First Rare Earth Magnet Plant in Hyderabad",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349783&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Which type of permanent magnet is produced at the newly inaugurated facility near Hyderabad?",
+        "options": [
+          "Neodymium-iron-boron",
+          "Copper-zinc-tin",
+          "Aluminium-magnesium-silicon",
+          "Lead-tin-antimony"
+        ],
+        "correctIndex": 0,
+        "explanation": "The ministry identified the facility as a sintered neodymium-iron-boron rare-earth permanent magnet plant.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-76fd39ac8ebb31d9",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "One Day Dakiya introduces students to postal delivery",
+      "category": "Polity",
+      "eventDate": "2026-12-15",
+      "sourcePublishedDate": "2026-12-15T18:13:00+05:30",
+      "summary": "The Department of Posts launched One Day Dakiya through N-Gen Post Offices to familiarise young people with postal operations. Students accompanied postal workers on delivery beats; the department reported participation by 150 students across 23 postal circles.",
+      "examConnection": "Revise government departments, last-mile service delivery and citizen engagement.",
+      "keyFacts": [
+        "The initiative engaged students at 150 locations.",
+        "A Bengaluru student from Acharya Institute of Technology was among those whose experience was reported by the department.",
+        "The Chennai PIB report dates the nationwide outreach launch to 15 December 2026."
+      ],
+      "sources": [
+        {
+          "title": "Department of Posts Launches ‘One Day Dakiya’ Initiative",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349934&lang=1&reg=3"
+        },
+        {
+          "title": "India Post Conducts ‘One Day Postman’ Initiative at IIT N-Gen Post Office, Chennai",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349877&lang=1&reg=6"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Under One Day Dakiya, students gained first-hand experience by accompanying whom?",
+        "options": [
+          "Postal workers on delivery beats",
+          "Train drivers on passenger routes",
+          "Bank auditors on inspections",
+          "Forest guards on patrol"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Department of Posts said students accompanied a postman on a delivery beat to learn about postal operations.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-d0912b89cd2105d5",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "India and US report substantial conclusion of interim trade talks",
+      "category": "Economy",
+      "eventDate": "2026-12-15",
+      "sourcePublishedDate": "2026-12-15T19:50:00+05:30",
+      "summary": "A PIB backgrounder reported that India and the United States announced the substantial conclusion of negotiations on an interim bilateral trade agreement. This is a later development than the previously covered trade discussions. The agreement is not yet in force: the final text must be signed and domestic legal procedures completed.",
+      "examConnection": "Distinguish conclusion of negotiations from signature and entry into force of a trade agreement.",
+      "keyFacts": [
+        "The announcement was made on 15 December 2026, according to the backgrounder.",
+        "The two countries share an ambition of reaching USD 500 billion in bilateral trade by 2030."
+      ],
+      "sources": [
+        {
+          "title": "India-United States Interim Bilateral Trade Agreement: Driving Employment, Investment, Exports",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350011&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "What must happen before the interim India–US trade agreement enters into force?",
+        "options": [
+          "The final text must be signed and domestic legal procedures completed",
+          "The agreement must be approved by ISRO",
+          "A new currency must be issued",
+          "All bilateral trade must reach USD 500 billion"
+        ],
+        "correctIndex": 0,
+        "explanation": "The PIB backgrounder says entry into force follows signature of the final text and completion of the respective domestic legal procedures.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-663d76769b796d0c",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    },
+    {
+      "title": "Sanchar Lekha Diwas marks accounts and finance service milestone",
+      "category": "Polity",
+      "eventDate": "2026-12-15",
+      "sourcePublishedDate": "2026-12-15T18:49:00+05:30",
+      "summary": "The Ministry of Communications observed Sanchar Lekha Diwas to mark the 52nd year of formation of the Indian Posts and Telecommunications Accounts and Finance Service. The event highlighted the service’s contribution to financial and institutional governance in communications.",
+      "examConnection": "Revise the roles of civil services and financial governance in Union ministries.",
+      "keyFacts": [
+        "The 2026 theme was “Introspect, Integrate, Inspire”.",
+        "Department of Telecommunications Secretary Amit Agrawal attended as chief guest."
+      ],
+      "sources": [
+        {
+          "title": "Indian Posts and Telecommunications Accounts and Finance Service celebrates 52nd Foundation Day as Sanchar Lekha Divas, 2026",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349960&lang=2&reg=48"
+        }
+      ],
+      "draftQuestion": {
+        "stem": "Sanchar Lekha Diwas 2026 marked the formation of which service?",
+        "options": [
+          "Indian Posts and Telecommunications Accounts and Finance Service",
+          "Indian Forest Service",
+          "Indian Foreign Service",
+          "Indian Railway Protection Force Service"
+        ],
+        "correctIndex": 0,
+        "explanation": "The ministry observed the day on the occasion of the 52nd year of formation of the Indian Posts and Telecommunications Accounts and Finance Service.",
+        "reviewStatus": "needs-review"
+      },
+      "id": "ca-24984bdad649ac03",
+      "reviewStatus": "automated-source-backed",
+      "sourceDatePrecision": "timestamp"
+    }
+  ]
+}
